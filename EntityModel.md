@@ -62,6 +62,25 @@ Collection utilizada para armazenar os dados da entidade, como suas configura√ß√
       "uupfid": "66eda041f016cc30f4987170ff0f9d",
       "data_hora": "2018-03-30T00:00:00.000Z"
     }
+  ],
+  "gestores": [
+    {
+      "pf_id": "bd3260ab4e7baabb125e39409ec1f1",
+      "active": true,
+      "uupfid": "66eda041f016cc30f4987170ff0f9d",
+      "data_hora": "2018-03-30T00:00:00.000Z"
+    }
+  ],
+  "legislacao": [
+    {
+      "lei": "EC 41/2003",
+      "publicacao": "2003-12-31",
+      "vigencia": "2004-01-01",
+      "active": true,
+      "uupfid": "66eda041f016cc30f4987170ff0f9d",
+      "data_hora": "2018-03-30T00:00:00.000Z"
+    }
   ]
 }
+
 ```
