@@ -1,3 +1,4 @@
+```Javascript
 //Normal/Professor. Geral/Transição
 
 // Aposentadoria por incapacidade
