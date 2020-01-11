@@ -21,7 +21,13 @@
 * Requisitos de idade
 * Requisitos de tempo de contribuição
 * Data máxima de ingresso permitido
-* Data máxima de ingresso permitido
+* Pontuação de idade + tempo
+* Pedágios sobre tempo ou idade
 
 ## Formas de cálculo
+
+* Integralidade
+* Porcetam da média
+* Bônus sobre idade/tempo excedente
+
 
