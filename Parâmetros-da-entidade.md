@@ -28,7 +28,8 @@
 ## Formas de cálculo
 
 * Integralidade
+* Paridade
 * Porcetagem da média
-* Bônus sobre idade/tempo excedente
+* Porcentagem da média + bônus sobre idade/tempo excedente
 
 
