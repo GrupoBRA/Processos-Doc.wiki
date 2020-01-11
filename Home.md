@@ -1,16 +1,43 @@
 # Processos
 
 ### Introdução
-O objetivo da aplicação descrita neste documento é a gestão de processos eletrônicos de concessão de aposentadorias e pensões. 
+Foi solicitado a criação de uma aplicação para gestão de processos eletrônicos de concessão de aposentadorias e pensões. 
 
 ### Objetivo
-A aplicação deve permitir ao usuário criar um processo vinculado a um CPF e uma matrícula de um servidor, doravante denominado interessado, criar, editar e fazer uploads de arquivos e documentos que se fizerem necessários à construção de tal processo. A aplicação deve gerar uma conjunto finito de documentos pré-estruturados, com os dados do interessado inseridos automaticamente.
+A aplicação deve permitir ao usuário criar um processo vinculado a um CPF e uma matrícula de um servidor, doravante denominado interessado, criar, editar e fazer uploads de arquivos e documentos que se fizerem necessários à construção de tal processo. A aplicação deve gerar uma conjunto finito de documentos pré-estruturados, com os dados do interessado inseridos automaticamente e além disso fazer um controle do fluxo do processo entre as fases de tramitação possíveis.
 
 ### Tipos de processso
 
 Os processos suportados pela aplicação se dividem em dois tipos: Aposentadoria e Pensão. As definições de cada tipo de processo estão disponíveis no link abaixo.
 
    * [Definições de processos](https://github.com/GrupoBRA/Processos-Doc/wiki/Defini%C3%A7%C3%B5es-de-processos)
+
+# Especificações:
+
+### Documentos do sistema
+
+Todos os documentos automatizados devem ser criados com base em seus respectivos layouts, utilizando os dados do interessado e da entidade concessora. Todos os documentos deste tipo devem prover ao usuário a possibilidade de em qualquer uma das 3(três) primeiras fases do processo, serem gerados novamente, utilizando os dados atualizados do interessado e da entidade, se houverem. A lista completa com os documentos automatizados suportados pela aplicação e as suas respectivas definições, pode ser encontrada no link abaixo. 
+
+   * [Definições de documentos](https://github.com/GrupoBRA/Processos-Doc/wiki/Defini%C3%A7%C3%B5es-de-documentos)
+
+### Documentos do usuário
+
+O usuário deve ter a possibilidade de editar todos os documentos gerados pelo sistema, criar novos documentos de texto e fazer upload de outros documentos, dos tipos: texto(doc/odf/rtf/txt), planilha, PDF e imagem(todos os formatos conhecidos).
+
+### Versionamento de documentos
+
+Todos os documentos devem manter um histórico de versionamento, com todas as revisões criadas pelo usuário sempre que um documento é salvo com alterações.
+
+### Editor de documentos in-app
+
+A aplicação deve prover um editor de texto completo afim de permitir ao usuário a criação e edição de documentos de textos sem a necessidade de instalação de qualquer programa editor de documentos, como ***Word***, ***Libre Office*** etc. Este editor também estará disponível para edição dos documentos gerados pelo sistema.
+
+
+### Configurações da entidade
+
+O usuário por conta própria deve ter a possibilidade de cadastrar e atualizar todos os parâmetros necessários de cada entidade para a gestão dos seus processos. Caso a entidade não possua as suas próprias configurações para um ou mais parâmetros, ela deve herdar os parâmetros da entidade padrão(Grupo BRA), afim de se evitar a reinputação de dados idênticos, como fatores de atualização monetária, por exemplo. O detalhamento dos parâmetros suportados pela aplicação pode ser acessado no link abaixo.
+
+   * [Definições de parâmetros da entidade](https://github.com/GrupoBRA/Processos-Doc/wiki/Par%C3%A2metros-da-entidade)
 
 
 # Fases do processo
@@ -42,32 +69,4 @@ Caso o processo seja considerado improcedente pelo TCE, de modo que não hajam c
 ### Homologado
 
 Após o envio para o TCE e a sua homologação, o processo está concluído e deve ser tramitado para a fase homologado. Após isso, nenhuma alteração ou remoção no processo é permitida, ele constará arquivado _ad eternum_, disponível apenas para futuras consultas.
-
-
-# Especificações:
-
-### Documentos do sistema
-
-Todos os documentos automáticos devem ser criados com base em seus respectivos layouts, utilizando os dados do interessado e da entidade concessora. Todos os documentos deste tipo devem prover ao usuário a possibilidade de em qualquer uma das 3(três) primeiras fases do processo, serem gerados novamente, utilizando os dados atualizados do interessado e da entidade, se houverem. A lista completa com os documentos suportados pela aplicação e as suas respectivas definições, pode ser encontrada no link abaixo. 
-
-   * [Definições de documentos](https://github.com/GrupoBRA/Processos-Doc/wiki/Defini%C3%A7%C3%B5es-de-documentos)
-
-### Documentos do usuário
-
-O usuário deve ter a possibilidade de editar todos os documentos gerados pelo sistema, criar novos documentos de texto e fazer upload de outros documentos, dos tipos: texto, planilha, PDF e imagem.
-
-### Versionamento de documentos
-
-Todos os documentos devem manter um histórico de versionamento, com todas as versões criadas pelo usuário sempre que um documento é salvo com alterações.
-
-### Editor de documentos in-app
-
-A aplicação deve prover um editor de texto completo afim de permitir ao usuário a criação e edição de documentos de textos sem a necessidade de instalação de qualquer programa editor de documentos, como ***Word***, ***Libre Office*** etc. Este editor também estará disponível para edição dos documentos gerados pelo sistema.
-
-### Configurações
-
-O usuário por conta própria deve ter a possibilidade de cadastrar e atualizar todos os parâmetros necessários de cada entidade para a gestão dos seus processos. Caso a entidade não possua as suas próprias configurações para um ou mais parâmetros, ela deve herdar os parâmetros da entidade padrão(Grupo BRA), afim de se evitar a reinputação de dados idênticos, como fatores de atualização monetária, por exemplo. O detalhamento dos parâmetros suportados pela aplicação pode ser acessado no link abaixo.
-
-   * [Definições de parâmetros da entidade](https://github.com/GrupoBRA/Processos-Doc/wiki/Par%C3%A2metros-da-entidade)
-
 
