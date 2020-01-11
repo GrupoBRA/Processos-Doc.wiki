@@ -1,0 +1,27 @@
+# Geral
+
+* Nome/Razão Social
+* Logomarca
+* CNPJ
+
+
+# Governança
+
+* Responsáveis legais/Gestores
+* Procuradores/Advogados
+
+# Legislação
+
+* Todas as leis que regem a entidade desde a craição até a última reforma
+
+# Regras de aposentadoria
+
+## Requisitos de elegibilidade
+
+* Requisitos de idade
+* Requisitos de tempo de contribuição
+* Data máxima de ingresso permitido
+* Data máxima de ingresso permitido
+
+## Formas de cálculo
+
