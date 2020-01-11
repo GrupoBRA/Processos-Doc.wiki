@@ -25,7 +25,7 @@
 * Pontuação de idade + tempo
 * Pedágios sobre tempo ou idade
 
-## Formas de cálculo
+## Formas de cálculo dos proventos
 
 * Integralidade da última remuneração
 * Integralidade da média
