@@ -10,7 +10,7 @@ A aplicação deve permitir ao usuário criar um processo vinculado a um CPF e u
 
 Os processos suportados pela aplicação se dividem em dois tipos: Aposentadoria e Pensão. As definições de cada tipo de processo estão disponíveis no link abaixo.
 
-   * Definições de processos
+   * [Definições de processos](https://github.com/GrupoBRA/Processos-Doc/wiki/Defini%C3%A7%C3%B5es-de-processos)
 
 
 # Fases do processo
@@ -50,7 +50,7 @@ Após o envio para o TCE e a sua homologação, o processo está concluído e de
 
 Todos os documentos automáticos devem ser criados com base em seus respectivos layouts, utilizando os dados do interessado e da entidade concessora. Todos os documentos deste tipo devem prover ao usuário a possibilidade de em qualquer uma das 3(três) primeiras fases do processo, serem gerados novamente, utilizando os dados atualizados do interessado e da entidade, se houverem. A lista completa com os documentos suportados pela aplicação e as suas respectivas definições, pode ser encontrada no link abaixo. 
 
-   * Definições de documentos
+   * [Definições de documentos](https://github.com/GrupoBRA/Processos-Doc/wiki/Defini%C3%A7%C3%B5es-de-documentos)
 
 ### Documentos do usuário
 
@@ -67,4 +67,7 @@ A aplicação deve prover um editor de texto completo afim de permitir ao usuár
 ### Configurações
 
 O usuário por conta própria deve ter a possibilidade de cadastrar e atualizar todos os parâmetros necessários de cada entidade para a gestão dos seus processos.
+
+
+
 
