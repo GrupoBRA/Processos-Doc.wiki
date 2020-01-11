@@ -32,6 +32,10 @@ Todos os documentos devem manter um histórico de versionamento, com todas as re
 
 A aplicação deve prover um editor de texto completo afim de permitir ao usuário a criação e edição de documentos de textos sem a necessidade de instalação de qualquer programa editor de documentos, como ***Word***, ***Libre Office*** etc. Este editor também estará disponível para edição dos documentos gerados pelo sistema.
 
+### Download em PDF
+
+O usuário deve ter a possibilidade de fazer o download em único arquivo de PDF do processo completo ou apenas de peças selecionados por ele, na mesma ordem em que são visualizadas em tela.
+
 
 ### Configurações da entidade
 
