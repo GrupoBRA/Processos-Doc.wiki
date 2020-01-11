@@ -9,6 +9,7 @@
 
 * Responsáveis legais/Gestores
 * Procuradores/Advogados
+* Fatores de atualização monetária
 
 # Legislação
 
@@ -27,7 +28,7 @@
 ## Formas de cálculo
 
 * Integralidade
-* Porcetam da média
+* Porcetagem da média
 * Bônus sobre idade/tempo excedente
 
 
