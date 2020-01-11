@@ -67,7 +67,7 @@ Caso o processo seja indeferido pelo TCE por questões técnicas que podem ser c
 
 ### Improcedente
 
-Caso o processo seja considerado improcedente pelo TCE, de modo que não hajam correções a serem aplicadas para que o processo seja enviado novamente para homoloção. Nesta fase nenhuma alteração ou remoção no processo é permitida, ele constará arquivado _ad eternum_, disponível apenas para futuras consultas.
+Caso o processo seja considerado improcedente pelo TCE, de modo que não hajam correções a serem aplicadas para que o processo seja enviado novamente para homoloção. Nesta fase nenhuma alteração ou remoção no processo é permitida apenas o documento do tipo "declaração de improcedência" pode ser adicionado/editado, o processo constará arquivado _ad eternum_, disponível apenas para futuras consultas.
 
 
 ### Homologado
