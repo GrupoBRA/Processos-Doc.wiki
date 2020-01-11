@@ -19,16 +19,16 @@ O processo possui 6(seis) fases de tramitação: abertura, deferimento e envio a
 
 ### Abertura do processo
 
-Para abrir um processo, o CPF e a matrícula de um servidor devem ser informados. Apenas um processo de cada tipo pode vinculado uma combinação CPF-Matrícula, de modo que uma matrícula pode conter um processo de aposentadoria e um de pensão, mas nunca 2(dois) do mesmo tipo, processos registrados como ***improcendentes*** não interferem nesta regra. O usuário deverá informar a regra de aposentadoria ou pensão na qual o processo de concessão se baseará dentre as regras determinadas pela lei municipal em vigor ou pela Constituição, caso o município ainda não tenha legislado. Em seguida um número de processo deve ser criado, de acordo com a configuração de numeração de processos da entidade em uso, também deve ser possível o usuário informar um número manualmente, desde que o número informado não esteja em uso por outro processo em tramitação.
+Para abrir um processo, o CPF e a matrícula de um servidor devem ser informados. Apenas um processo de cada tipo pode vinculado uma combinação CPF-Matrícula, de modo que uma matrícula pode conter um processo de aposentadoria e um de pensão, mas nunca 2(dois) do mesmo tipo, processos registrados como ***improcendentes*** não interferem nesta regra. O usuário deverá informar a ***regra de [aposentadoria](https://github.com/GrupoBRA/Processos-Doc/wiki/Par%C3%A2metros-da-entidade#regras-de-aposentadoria) ou [pensão](https://github.com/GrupoBRA/Processos-Doc/wiki/Par%C3%A2metros-da-entidade#regras-de-pens%C3%A3o)*** na qual o processo de concessão se baseará dentre as regras determinadas pela lei municipal em vigor ou pela Constituição, caso o município ainda não tenha legislado. Em seguida um número de processo deve ser criado, de acordo com a configuração de numeração de processos da entidade em uso, também deve ser possível o usuário informar um número manualmente, desde que o número informado não esteja em uso por outro processo em tramitação.
 
 
 ### Deferimento do processo
 
-Após a abertura do processo, este já está imediatamente apto a ser deferido, cabendo ao usuário a verificação dos documentos do processo, bem como adições e/ou alterações que se fizerem necessárias para a concessão. Ao realizar o deferimento, um número de portaria deve ser criado, de acordo com a configuração de numeração de portarias da entidade em uso, também deve ser possível o usuário informar um número manualmente, desde que o número informado não esteja em uso por outro processo em tramitação. O documento automático do tipo "poraria" deve ser atualizado para constar este número e a data da portaria, que também pode ser informada pelo usuário.
+Após a abertura do processo, este já está imediatamente apto a ser deferido, cabendo ao usuário a verificação dos documentos do processo, bem como adições e/ou alterações que se fizerem necessárias para a concessão. Ao realizar o deferimento, um número de portaria deve ser criado, de acordo com a configuração de numeração de portarias da entidade em uso, também deve ser possível o usuário ***informar um número manualmente***, desde que o número informado não esteja em uso por outro processo em tramitação. O documento automático do tipo "poraria" deve ser atualizado para constar este número e a data da portaria, que também pode ser ***informada*** pelo usuário.
 
 ### Envio para o TCE
 
-Após a análise final de todos os documentos criados/editados pelo sistema e pelo usuário no processo, este já pode ser encaminhado ao TCE para homologação. Ao realizar o envio, um número de ofício deve ser criado, de acordo com a configuração de numeração de ofícios da entidade em uso, também deve ser possível o usuário informar um número manualmente, desde que o número informado não esteja em uso por outro processo em tramitação. O documento automático do tipo "Ofício de encaminhamento ao TCE" deve ser atualizado para constar este número e a data do ofício, que também pode ser informada pelo usuário. Nesta fase as alterações no processo são bloqueadas e apenas o documento do tipo "homologação" pode ser adicionado/editado.
+Após a análise final de todos os documentos criados/editados pelo sistema e pelo usuário no processo, este já pode ser encaminhado ao TCE para homologação. Ao realizar o envio, um número de ofício deve ser criado, de acordo com a configuração de numeração de ofícios da entidade em uso, também deve ser possível o usuário ***informar um número manualmente***, desde que o número informado não esteja em uso por outro processo em tramitação. O documento automático do tipo "Ofício de encaminhamento ao TCE" deve ser atualizado para constar este número e a data do ofício, que também pode ser ***informada*** pelo usuário. Nesta fase as alterações no processo são bloqueadas e apenas o documento do tipo "homologação" pode ser adicionado/editado.
 
 ### Indeferido
 
@@ -36,12 +36,12 @@ Caso o processo seja indeferido pelo TCE por questões técnicas que podem ser c
 
 ### Improcedente
 
-Caso o processo seja considerado improcedente pelo TCE, de modo que não hajam correções a serem aplicadas para que o processo seja enviado novamente para homoloção. Nesta fase nenhuma alteração ou remoção no processo é permitida, ele constará arquivado _ad eternum_, disponível apenas para consultas futuras.
+Caso o processo seja considerado improcedente pelo TCE, de modo que não hajam correções a serem aplicadas para que o processo seja enviado novamente para homoloção. Nesta fase nenhuma alteração ou remoção no processo é permitida, ele constará arquivado _ad eternum_, disponível apenas para futuras consultas.
 
 
 ### Homologado
 
-Após o envio para o TCE e a sua homologação, o processo está concluído e deve ser tramitado para a fase homologado. Após isso, nenhuma alteração ou remoção no processo é permitida, ele constará arquivado _ad eternum_, disponível apenas para consultas futuras.
+Após o envio para o TCE e a sua homologação, o processo está concluído e deve ser tramitado para a fase homologado. Após isso, nenhuma alteração ou remoção no processo é permitida, ele constará arquivado _ad eternum_, disponível apenas para futuras consultas.
 
 
 # Especificações:
