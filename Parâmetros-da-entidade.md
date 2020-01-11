@@ -36,3 +36,20 @@
 ## Documentos automatizados
 
 * Lista com todos os tipos de documentos automatizados que devem ser gerados ao abrir um processo por esta regra
+
+
+# Regras de pensão
+
+## Requisitos de elegibilidade
+
+* Limite de idade máxima
+* Limite de idade por grau parenteco
+
+
+## Formas de cálculo dos proventos
+
+* 
+
+## Documentos automatizados
+
+* Lista com todos os tipos de documentos automatizados que devem ser gerados ao abrir um processo por esta regra
