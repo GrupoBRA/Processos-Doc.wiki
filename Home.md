@@ -66,7 +66,7 @@ A aplicação deve prover um editor de texto completo afim de permitir ao usuár
 
 ### Configurações
 
-O usuário por conta própria deve ter a possibilidade de cadastrar e atualizar todos os parâmetros necessários de cada entidade para a gestão dos seus processos. Caso a entidade não possua as suas próprias configurações para um ou mais parâmetros, ela deve herdar os parâmetros da entidade padrão(Grupo BRA), afim de se evitar a reinputação de dados idênticos, como fatores de atualização monetária, por exemplo.
+O usuário por conta própria deve ter a possibilidade de cadastrar e atualizar todos os parâmetros necessários de cada entidade para a gestão dos seus processos. Caso a entidade não possua as suas próprias configurações para um ou mais parâmetros, ela deve herdar os parâmetros da entidade padrão(Grupo BRA), afim de se evitar a reinputação de dados idênticos, como fatores de atualização monetária, por exemplo. O detalhamento dos parâmetros suportados pela aplicação pode ser acessado no link abaixo.
 
    * [Definições de parâmetros da entidade](https://github.com/GrupoBRA/Processos-Doc/wiki/Par%C3%A2metros-da-entidade)
 
