@@ -27,8 +27,8 @@
 
 ## Formas de cálculo
 
-* Integralidade
-* Paridade
+* Integralidade da última remuneração
+* Integralidade da média
 * Porcetagem da média
 * Porcentagem da média + bônus sobre idade/tempo excedente
 
