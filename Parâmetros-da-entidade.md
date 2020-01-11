@@ -33,3 +33,6 @@
 * Porcentagem da média + bônus sobre idade/tempo excedente
 * Combinação de formas de cálculo com condicionais. Ex. Integral se admissão > 31/12/2003, senão Porcetagem da média + Bônus.
 
+## Documentos automatizados
+
+* Lista com todos os tipos de documentos automatizados que devem ser gerados ao abrir um processo por esta regra
