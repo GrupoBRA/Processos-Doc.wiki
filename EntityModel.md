@@ -1,0 +1,66 @@
+Collection utilizada para armazenar os dados da entidade, como suas configurações especificas, permissões de usuário, tabelas de salário minínimo e outras informações que podem ser únicas de cada órgão.
+
+{
+  "oid": "3a95c3e244e390e7ca8ced6d3abc0b",
+  "oeid": "3a95c3e244e390e7ca8ced6d3aXXXX",
+  "uupfid": "66eda041f016cc30f4987170ff0f9d",
+  "data_hora": "2018-03-30T00:00:00.000Z",
+  "admin": [
+    {
+      "uupfid": "66eda041f016cc30f4987170ff0f9d",
+      "created": {
+        "uupfid": "66eda041f016cc30f4987170ff0f9d",
+        "data_hora": "2018-03-30T00:00:00.000Z"
+      },
+      "status": [
+        {
+          "active": true,
+          "uupfid": "66eda041f016cc30f4987170ff0f9d",
+          "data_hora": "2018-03-30T00:00:00.000Z"
+        }
+      ]
+    }
+  ],
+  "access": [
+    {
+      "uupfid": "66eda041f016cc30f4987170ff0f9d",
+      "created": {
+        "uupfid": "66eda041f016cc30f4987170ff0f9d",
+        "data_hora": "2018-03-30T00:00:00.000Z"
+      },
+      "sections": [
+        {
+          "id": "competencia",
+          "access_level": [
+            {
+              "value": "read|write",
+              "uupfid": "66eda041f016cc30f4987170ff0f9d",
+              "data_hora": "2018-03-30T00:00:00.000Z"
+            }
+          ],
+          "status": [
+            {
+              "active": true,
+              "uupfid": "66eda041f016cc30f4987170ff0f9d",
+              "data_hora": "2018-03-30T00:00:00.000Z"
+            }
+          ]
+        }
+      ],
+      "status": [
+        {
+          "active": true,
+          "uupfid": "66eda041f016cc30f4987170ff0f9d",
+          "data_hora": "2018-03-30T00:00:00.000Z"
+        }
+      ]
+    }
+  ],
+  "logomarca": [
+    {
+      "file_id": "01aba96c158400adf71a72b5c9c705.jpg",
+      "uupfid": "66eda041f016cc30f4987170ff0f9d",
+      "data_hora": "2018-03-30T00:00:00.000Z"
+    }
+  ]
+}
