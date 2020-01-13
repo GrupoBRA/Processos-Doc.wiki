@@ -20,7 +20,7 @@ Body:
 
 Resposta:
 
-> 201 | 403 | 405 |
+> 201 | 403 | 409 
 
 
 ### GET /v1/setting/entity/
