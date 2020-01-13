@@ -73,16 +73,13 @@ Resposta:
           "uupfid": "66eda041f016cc30f4987170ff0f9d",
           "super_user": true,
           "sections": {
-            "competencia": {
+            "processo": {
               "value": "read|write",
               "updated": {
                 "uupfid": "66eda041f016cc30f4987170ff0f9d",
                 "data_hora": "2018-03-30T00:00:00.000Z"
                }
-            },
-            "matriz": {},
-            "beneficiarios": {},
-            "eventos": {}
+            }
           }
         }
       ],
@@ -253,7 +250,7 @@ Resposta:
         "uupfid": "66eda041f016cc30f4987170ff0f9d",
         "super_user": true,
         "sections": {
-          "competencia": {
+          "processo": {
             "value": "read|write",
             "updated": {
               "uupfid": "66eda041f016cc30f4987170ff0f9d",
@@ -474,7 +471,7 @@ Resposta:
 {
   "success": true,
   "data": {
-    "FopagAPI": [
+    "ProcessosAPI": [
         {
           "id": "{snowflake_id}",
           "cargo": "Diretor(a) Presidente",
