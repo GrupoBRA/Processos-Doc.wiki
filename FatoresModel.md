@@ -2,6 +2,7 @@ Collection utilizada para armazenar os fatores de atualização monetária para 
 
 ```Javascript
 {
+  "_id": "",
   "oid": "3a95c3e244e390e7ca8ced6d3abc0b",
   "oeid": "3a95c3e244e390e7ca8ced6d3aXXXX",
   "uupfid": "66eda041f016cc30f4987170ff0f9d",
