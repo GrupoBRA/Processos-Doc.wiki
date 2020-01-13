@@ -9,7 +9,7 @@ END-POINT ESTÁTICO
 {
   "success": true,
   "data": {
-    "FopagAPI": {
+    "ProcessosAPI": {
       "sections": [
         {
           "id": "processo",
