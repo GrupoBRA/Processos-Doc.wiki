@@ -241,7 +241,7 @@ Header:
 > Authorizarion: Bearer {JWT}
 
 Resposta:
-```
+```Javascript
 {
   "success": true,
   "data": {
