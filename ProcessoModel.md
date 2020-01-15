@@ -1,0 +1,54 @@
+Collection a ser utilizada para armazenar todos os dados acerca de um processo e a sua tramitação.
+
+```Javascript
+{
+  "oid": "3a95c3e244e390e7ca8ced6d3abc0b",
+  "oeid": "3a95c3e244e390e7ca8ced6d3aXXXX",
+  "uupfid": "66eda041f016cc30f4987170ff0f9d",
+  "data_hora": "2018-03-30T00:00:00.000Z",
+  "tipo": "aposentadoria/pensao",
+  "beneficio": "aposentadoria por idade/pensao por morte",
+  "meta_processo": [
+    {
+      "numero": "930/2020",
+      "data_processo": "2020-01-01",
+      "uupfid": "{snowflake_id}",
+      "data_hora": "2018-03-30T00:00:00.000Z"
+    }
+  ],
+  "meta_beneficio_processo": [
+    {
+      "incapacidade_em_atividade": false,
+      "uupfid": "{snowflake_id}",
+      "data_hora": "2018-03-30T00:00:00.000Z"
+    }
+  ],
+  "status": [
+    {
+      "id": "ABERTO|DEFERIDO|ENVIADO_TCE|INDEFERIDO_TCE|IMPROCEDENTE_TCE|HOMOLOGADO_TCE",
+      "uupfid": "{snowflake_id}",
+      "daa_hora": "2020-01-01 00:00:00"
+    }
+  ],
+  "arquivos": [
+    {
+      "id": "{snowflake_id}",
+      "name": "copia_do_RG_frente_verso.jpg"
+    }
+  ],
+  "documentos": [
+    {
+      "id": "{snowflake_id}",
+      "name": "Declaração de acordo e ciência",
+      "tipo": "auto|input",
+      "status": [
+        {
+          "active": true,
+          "uupfid": "{snowflake_id}",
+          "data_hora": "2020-01-01 00:00:00"
+        }
+      ]
+    }
+  ]
+}
+```
