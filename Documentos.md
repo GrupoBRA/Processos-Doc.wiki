@@ -15,6 +15,7 @@ Resposta:
 {
   "tipo": "auto|input", // string(30)
   "template_id": "{snowflake_id}|null", // string(30) ou null
+  "titulo": "Declaração de não acúmulo de cargos", // string(100)
   "content": "" // Texto completo podendo conter HTML/CSS
 }
 ```
