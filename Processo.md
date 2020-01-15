@@ -50,3 +50,21 @@ Body:
 Resposta:
 
 > 200 | 401 | 403 | 404 
+
+### DELETE /v1/processo/{processo_id}/documento/{documento_id}/
+Desativa o vinculo de um documento com um processo
+
+- Verificar se o usuário possui permissão para acessar este recurso ou retornar status-code 401
+- Verificar na collection [processo](https://github.com/GrupoBRA/Processos-Doc/wiki/DocumentoModel) se existe um registro ativo para  a processo_id informada ou retornar 404
+- Verificar no documento encontrado se existe um registro ativo para a documento_id informada ou retornar status-code 405
+- Atualizar o documento desativando o registro da documento_id informada
+
+Header: 
+> Authorizarion: Bearer {JWT}
+
+Resposta:
+(empty)
+
+Resposta:
+
+> 204 | 401 | 403 | 404 
