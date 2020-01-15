@@ -39,7 +39,7 @@ Collection a ser utilizada para armazenar todos os dados acerca de um processo e
   "documentos": [
     {
       "id": "{snowflake_id}",
-      "nome": "Declaração de acordo e ciência",
+      "titulo": "Declaração de acordo e ciência",
       "tipo": "auto|input",  //auto: Gerado pelo sistema com base em templates. input: Criado através de input do usuário
       "status": [
         {
