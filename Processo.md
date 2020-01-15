@@ -15,7 +15,7 @@ Header:
 
 > Content-type: {SHA1-Payload}
 
-Resposta:
+Body:
 ```Javascript
 {
   "template_id": "{snowflake_id}|null", // string(30) ou null
@@ -40,7 +40,7 @@ Header:
 
 > Content-type: {SHA1-Payload}
 
-Resposta:
+Body:
 ```Javascript
 {
   "titulo": "Requerimento de aposentadoria",
