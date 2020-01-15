@@ -2,7 +2,7 @@
 
 # Documentos do Processo
 
-### POST /v1/documento/{processo_id}/
+### POST /v1/processo/{processo_id}/documento/
 Cria um documento novo e o vincula a um processo
 
 - Verificar se o usuário possui permissão para acessar este recurso ou retornar status-code 401
@@ -27,7 +27,7 @@ Resposta:
 
 > 201 | 401 | 403 | 404 
 
-### POST /v1/documento/{documento_id}/processo/{processo_id}/revision/
+### POST /v1/processo/{processo_id}/documento/{documento_id}/revision/
 Cria uma nova revisão para um documento já existente de um processo
 
 - Verificar se o usuário possui permissão para acessar este recurso ou retornar status-code 401
