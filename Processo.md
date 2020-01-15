@@ -52,7 +52,7 @@ Resposta:
 > 200 | 401 | 403 | 404 
 
 ### DELETE /v1/processo/{processo_id}/documento/{documento_id}/
-Desativa o vinculo de um documento com um processo
+Desativa o vinculo entre um documento e um processo
 
 - Verificar se o usuário possui permissão para acessar este recurso ou retornar status-code 401
 - Verificar na collection [processo](https://github.com/GrupoBRA/Processos-Doc/wiki/DocumentoModel) se existe um registro ativo para  a processo_id informada ou retornar 404
