@@ -1,4 +1,4 @@
-# Fatores de atualização montária
+# Fatores de atualização monetária
 
 ### POST /v1/fatores/
 
