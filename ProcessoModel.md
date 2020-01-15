@@ -8,6 +8,10 @@ Collection a ser utilizada para armazenar todos os dados acerca de um processo e
   "data_hora": "2018-03-30T00:00:00.000Z",
   "tipo": "aposentadoria/pensao",
   "beneficio": "aposentadoria por idade/pensao por morte",
+  "interessado": {
+    "pf_id": "{snowflake_id}",
+    "servidor_id": "{snowflake_id}"
+  },
   "meta_processo": [
     {
       "numero": "930/2020",
