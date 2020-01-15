@@ -12,6 +12,7 @@ Cria um documento novo e o vincula a um processo
 
 Header: 
 > Authorizarion: Bearer {JWT}
+
 > Content-type: {SHA1-Payload}
 
 Resposta:
@@ -36,6 +37,7 @@ Cria uma nova revisão para um documento já existente de um processo
 
 Header: 
 > Authorizarion: Bearer {JWT}
+
 > Content-type: {SHA1-Payload}
 
 Resposta:
