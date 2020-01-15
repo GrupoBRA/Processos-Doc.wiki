@@ -9,6 +9,7 @@ Collection utilizada para armazenar as inforamções de um documento de texto
   "data_hora": "2018-03-30T00:00:00.000Z",
   "tipo": "auto|input",
   "template_id": "{snowflake_id}|null",
+  "processo_id": "{snowflake_id}",
   "revisoes": [
     {
       "id": "{3-bytes-hex}",
