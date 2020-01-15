@@ -8,6 +8,7 @@
 
 Header: 
 > Authorizarion: Bearer {JWT}
+
 > Content-Checksum: {SHA1-Payload}
 
 Body:
