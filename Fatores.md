@@ -12,17 +12,17 @@ Header:
 
 Body:
 ```Javascript
-    {
-        "portaria": "Portaria SEPRT/ME 1406/2019", // texto simples
-        "publicacao": "2019-12-16", // data
-        "fatores": [
-            {
-              "mes": 7,  // int(2):  1-12
-              "ano": 1994,  // int(4): 1 - 9999
-              "fator": 7.94933  // float(10,2)
-            }
-        ]
-    }
+{
+    "portaria": "Portaria SEPRT/ME 1406/2019", // texto simples
+    "publicacao": "2019-12-16", // data
+    "fatores": [
+        {
+          "mes": 7,  // int(2):  1-12
+          "ano": 1994,  // int(4): 1 - 9999
+          "fator": 7.94933  // float(10,2)
+        }
+    ]
+}
 ```
 Resposta:
 
@@ -38,21 +38,22 @@ Resposta:
 
 Header: 
 > Authorizarion: Bearer {JWT}
+
 > Content-Checksum: {SHA1-Payload}
 
 Body:
 ```Javascript
-    {
-        "portaria": "Portaria SEPRT/ME 1406/2019", // texto simples
-        "publicacao": "2019-12-16", // data
-        "fatores": [
-            {
-              "mes": 7,  // int(2):  1-12
-              "ano": 1994,  // int(4): 1 - 9999
-              "fator": 7.94933  // float(10,2)
-            }
-        ]
-    }
+{
+    "portaria": "Portaria SEPRT/ME 1406/2019", // texto simples
+    "publicacao": "2019-12-16", // data
+    "fatores": [
+        {
+          "mes": 7,  // int(2):  1-12
+          "ano": 1994,  // int(4): 1 - 9999
+          "fator": 7.94933  // float(10,2)
+        }
+    ]
+}
 ```
 Resposta:
 
