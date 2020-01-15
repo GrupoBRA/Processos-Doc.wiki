@@ -8,6 +8,7 @@ Cria um documento novo e o vincula a um processo
 - Verificar se o usuário possui permissão para acessar este recurso ou retornar status-code 401
 - Validar o input ou retornar status-code 406
 -   Inserir os dados na collection  [documento](https://github.com/GrupoBRA/Processos-Doc/wiki/DocumentoModel)
+- Insere os dados do documento criado no array "documentos" da collection [processo](https://github.com/GrupoBRA/Processos-Doc/wiki/ProcessoModel)
 
 Header: 
 > Authorizarion: Bearer {JWT}
