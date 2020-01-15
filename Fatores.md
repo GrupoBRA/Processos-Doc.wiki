@@ -45,7 +45,7 @@ Resposta:
     "data": {
         "ProcessosAPI":[
             {
-	            "id": "{snowflake_id}",
+	        "id": "{snowflake_id}",
                 "portaria": "Portaria SEPRT/ME 1406/2019", // texto simples
                 "publicacao": "2019-12-16", // data
                 "fatores": [
