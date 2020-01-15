@@ -67,3 +67,21 @@ Resposta:
 Resposta:
 
 > 204 | 401 | 403 | 404 
+
+### HEAD /v1/processo/{processo_id}/documento/{documento_id}/
+Recria o vinculo entre um documento e um processo
+
+- Verificar se o usuário possui permissão para acessar este recurso ou retornar status-code 401
+- Verificar na collection [processo](https://github.com/GrupoBRA/Processos-Doc/wiki/DocumentoModel) se existe um registro ativo para  a processo_id informada ou retornar 404
+- Verificar no documento encontrado se existe um registro ***inativo*** para a documento_id informada ou retornar status-code 405
+- Atualizar o documento reativando o registro da documento_id informada
+
+Header: 
+> Authorizarion: Bearer {JWT}
+
+Resposta:
+(empty)
+
+Resposta:
+
+> 200 | 401 | 403 | 404 
