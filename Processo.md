@@ -1,0 +1,49 @@
+# Processo
+
+# Documentos do Processo
+
+### POST /v1/documento/{processo_id}/
+Cria um documento novo e o vincula a um processo
+
+- Verificar se o usuário possui permissão para acessar este recurso ou retornar status-code 401
+- Validar o input ou retornar status-code 406
+-   Inserir os dados na collection  [documento](https://github.com/GrupoBRA/Processos-Doc/wiki/DocumentoModel)
+
+Header: 
+> Authorizarion: Bearer {JWT}
+> Content-type: {SHA1-Payload}
+
+Resposta:
+```Javascript
+{
+  "template_id": "{snowflake_id}|null", // string(30) ou null
+  "titulo": "Declaração de não acúmulo de cargos", // string(100)
+  "content": "" // Texto completo podendo conter HTML/CSS
+}
+```
+Resposta:
+
+> 201 | 401 | 403 | 404 
+
+### POST /v1/documento/{documento_id}/processo/{processo_id}/revision/
+Cria uma nova revisão para um documento já existente de um processo
+
+- Verificar se o usuário possui permissão para acessar este recurso ou retornar status-code 401
+- Verificar na collection [documento](https://github.com/GrupoBRA/Processos-Doc/wiki/DocumentoModel) se existe um registro para  as ids informadas ou retornar 404
+- Validar o input ou retornar status-code 406
+-   Atualizar o documento criando uma nova revisão com os dados informados
+
+Header: 
+> Authorizarion: Bearer {JWT}
+> Content-type: {SHA1-Payload}
+
+Resposta:
+```Javascript
+{
+  "titulo": "Requerimento de aposentadoria",
+  "content": "" // Texto completo podendo conter HTML/CSS
+}
+```
+Resposta:
+
+> 200 | 401 | 403 | 404 
