@@ -29,6 +29,39 @@ Resposta:
 
 > 201 | 401 | 403 | 404 | 405 | 406 
 
+### GET /v1/fatores/
+
+- Verificar se o usuário possui permissão para acessar este recurso ou retornar status-code 401
+- Verificar se para a entidade do token do usuário existe fatores ou retornar status-code 404
+
+Header: 
+> Authorizarion: Bearer {JWT}
+
+> Content-Checksum: {SHA1-Payload}
+
+Body:
+```Javascript
+{
+  "success": true,
+  "data": {
+    "ProcessosAPI": [
+        "id": "12335124124124312341243"
+        "portaria": "Portaria SEPRT/ME 1406/2019", // texto simples
+        "publicacao": "2019-12-16", // data
+        "fatores": [
+            {
+                "mes": 7,  // int(2):  1-12
+                "ano": 1994,  // int(4): 1 - 9999
+                "fator": 7.94933  // float(10,2)
+            }
+        ],
+    ]
+}
+```
+Resposta:
+
+> 200 | 401 | 403 | 404 
+
 ### PUT /v1/fatores/{id}/
 
 - Verificar se o usuário possui permissão para acessar este recurso ou retornar status-code 401
