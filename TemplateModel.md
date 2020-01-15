@@ -1,3 +1,5 @@
+Collection utilizada para armazenar os templates de documentos gerados automaticamente pelo sistema.
+
 ```Javascript
 {
   "oid": "3a95c3e244e390e7ca8ced6d3abc0b",
