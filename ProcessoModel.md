@@ -33,13 +33,13 @@ Collection a ser utilizada para armazenar todos os dados acerca de um processo e
   "arquivos": [
     {
       "id": "{snowflake_id}",
-      "name": "copia_do_RG_frente_verso.jpg"
+      "nome": "copia_do_RG_frente_verso.jpg"
     }
   ],
   "documentos": [
     {
       "id": "{snowflake_id}",
-      "name": "Declaração de acordo e ciência",
+      "nome": "Declaração de acordo e ciência",
       "tipo": "auto|input",  //auto: Gerado pelo sistema com base em templates. input: Criado através de input do usuário
       "status": [
         {
