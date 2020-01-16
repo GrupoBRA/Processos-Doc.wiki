@@ -58,7 +58,7 @@ Altera o status de um processo já aberto, seja aposentadoria ou pensão.
 Body: 
 ```Javascript
 {
-  "status": "DEFERIDO", // string(30): ABERTO|DEFERIDO|ENVIADO_TCE|INDEFERIDO_TCE|IMPROCEDENTE_TCE|HOMOLOGADO_TCE
+  "status": "DEFERIDO" // string(30): ABERTO|DEFERIDO|ENVIADO_TCE|INDEFERIDO_TCE|IMPROCEDENTE_TCE|HOMOLOGADO_TCE
 }
 ```
 
