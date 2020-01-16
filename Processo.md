@@ -23,6 +23,25 @@ Body:
 Resposta:
 > 201 | 400 | 401 | 405 | 406 | 409
 
+### PATCH /v1/processo/{processo_id}/meta/
+Altera os meta-dados de um processo já aberto, seja aposentadoria ou pensão.
+
+- Verificar se o usuário possui permissão para acessar este recurso ou retornar status-code 401
+- Verificar na collection [processo](https://github.com/GrupoBRA/Processos-Doc/wiki/ProcessoModel) se  existe um processo registrado para a id informada, senão retornar status-code 404
+- Validar o input ou retornar status-code 406
+- Atualizar os dados no documento e retornar status-code 200.
+
+Body: 
+```Javascript
+{
+  "numero": "930/2020", // string(30)
+  "data_processo": "2020-01-31", // date
+  "incapacidade_em_atividade": false, // bool - apenas para benefício de aposentadoria por incapacidade
+}
+```
+
+Resposta:
+> 200 | 400 | 401 | 405 | 406 | 409
 
 # Documentos do Processo
 
