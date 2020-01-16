@@ -1,4 +1,28 @@
 # Processo
+### POST /v1/processo/
+Registra a abertura de um processo de concessão de benefício, seja aposentadoria ou pensão.
+
+- Verificar se o usuário possui permissão para acessar este recurso ou retornar status-code 401
+- Verificar na collection [processo](https://github.com/GrupoBRA/Processos-Doc/wiki/ProcessoModel) se  não existe um processo do mesmo tipo(tipo_processo) a ser aberto para o mesmo interessado(pf_id + servidor_id), senão retornar status-code 409
+- Verificar se o servidor atende aos requisitos de elegibilidade para o beneficio selecionado, senão retonar status-code 405.
+- Validar o input ou retornar status-code 406
+- Inserir os dados na collection processo e retornar status-code 201.
+
+Body: 
+```Javascript
+{
+  "pf_id": "{snowflake_id}", // string(30)
+  "servidor_id": "{snowflake_id}" // string(30)
+  "tipo_processo": "aposentadoria", // string(30)
+  "beneficio_id": "{snowflake_id}", // string(30) [BeneficioModel](https://github.com/GrupoBRA/Processos-Doc/wiki/BeneficioModel)
+  "numero": "930/2020", //
+  "data_processo": "2020-01-31"
+}
+```
+
+Resposta:
+> 201 | 400 | 401 | 405 | 406 | 409
+
 
 # Documentos do Processo
 
