@@ -8,7 +8,7 @@ Collection utilizada para armazenar as meta-informações como regras de aplicab
   "data_hora": "2018-03-30T00:00:00.000Z",
   "tipo_beneficio": "aposentadoria/pensao",
   "nome_beneficio": "Aposentadoria por Idade",
-  "documentos_default": [
+  "documentos_auto": [
     {
       "titulo": "requerimento de documentação funcional",
       "template_id": "{snowflake_id}",
