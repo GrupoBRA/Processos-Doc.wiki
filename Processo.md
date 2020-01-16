@@ -46,6 +46,25 @@ Body:
 Resposta:
 > 200 | 400 | 401 | 406 | 409
 
+### PATCH /v1/processo/{processo_id}/status/
+Altera o status de um processo já aberto, seja aposentadoria ou pensão.
+
+- Verificar se o usuário possui permissão para acessar este recurso ou retornar status-code 401
+- Verificar na collection [processo](https://github.com/GrupoBRA/Processos-Doc/wiki/ProcessoModel) se  existe um processo registrado para a id informada, senão retornar status-code 404
+- Verificar se o status atual do processo é diferente do que está sendo inforamdo, senão retornar status-code 409
+- Validar o input ou retornar status-code 406
+- Atualizar os dados no processo e retornar status-code 200
+
+Body: 
+```Javascript
+{
+  "status": "DEFERIDO", // string(30): ABERTO|DEFERIDO|ENVIADO_TCE|INDEFERIDO_TCE|IMPROCEDENTE_TCE|HOMOLOGADO_TCE
+}
+```
+
+Resposta:
+> 200 | 400 | 401 | 406 | 409
+
 # Documentos do Processo
 
 ### POST /v1/processo/{processo_id}/documento/
