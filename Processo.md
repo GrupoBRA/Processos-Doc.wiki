@@ -1,5 +1,5 @@
 
-# Processo
+# Abertura do processo
 
 ### POST /v1/processo/
 Registra a abertura de um processo de concessão de benefício, seja aposentadoria ou pensão.
