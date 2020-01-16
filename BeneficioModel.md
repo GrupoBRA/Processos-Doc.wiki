@@ -26,25 +26,25 @@ Collection utilizada para armazenar as meta-informações como regras de aplicab
   "regras_elegibilidade": [], // Em análise
   "regras_calculo": [
     {
-      "constraints": [
+      "requerimentos": [
         {
           "default": true
         }
       ],
-      "steps": [
+      "passos": [
         [
           {
             "tipo": "media",
             "media": 60
           },
           {
-            "tipo": "bonus",
+            "tipo": "bonus", // Vide descrição abaixo
             "bonus": {
-              "tipo": "contribuicao",
-              "min": 20,
-              "max": null,
-              "bonus": 2,
-              "step": 1
+              "parametro": "contribuicao", // Parâmetro temporal, que será utilizado para calcular o bônus do servidor: idade ou tempo de contribuição
+              "min": 21, // Valor minimo do parametro que o servidor deve poussuir para aplicação do bônus
+              "max": null, // Valor máximo do parametro para multiplicação
+              "bonus": 2, // Porcentagem a ser multiplicada pela unidade de multiplicação
+              "unidade": 1  // Unidade de multiplição
             }
           }
         ]
@@ -53,3 +53,4 @@ Collection utilizada para armazenar as meta-informações como regras de aplicab
   ]
 }
 ```
+Descrição da seção bonus: Bônus de ***2***% ao ano para cada ***1*** ano que ultrapassar os ***20*** anos de ***contribuição***, até o limite de ***infinito***.
