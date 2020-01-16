@@ -178,7 +178,7 @@ Resposta:
 
 > 201 | 401 | 403 | 404 
 
-### PUT /v1/processo/{processo_id}/arquivo/{file_id}/renomear/
+### PATCH /v1/processo/{processo_id}/arquivo/{file_id}/renomear/
 Altera o nome de exibição de arquivo já vinculado a um processo
 
 - Verificar se o usuário possui permissão para acessar este recurso, senão retornar status-code 401
