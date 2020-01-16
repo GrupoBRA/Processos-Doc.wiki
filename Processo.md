@@ -223,7 +223,7 @@ Retorna e reserva o número disponível para criação do próximo processo
 - Verificar se o usuário possui permissão para acessar este recurs, senão retornar status-code 401
 - Recuperar o próximo número de processo para a entidade concessora, conforme o Token do usuário e reservar esse número para que na próxima requisição a este end-point ele não esteja mais disponível.
 - Retornar os dados conforme o modelo abaixo:
-- 
+
 Header: 
 > Authorizarion: Bearer {JWT}
 
