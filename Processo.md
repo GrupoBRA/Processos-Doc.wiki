@@ -29,7 +29,7 @@ Altera os meta-dados de um processo já aberto, seja aposentadoria ou pensão.
 - Verificar se o usuário possui permissão para acessar este recurso ou retornar status-code 401
 - Verificar na collection [processo](https://github.com/GrupoBRA/Processos-Doc/wiki/ProcessoModel) se  existe um processo registrado para a id informada, senão retornar status-code 404
 - Validar o input ou retornar status-code 406
-- Atualizar os dados no documento e retornar status-code 200.
+- Atualizar os dados no processo e retornar status-code 200.
 
 Body: 
 ```Javascript
