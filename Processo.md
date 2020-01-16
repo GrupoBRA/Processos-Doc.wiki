@@ -14,7 +14,7 @@ Body:
   "pf_id": "{snowflake_id}", // string(30)
   "servidor_id": "{snowflake_id}" // string(30)
   "tipo_processo": "aposentadoria", // string(30)
-  "beneficio_id": "{snowflake_id}", // string(30) [BeneficioModel](https://github.com/GrupoBRA/Processos-Doc/wiki/BeneficioModel)
+  "beneficio_id": "{snowflake_id}", // string(30) BeneficioModel
   "numero": "930/2020", //
   "data_processo": "2020-01-31"
 }
