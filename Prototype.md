@@ -13,22 +13,20 @@ calculo1 = {
         }
       ],
       "steps": [
-        [
-          {
-            "tipo": "media",
-            "media": 60
-          },
-          {
-            "tipo": "bonus",
-            "bonus": {
-              "tipo": "contribuicao",
-              "min": 20,
-              "max": null,
-              "bonus": 2,
-              "step": 1
-            }
+        {
+          "tipo": "media",
+          "media": 60
+        },
+        {
+          "tipo": "bonus",
+          "bonus": {
+            "tipo": "contribuicao",
+            "min": 20,
+            "max": null,
+            "bonus": 2,
+            "step": 1
           }
-        ]
+        }
       ]
     },
     {
@@ -41,12 +39,10 @@ calculo1 = {
         }
       ],
       "steps": [
-        [
-          {
-            "tipo": "media",
-            "media": 100
-          }
-        ]
+        {
+          "tipo": "media",
+          "media": 100
+        }
       ]
     }
   ]
@@ -64,22 +60,20 @@ calculo2 = {
         }
       ],
       "steps": [
-        [
-          {
-            "tipo": "media",
-            "media": 60
-          },
-          {
-            "tipo": "bonus",
-            "bonus": {
-              "tipo": "contribuicao",
-              "min": 20,
-              "max": null,
-              "bonus": 2,
-              "step": 1
-            }
+        {
+          "tipo": "media",
+          "media": 60
+        },
+        {
+          "tipo": "bonus",
+          "bonus": {
+            "tipo": "contribuicao",
+            "min": 20,
+            "max": null,
+            "bonus": 2,
+            "step": 1
           }
-        ]
+        }
       ]
     }
   ]
@@ -98,22 +92,20 @@ calculo3 = {
         }
       ],
       "steps": [
-        [
-          {
-            "tipo": "media",
-            "media": 60
-          },
-          {
-            "tipo": "bonus",
-            "bonus": {
-              "tipo": "contribuicao",
-              "min": 20,
-              "max": null,
-              "bonus": 2,
-              "step": 1
-            }
+        {
+          "tipo": "media",
+          "media": 60
+        },
+        {
+          "tipo": "bonus",
+          "bonus": {
+            "tipo": "contribuicao",
+            "min": 20,
+            "max": null,
+            "bonus": 2,
+            "step": 1
           }
-        ]
+        }
       ]
     },
     {
@@ -128,12 +120,10 @@ calculo3 = {
         }
       ],
       "steps": [
-        [
-          {
-            "tipo": "paridade",
-            "media": null
-          }
-        ]
+        {
+          "tipo": "paridade",
+          "media": null
+        }
       ]
     }
   ]
@@ -151,20 +141,18 @@ calculo4 = {
         }
       ],
       "steps": [
-        [
-          {
-            "media": 60
-          },
-          {
-            "bonus": {
-              "tipo": "contribuicao",
-              "min": 25,
-              "max": null,
-              "bonus": 2,
-              "step": 1
-            }
+        {
+          "media": 60
+        },
+        {
+          "bonus": {
+            "tipo": "contribuicao",
+            "min": 25,
+            "max": null,
+            "bonus": 2,
+            "step": 1
           }
-        ]
+        }
       ]
     }
   ]
