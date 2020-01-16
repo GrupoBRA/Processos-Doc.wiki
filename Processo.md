@@ -41,7 +41,7 @@ Body:
 ```
 
 Resposta:
-> 200 | 400 | 401 | 405 | 406 | 409
+> 200 | 400 | 401 | 406 | 409
 
 # Documentos do Processo
 
@@ -67,7 +67,7 @@ Body:
 ```
 Resposta:
 
-> 201 | 401 | 403 | 404 
+> 201 | 400 | 401 | 403 | 404 | 406
 
 ### POST /v1/processo/{processo_id}/documento/{documento_id}/revision/
 Cria uma nova revisão para um documento já existente de um processo
@@ -91,7 +91,7 @@ Body:
 ```
 Resposta:
 
-> 200 | 401 | 403 | 404 
+> 200 | 400 | 401 | 403 | 404 | 406
 
 ### DELETE /v1/processo/{processo_id}/documento/{documento_id}/
 Desativa o vinculo entre um documento e um processo
@@ -109,7 +109,7 @@ Resposta:
 
 Resposta:
 
-> 204 | 401 | 403 | 404 
+> 204 | 401 | 403 | 404 | 405
 
 ### HEAD /v1/processo/{processo_id}/documento/{documento_id}/
 Recria o vinculo entre um documento e um processo
@@ -127,4 +127,4 @@ Resposta:
 
 Resposta:
 
-> 200 | 401 | 403 | 404 
+> 200 | 401 | 403 | 404 | 405
