@@ -128,3 +128,89 @@ Resposta:
 Resposta:
 
 > 200 | 401 | 403 | 404 | 405
+
+# Arquivos do Processo
+
+### POST /v1/processo/{processo_id}/arquivo/
+Vincula um arquivo de documento a um processo
+
+- Verificar se o usuário possui permissão para acessar este recurs, senão retornar status-code 401
+- Validar o input ou retornar status-code 406
+-   Inserir os dados na collection  [documento](https://github.com/GrupoBRA/Processos-Doc/wiki/DocumentoModel)
+- Insere os dados do arquivo criado no array "arquivos" da collection [processo](https://github.com/GrupoBRA/Processos-Doc/wiki/ProcessoModel)
+
+Header: 
+> Authorizarion: Bearer {JWT}
+
+> Content-type: {SHA1-Payload}
+
+Body:
+```Javascript
+{
+  "file_id": "{snowflake_id}", // string(30)
+  "nome": "copia_do_rg" // string(255)
+}
+```
+Resposta:
+
+> 201 | 401 | 403 | 404 
+
+### PUT /v1/processo/{processo_id}/arquivo/{file_id}/renomear/
+Altera o nome de exibição de arquivo já vinculado a um processo
+
+- Verificar se o usuário possui permissão para acessar este recurso, senão retornar status-code 401
+- Verificar na collection [processo](https://github.com/GrupoBRA/Processos-Doc/wiki/DocumentoModel) se existe um registro ativo para  a processo_id informada, senão retornar 404
+- Verificar no documento encontrado se existe um registro ativo para a file_id informada, senão retornar status-code 405
+- Validar o input ou retornar status-code 406
+-   Atualizar os dados no processo criando um novo registrado com o nome informado
+
+Header: 
+> Authorizarion: Bearer {JWT}
+
+> Content-type: {SHA1-Payload}
+
+Body:
+```Javascript
+{
+  "nome": "Cópia do RG do Servidor"
+}
+```
+Resposta:
+
+> 200 | 401 | 403 | 404 | 405
+
+### DELETE /v1/processo/{processo_id}/arquivo/{file_id}/
+Desativa o vinculo entre um arquivo e um processo
+
+- Verificar se o usuário possui permissão para acessar este recurso, senão retornar status-code 401
+- Verificar na collection [processo](https://github.com/GrupoBRA/Processos-Doc/wiki/DocumentoModel) se existe um registro ativo para  a processo_id informada, senão retornar 404
+- Verificar no documento encontrado se existe um registro ativo para a documento_id informada, senão retornar status-code 405
+- Atualizar o documento desativando o registro da file_id informada
+
+Header: 
+> Authorizarion: Bearer {JWT}
+
+Resposta:
+(empty)
+
+Resposta:
+
+> 204 | 401 | 403 | 404 | 405
+
+### HEAD /v1/processo/{processo_id}/arquivo/{file_id}/
+Recria o vinculo entre um arquivo e um processo
+
+- Verificar se o usuário possui permissão para acessar este recurso, senão retornar status-code 401
+- Verificar na collection [processo](https://github.com/GrupoBRA/Processos-Doc/wiki/DocumentoModel) se existe um registro ativo para  a processo_id informada, senão retornar 404
+- Verificar no documento encontrado se existe um registro ***inativo*** para a file_id informada, senão retornar status-code 405
+- Atualizar o documento reativando o registro da documento_id informada
+
+Header: 
+> Authorizarion: Bearer {JWT}
+
+Resposta:
+(empty)
+
+Resposta:
+
+> 200 | 401 | 403 | 404 | 405
