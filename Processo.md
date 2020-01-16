@@ -214,3 +214,39 @@ Resposta:
 Resposta:
 
 > 200 | 401 | 403 | 404 | 405
+
+# Numeração do Processo
+
+### GET /v1/processo/numero/
+Retorna e reserva o número disponível para criação do próximo processo
+
+- Verificar se o usuário possui permissão para acessar este recurs, senão retornar status-code 401
+- Recuperar o próximo número de processo para a entidade concessora, conforme o Token do usuário e reservar esse número para que na próxima requisição a este end-point ele não esteja mais disponível.
+- Retornar os dados conforme o modelo abaixo:
+- 
+Header: 
+> Authorizarion: Bearer {JWT}
+
+Body:
+(empty)
+
+Resposta:
+
+> 200 | 401 | 403 
+
+### HEAD /v1/processo/numero/{numero}/disponibilidade/
+Verifica se um número de processo informado manualmente pelo usuário está disponível para utilização.
+
+- Verificar se o usuário possui permissão para acessar este recurso, senão retornar status-code 401
+- Verificar na collection [processo](https://github.com/GrupoBRA/Processos-Doc/wiki/DocumentoModel) se existe um registro ativo para  a processo_id informada, caso exista retornar 409
+- Retornar apenas status-code 200, sem conteúdo.
+
+Header: 
+> Authorizarion: Bearer {JWT}
+
+Resposta:
+(empty)
+
+Resposta:
+
+> 200 | 401 | 403 | 404 | 409
