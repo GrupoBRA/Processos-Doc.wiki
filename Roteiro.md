@@ -1,0 +1,57 @@
+
+# Roteiro do processo
+
+## Listagem da Grid
+
+1. Na tela inicial da aplicação, exibir uma Grid carregando os dados a partir do [end-point](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#get-v1processooffsetlimit).
+   * Caso não haja nenhum, exibir uma imagem/ícone no lugar da Grid, denotando a ausência de registros a serem exibidos.
+
+## Filtragem da grid
+
+Acima da grid, devem ser exibidos os seguintes controles:
+    1. Filtros
+    2. Imprimir
+    3. Exportar XLS
+    4. Buscar
+
+Suas ações são as seguintes:
+
+1. Deve exibir os campos disponíveis para busca e sempre que algum deles tiver seu valor alterado, submter uma requisição para o [end-point](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#post-v1processosearch) e listar os resultados retornados ou exibir a frase "Nenhum resultado encontrado..." logo abaixo dos headers da grid. Os campos para busca são:
+   * Número do processo
+   * Status do processo
+   * Intervalo de data de abertura do processo(Abertos entre data1 e data2)
+   * Tipo de processo(aposentadoria/pensão)
+   * Benefício(Regras de aposentadoria/pensão)
+  
+2. Botão para impressão dos processos listados na Grid com ou sem filtro
+
+3. Botão para exportação em XLS dos processos listados na Grid com ou sem filtro
+
+4. Botão para habiliar o campo de busca por texto entro os registros já listados na Grid.
+
+## Abertura
+
+1. Ao abrir um processo, assim que o usuário informar os dados de interessado(pf_id + servidor_id), tipo(aposentadoria/pensão), benefício(Regras) e a data de abertura do processo, o client deve enviar uma requisição para o [end-point](https://github.com/GrupoBRA/Processos-Doc/wiki/Simul%C3%A7%C3%A3o#post-v1simuladorbeneficio_id) utilizando a data do processo como data da simulação, verificar o resultado da simulação  e prosseguir da seguinte forma 
+
+   * Se for ***false***, exibir uma mensagem dizendo que o servidor informado não atende aos requisitos de elegibilidade para o benefício selecionado, e um botão para download do relatório da simulação, que será retornado pelo end-point.
+   * Se for ***true***, seguir para o passo 2.
+
+2. Enviar uma requisiçã o para o este [end-ponint](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#get-v1processonumero) e preencher o campo número do processo  com o valor retornado. Caso o usuário deseje, ele poderá informar manualmente um número de processo diferente, porém a disponibilidade desse número deve ser verificada pelo [end-point](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#head-v1processonumeronumerodisponibilidade).
+    * Se o status-code retornado for 409, o botão de envio do processo deve ser desativado e uma mensagem sobre a indisponibildiade do número deve ser exibida ao usuário.
+    * Se o retorno for 200, o usuário pode prosseguir.
+3. Qaundo o usuário clicar no botão de envio, enviar uma requisição para o [end-pont](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#post-v1processo)
+
+
+
+-  [Abrir  processo](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#post-v1processo)
+-  [Atualizar  processo](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#patch-v1processoprocesso_idmeta)
+- [Adicionar documentos](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#post-v1processoprocesso_iddocumento)
+- [Revisar documentos](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#post-v1processoprocesso_iddocumentodocumento_idrevision)
+- Reprocessar documentos automaticos
+- [Deletar documentos](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#delete-v1processoprocesso_iddocumentodocumento_id)
+- [Restaurar documentos deletados](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#head-v1processoprocesso_iddocumentodocumento_id)
+- [Adicionar arquivos](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#post-v1processoprocesso_idarquivo)
+- [Renomear arquivos](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#patch-v1processoprocesso_idarquivofile_idrenomear)
+- [Deletar arquivos](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#delete-v1processoprocesso_idarquivofile_id)
+- [Restaurar arquivos deletados](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#head-v1processoprocesso_idarquivofile_id)
+- 
