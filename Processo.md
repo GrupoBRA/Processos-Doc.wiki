@@ -127,6 +127,24 @@ Resposta:
 
 > 200 | 400 | 401 | 403 | 404 | 406
 
+### POST /v1/processo/{processo_id}/documento/{documento_id}/reconstruir-auto/
+Reprocessa um documento automatizado que foi gerado a partir de templates pré-configurados, carregando valores atualizados para todas as variáveis presentes no template.
+
+- Verificar se o usuário possui permissão para acessar este recurso, senão retornar status-code 401
+- Verificar na collection [documento](https://github.com/GrupoBRA/Processos-Doc/wiki/DocumentoModel) se existe um registro para  as ids informadas ou retornar 404
+- Verificar se o documento localizado é do tipo "auto", senão retornar status-code 405
+- Executar o procedimento para processamento de documentos a partir de um template, apenas para este documento.
+
+Header: 
+> Authorizarion: Bearer {JWT}
+
+Body:
+(empty)
+
+Resposta:
+
+> 200 | 400 | 401 | 403 | 404 | 406
+
 ### DELETE /v1/processo/{processo_id}/documento/{documento_id}/
 Desativa o vinculo entre um documento e um processo
 
