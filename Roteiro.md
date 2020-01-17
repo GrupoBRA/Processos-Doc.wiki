@@ -45,12 +45,32 @@ Suas ações são as seguintes:
 
 ## Listagem de um processo em andamento
 
-Ao carregar  página de um processo, listar os dados pela sua id através do [end-point](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#get-v1processoprocesso_id). 
+1. Ao carregar  página de um processo, listar os dados pela sua id através do [end-point](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#get-v1processoprocesso_id). 
+
+2. A exibição do processo para manuseio, se dará em 2(duas) abas, uma denominada "Documentos do Processo" e outra "Dados do Processo"
+
+### Documentos do processo
+
+- Deve exibir ícones de ação em massa sobre todos documentos: 
+	   * [Imprimir](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#post-v1processoprocesso_iddocumentoimprimir)
+
+- Deve exibir um botão para criação de um novo [documento](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#post-v1processoprocesso_iddocumento)
+
+- Deve exibir um seletor para [tramitação](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#patch-v1processoprocesso_idstatus) do processo entre as fases possíveis.
+
+- Deve exibir uma grid com todos os documentos e arquivos do processo com ***status ativo***, seguindo o parâmetro "ordem" de cada documento/arquivo, sendo que os documentos com valores menores devem ser exibidos no topo. Cada documento deve permitir as seguintes ações individuais:
+    * [Reordenar](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#patch-v1processoprocesso_iddocumentoreordenar)
+    * [Reprocessar](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#post-v1processoprocesso_iddocumentodocumento_idreconstruir-auto), quando for do tipo "auto"
+    * [Imprimir](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#post-v1processoprocesso_iddocumentoimprimir)
+    * [Alterar](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#post-v1processoprocesso_iddocumentodocumento_idrevision)
+    * [Renomear](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#patch-v1processoprocesso_idarquivofile_idrenomear), quando for um arquivo
+    * [Deletar](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#delete-v1processoprocesso_idarquivofile_id)
+
+
 
 ## Ações de um processo
 Com o processo já aberto as ações possíveis são as seguintes:
 
--  [Abrir  processo](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#post-v1processo)
 -  [Atualizar  processo](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#patch-v1processoprocesso_idmeta)
 - [Adicionar documentos](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#post-v1processoprocesso_iddocumento)
 - [Revisar documentos](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#post-v1processoprocesso_iddocumentodocumento_idrevision)
@@ -61,4 +81,4 @@ Com o processo já aberto as ações possíveis são as seguintes:
 - [Renomear arquivos](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#patch-v1processoprocesso_idarquivofile_idrenomear)
 - [Deletar arquivos](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#delete-v1processoprocesso_idarquivofile_id)
 - [Restaurar arquivos deletados](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#head-v1processoprocesso_idarquivofile_id)
-
+- [Tramita](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#patch-v1processoprocesso_idstatus) o processo entre os estados possíveis
