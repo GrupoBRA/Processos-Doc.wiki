@@ -39,19 +39,26 @@ Suas ações são as seguintes:
 2. Enviar uma requisiçã o para o este [end-ponint](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#get-v1processonumero) e preencher o campo número do processo  com o valor retornado. Caso o usuário deseje, ele poderá informar manualmente um número de processo diferente, porém a disponibilidade desse número deve ser verificada pelo [end-point](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#head-v1processonumeronumerodisponibilidade).
     * Se o status-code retornado for 409, o botão de envio do processo deve ser desativado e uma mensagem sobre a indisponibildiade do número deve ser exibida ao usuário.
     * Se o retorno for 200, o usuário pode prosseguir.
-3. Qaundo o usuário clicar no botão de envio, enviar uma requisição para o [end-pont](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#post-v1processo)
+3. Qaundo o usuário clicar no botão de envio, enviar uma requisição para o [end-pont](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#post-v1processo) e avaliar o retorno:
+   * Caso seja diferente de 201, exibir um ***toast*** com a mensagem "Não foi possível atender a sua solicitação no momento...tente novamente em instantes."
+   * Caso seja 200, seguir para o próximo tópico.
 
+## Listagem de um processo em andamento
 
+Ao carregar  página de um processo, listar os dados pela sua id através do [end-point](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#get-v1processoprocesso_id). 
+
+## Ações de um processo
+Com o processo já aberto as ações possíveis são as seguintes:
 
 -  [Abrir  processo](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#post-v1processo)
 -  [Atualizar  processo](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#patch-v1processoprocesso_idmeta)
 - [Adicionar documentos](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#post-v1processoprocesso_iddocumento)
 - [Revisar documentos](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#post-v1processoprocesso_iddocumentodocumento_idrevision)
-- Reprocessar documentos automaticos
+- [Reprocessar documentos automaticos](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#post-v1processoprocesso_iddocumentodocumento_idreconstruir-auto)
 - [Deletar documentos](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#delete-v1processoprocesso_iddocumentodocumento_id)
 - [Restaurar documentos deletados](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#head-v1processoprocesso_iddocumentodocumento_id)
 - [Adicionar arquivos](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#post-v1processoprocesso_idarquivo)
 - [Renomear arquivos](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#patch-v1processoprocesso_idarquivofile_idrenomear)
 - [Deletar arquivos](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#delete-v1processoprocesso_idarquivofile_id)
 - [Restaurar arquivos deletados](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#head-v1processoprocesso_idarquivofile_id)
-- 
+
