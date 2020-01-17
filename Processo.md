@@ -254,7 +254,16 @@ Body:
 (empty)
 
 Resposta:
-
+```Javascript
+{
+  "success": true,
+  "data": {
+    "ProcessosAPI": {
+      "numero": "001"
+    }
+  }
+}
+```
 > 200 | 401 | 403 
 
 ### HEAD /v1/processo/numero/{numero}/disponibilidade/
