@@ -238,11 +238,11 @@ Resposta:
 > 200 | 400 | 401 | 403 | 404
 
 ### PATCH /v1/processo/{processo_id}/documento/reordenar/
-Atualiza a ordem de exibição dos documentos de um processo
+Atualiza a ordem de exibição dos documentos e arquivos de um processo
 
 - Verificar se o usuário possui permissão para acessar este recurso, senão retornar status-code 401
 - Verificar na collection [processo](https://github.com/GrupoBRA/Processos-Doc/wiki/ProcessooModel) se existe um registro para cada uma das ids informadas ou retornar 404
-- Alterar o valor para o campo "ordem" de cada um dos documentos, conforme o input. A alteração deve ser executada ***in-place***, sem a necessidade de criar um histórico da alteração.
+- Alterar o valor para o campo "ordem" de cada um dos documentos/arquivos, conforme o input. A alteração deve ser executada ***in-place***, sem a necessidade de criar um histórico da alteração. Os documentos/arquivos que não estiverem na lista, são os inativos e não devem ser alterados.
 
 Header: 
 > Authorizarion: Bearer {JWT}
@@ -255,7 +255,7 @@ Body:
 {
   {documento_id}: 0,
   {documento_id}: 1,
-  {documento_id}: 2,
+  {arquivo_id}: 2,
   {documento_id}: 3,
   //...
 }
