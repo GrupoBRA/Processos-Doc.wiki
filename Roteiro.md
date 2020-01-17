@@ -47,7 +47,13 @@ Suas ações são as seguintes:
 
 1. Ao carregar  página de um processo, listar os dados pela sua id através do [end-point](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#get-v1processoprocesso_id). 
 
-2. A exibição do processo para manuseio, se dará em 2(duas) abas, uma denominada "Documentos do Processo" e outra "Dados do Processo"
+2. A exibição do processo para manuseio, se dará em 2(duas) abas, uma denominada "[Documentos do Processo](https://github.com/GrupoBRA/Processos-Doc/wiki/Roteiro#documentos-do-processo)" e outra "[Dados do Processo](https://github.com/GrupoBRA/Processos-Doc/wiki/Roteiro#dados-do-processo)"
+
+4. Caso o status atual do processo seja um dos citados abaixo, todas as operações de alteração do processo, seus documentos e arquivos, com exceção do status, devem ser desabilitadas e o processo deve assumir um comportamento ***read-only***:
+   * ENVIADO_TCE
+   * IMPROCEDENTE_TCE
+   * HOMOLOGADO_TCE
+
 
 ### Documentos do processo
 
