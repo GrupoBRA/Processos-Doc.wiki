@@ -66,7 +66,15 @@ Suas ações são as seguintes:
     * [Renomear](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#patch-v1processoprocesso_idarquivofile_idrenomear), quando for um arquivo
     * [Deletar](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#delete-v1processoprocesso_idarquivofile_id)
 
+### Dados do processo
 
+- Deve exibir um formulário com campos para [alteração dos parâmetros de um processo](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#patch-v1processoprocesso_idmeta):
+
+- Número do processo
+- Data de abertura do processo
+- Data da portaria
+- Data da concessão
+- incapacidade_em_atividade(apenas quando se tratar de processo de aposentadoria por incapacidade, geral ou transição)
 
 ## Ações de um processo
 Com o processo já aberto as ações possíveis são as seguintes:
