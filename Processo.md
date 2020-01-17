@@ -65,6 +65,8 @@ Body:
 Resposta:
 > 200 | 400 | 401 | 406 | 409
 
+---
+
 # Listagem dos processos
 
 ### GET /v1/processo/{offset}/{limit}/
@@ -181,6 +183,62 @@ Resposta:
 
 > 200 | 401 | 403 | 404 | 405
 
+### POST /v1/processo/{processo_id}/documento/{documento_id}/reconstruir-auto/
+Reprocessa um documento automatizado que foi gerado a partir de templates pré-configurados, carregando valores atualizados para todas as variáveis presentes no template.
+
+- Verificar se o usuário possui permissão para acessar este recurso, senão retornar status-code 401
+- Verificar na collection [documento](https://github.com/GrupoBRA/Processos-Doc/wiki/DocumentoModel) se existe um registro para  as ids informadas ou retornar 404
+- Verificar se o documento localizado é do tipo "auto", senão retornar status-code 405
+- Executar o procedimento para processamento de documentos a partir de um template, apenas para este documento.
+
+Header: 
+> Authorizarion: Bearer {JWT}
+
+Body:
+(empty)
+
+Resposta:
+
+> 200 | 400 | 401 | 403 | 404 | 406
+
+### POST /v1/processo/{processo_id}/documento/imprimir/
+Gera um arquivo PDF a partir dos conteúdos dos documentos informados e o disponibiliza para download.
+
+- Verificar se o usuário possui permissão para acessar este recurso, senão retornar status-code 401
+- Verificar na collection [documento](https://github.com/GrupoBRA/Processos-Doc/wiki/DocumentoModel) se existe um registro para  as ids informadas ou retornar 404
+- Executar o procedimento para gerar PDF a partir de um ou mais documentos de texto com logomarca da entidade e numeração de páginas.
+
+Header: 
+> Authorizarion: Bearer {JWT}
+
+> Content-type: {SHA1-Payload}
+
+Body:
+```Javascript
+[
+  {documento_id},
+  {documento_id},
+  {documento_id}
+  //...
+]
+```
+
+Resposta:
+```Javascript
+{
+  "success": true,
+  "data": {
+    "ProcessosAPI": {
+      "url_pdf": "{URL_ENCURTADA_BITLY}"
+    }
+  }
+}
+```
+
+> 200 | 400 | 401 | 403 | 404
+
+---
+
 # Arquivos do Processo
 
 ### POST /v1/processo/{processo_id}/arquivo/
@@ -266,6 +324,8 @@ Resposta:
 Resposta:
 
 > 200 | 401 | 403 | 404 | 405
+
+---
 
 # Numeração do Processo
 
