@@ -1,4 +1,3 @@
-
 # Abertura do processo
 
 ### POST /v1/processo/
@@ -65,6 +64,18 @@ Body:
 
 Resposta:
 > 200 | 400 | 401 | 406 | 409
+
+# Listagem dos processos
+
+### GET /v1/processo/{offset}/{limit}/
+Lista todos os processos de uma entidade de uma forma paginada, sem aplicar nenhum filtro.
+
+### GET /v1/processo/{processo_id}/
+Lista todos os dados de um processo pela id
+
+### POST /v1/processo/search/
+Executa uma busca entros todos os processos da entidade aplicando os criterios informados pelo usuário.
+
 
 # Documentos do Processo
 
