@@ -39,7 +39,9 @@ Body:
 {
   "numero": "930/2020", // string(30)
   "data_processo": "2020-01-31", // date
-  "incapacidade_em_atividade": false, // bool - apenas para benefício de aposentadoria por incapacidade
+  "data_portaria": "2020-15-01",
+  "data_concessao": "2020-31-01",
+  "incapacidade_em_atividade": false // bool - apenas para benefício de aposentadoria por incapacidade
 }
 ```
 
