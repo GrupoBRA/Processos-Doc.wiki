@@ -9,10 +9,10 @@
 ## Filtragem da grid
 
 Acima da grid, devem ser exibidos os seguintes controles:
-    1. Filtros
-    2. Imprimir
-    3. Exportar XLS
-    4. Buscar
+1. Filtros
+2. Imprimir
+3. Exportar XLS
+4. Buscar
 
 Suas ações são as seguintes:
 
