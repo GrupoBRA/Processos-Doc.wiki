@@ -1,4 +1,4 @@
-Collection utilizada para armazenar os dados da entidade, como suas configurações especificas, permissões de usuário, tabelas de salário minínimo e outras informações que podem ser únicas de cada órgão.
+Collection utilizada para armazenar os dados da entidade, como suas configurações especificas, permissões de usuário, tabelas de salário mínímo e outras informações que podem ser únicas de cada órgão.
 ```Javascript
 {
   "oid": "3a95c3e244e390e7ca8ced6d3abc0b",
