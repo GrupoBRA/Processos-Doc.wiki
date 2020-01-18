@@ -15,7 +15,7 @@
 
 # [Regras de aposentadoria](https://github.com/GrupoBRA/Processos-Doc/wiki/BeneficioModel)
 
-## [Requisitos de elegibilidade](https://github.com/GrupoBRA/Processos-Doc/wiki/BeneficioModel)
+## Requisitos de elegibilidade
 
 * Requisitos de idade
 * Requisitos de tempo de contribuição
