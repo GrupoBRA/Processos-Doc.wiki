@@ -41,14 +41,6 @@ Collection a ser utilizada para armazenar todos os dados acerca de um processo e
       "daa_hora": "2020-01-01 00:00:00"
     }
   ],
-  "arquivos": [
-    {
-      "id": "{snowflake_id}",
-      "nome": "copia_do_RG_frente_verso.jpg",
-      "uupfid": "{snowflake_id}",
-      "data_hora": "2020-01-01 00:00:00"
-    }
-  ],
   "documentos": [
     {
       "id": "{snowflake_id}",
@@ -63,6 +55,15 @@ Collection a ser utilizada para armazenar todos os dados acerca de um processo e
           "data_hora": "2020-01-01 00:00:00"
         }
       ]
+    }
+  ],
+  "arquivos": [
+    {
+      "id": "{snowflake_id}",
+      "ordem": 1,
+      "nome": "copia_do_RG_frente_verso.jpg",
+      "uupfid": "{snowflake_id}",
+      "data_hora": "2020-01-01 00:00:00"
     }
   ]
 }
