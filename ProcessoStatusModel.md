@@ -6,12 +6,12 @@ Collection a ser utilizada para armazenar os status de processo de forma configu
   "oeid": "3a95c3e244e390e7ca8ced6d3aXXXX",
   "status": [
     {
-      "name": "DESATIVADO",  // Status do sistema, todas as entidades devem possuí-lo por default
+      "name": "DESATIVADO",  // Status do sistema, todas as entidades devem possuí-lo por padrão
       "uupfid": "66eda041f016cc30f4987170ff0f9d",
       "data_hora": "2018-03-30T00:00:00.000Z"
     },
     {
-      "name": "ABERTO",
+      "name": "ABERTO", // Status do sistema, todas as entidades devem possuí-lo por padrão
       "uupfid": "66eda041f016cc30f4987170ff0f9d",
       "data_hora": "2018-03-30T00:00:00.000Z"
     },
