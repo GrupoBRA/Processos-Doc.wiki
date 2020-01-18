@@ -5,9 +5,8 @@ Registra a abertura de um processo de concessão de benefício, seja aposentador
 
 - Verificar se o usuário possui permissão para acessar este recurso ou retornar status-code 401
 - Verificar na collection [processo](https://github.com/GrupoBRA/Processos-Doc/wiki/ProcessoModel) se  não existe um processo do mesmo tipo(tipo_processo) a ser aberto para o mesmo interessado(pf_id + servidor_id) com status diferente de ***IMPROCEDENTE_TCE***, senão retornar status-code 409
-- Verificar se o servidor atende aos requisitos de elegibilidade para o beneficio selecionado, senão retonar status-code 405
+- Verificar através do **_SimuladorService_** se o servidor atende aos requisitos de elegibilidade para o beneficio selecionado, senão retonar status-code 405
 - Validar o input ou retornar status-code 406
-- Verificar
 - Inserir os dados na collection processo e retornar status-code 201
 - Gerar todos os documentos automáticos desse processo, conforme a lista "***documentos_auto***" em [BeneficioModel](https://github.com/GrupoBRA/Processos-Doc/wiki/BeneficioModel)
 
@@ -18,7 +17,7 @@ Body:
   "servidor_id": "{snowflake_id}" // string(30)
   "tipo_processo": "aposentadoria", // string(30)
   "beneficio_id": "{snowflake_id}", // string(30) BeneficioModel
-  "numero": "930/2020", // string(30)
+  "numero": "930/2020", // string(30) Não pode estar em uso por outro processo com status diferente de DESATIVADO
   "data_processo": "2020-01-31" // NÃO PODE ser MAIOR que a data atual
 }
 ```
