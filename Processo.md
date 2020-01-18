@@ -174,6 +174,7 @@ Desativa o vinculo entre um documento e um processo
 - Verificar se o usuário possui permissão para acessar este recurs, senão retornar status-code 401
 - Verificar na collection [processo](https://github.com/GrupoBRA/Processos-Doc/wiki/DocumentoModel) se existe um registro ativo para  a processo_id informada, senão retornar 404
 - Verificar no documento encontrado se existe um registro ativo para a documento_id informada, senão retornar status-code 405
+- Verificar se o objeto do documento encontrado no processo possui valor "_**false**_" para o campo "obrigatorio", senão retornar status-code 412
 - Atualizar o documento desativando o registro da documento_id informada
 
 Header: 
@@ -184,7 +185,7 @@ Resposta:
 
 Resposta:
 
-> 204 | 401 | 403 | 404 | 405
+> 204 | 401 | 403 | 404 | 405 | 412
 
 ### HEAD /v1/processo/{processo_id}/documento/{documento_id}/
 Recria o vinculo entre um documento e um processo
