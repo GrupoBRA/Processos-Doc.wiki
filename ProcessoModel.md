@@ -31,7 +31,7 @@ Collection a ser utilizada para armazenar todos os dados acerca de um processo e
   ],
   "status": [
     {
-      "id": "ABERTO|DEFERIDO|ENVIADO_TCE|INDEFERIDO_TCE|IMPROCEDENTE_TCE|HOMOLOGADO_TCE",
+      "id": "ABERTO|DEFERIDO|ENVIADO_TCE|INDEFERIDO_TCE|IMPROCEDENTE_TCE|HOMOLOGADO_TCE|DESATIVADO",
       "uupfid": "{snowflake_id}",
       "daa_hora": "2020-01-01 00:00:00"
     }
