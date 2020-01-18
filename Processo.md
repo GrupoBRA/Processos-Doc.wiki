@@ -389,9 +389,6 @@ Retorna e reserva o número disponível para criação do próximo processo
 Header: 
 > Authorizarion: Bearer {JWT}
 
-Body:
-(empty)
-
 Resposta:
 ```Javascript
 {
