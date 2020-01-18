@@ -37,7 +37,6 @@ Altera os meta-dados de um processo já aberto, seja aposentadoria ou pensão.
 Body: 
 ```Javascript
 {
-  "numero": "930/2020", // string(30)
   "data_processo": "2020-01-31", // date
   "data_portaria": "2020-15-01",
   "data_concessao": "2020-31-01",
