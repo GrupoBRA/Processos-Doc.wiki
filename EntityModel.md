@@ -85,43 +85,43 @@ Collection utilizada para armazenar os dados da entidade, como suas configuraç�
   "status": [
     {
       "id": "{3-bytes-hex}"
-      "name": "DESATIVADO",  // Status do sistema, todas as entidades devem possuí-lo por padrão
+      "nome": "DESATIVADO",  // Status do sistema, todas as entidades devem possuí-lo por padrão
       "uupfid": "66eda041f016cc30f4987170ff0f9d",
       "data_hora": "2018-03-30T00:00:00.000Z"
     },
     {
       "id": "{3-bytes-hex}"
-      "name": "ABERTO", // Status do sistema, todas as entidades devem possuí-lo por padrão
+      "nome": "ABERTO", // Status do sistema, todas as entidades devem possuí-lo por padrão
       "uupfid": "66eda041f016cc30f4987170ff0f9d",
       "data_hora": "2018-03-30T00:00:00.000Z"
     },
     {
       "id": "{3-bytes-hex}"
-      "name": "DEFERIDO",
+      "nome": "DEFERIDO",
       "uupfid": "66eda041f016cc30f4987170ff0f9d",
       "data_hora": "2018-03-30T00:00:00.000Z"
     },
     {
       "id": "{3-bytes-hex}"
-      "name": "ENVIADO_TCE",
+      "nome": "ENVIADO_TCE",
       "uupfid": "66eda041f016cc30f4987170ff0f9d",
       "data_hora": "2018-03-30T00:00:00.000Z"
     },
     {
       "id": "{3-bytes-hex}"
-      "name": "INDEFERIDO_TCE",
+      "nome": "INDEFERIDO_TCE",
       "uupfid": "66eda041f016cc30f4987170ff0f9d",
       "data_hora": "2018-03-30T00:00:00.000Z"
     },
     {
       "id": "{3-bytes-hex}"
-      "name": "IMPROCEDENTE_TCE",
+      "nome": "IMPROCEDENTE_TCE",
       "uupfid": "66eda041f016cc30f4987170ff0f9d",
       "data_hora": "2018-03-30T00:00:00.000Z"
     },
     {
       "id": "{3-bytes-hex}"
-      "name": "HOMOLOGADO_TCE",
+      "nome": "HOMOLOGADO_TCE",
       "uupfid": "66eda041f016cc30f4987170ff0f9d",
       "data_hora": "2018-03-30T00:00:00.000Z"
     }
