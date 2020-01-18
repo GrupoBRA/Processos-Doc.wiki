@@ -72,7 +72,7 @@ Remove um processo da listagem de processos, seja aposentadoria ou pensão.
 
 - Verificar se o usuário possui permissão para acessar este recurso ou retornar status-code 401
 - Verificar na collection [processo](https://github.com/GrupoBRA/Processos-Doc/wiki/ProcessoModel) se  existe um processo registrado para a id informada, senão retornar status-code 404
-- Atualizar a collection para que o processo fique com status de desativado, e retornar status-code 204.
+- Atualizar a collection para que o processo fique com status de _**DESATIVADO**_, e retornar status-code 204.
 
 Body: 
 ```Javascript
