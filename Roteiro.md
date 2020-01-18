@@ -76,7 +76,6 @@ Suas ações são as seguintes:
 
 - Deve exibir um formulário com campos para [alteração dos parâmetros de um processo](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#patch-v1processoprocesso_idmeta):
 
-- Número do processo
 - Data de abertura do processo
 - Data da portaria
 - Data da concessão
