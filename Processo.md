@@ -18,8 +18,8 @@ Body:
   "servidor_id": "{snowflake_id}" // string(30)
   "tipo_processo": "aposentadoria", // string(30)
   "beneficio_id": "{snowflake_id}", // string(30) BeneficioModel
-  "numero": "930/2020", //
-  "data_processo": "2020-01-31"
+  "numero": "930/2020", // string(30)
+  "data_processo": "2020-01-31" // NÃO PODE ser MAIOR que a data atual
 }
 ```
 
