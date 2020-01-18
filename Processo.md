@@ -224,7 +224,7 @@ Resposta:
 > 200 | 400 | 401 | 403 | 404 | 406
 
 ### POST /v1/processo/{processo_id}/documento/imprimir/
-Gera um arquivo PDF a partir dos conteúdos dos documentos informados e o disponibiliza para download.
+Gera um arquivo PDF a partir dos conteúdos dos documentos e arquivos informados e o disponibiliza para download.
 
 - Verificar se o usuário possui permissão para acessar este recurso, senão retornar status-code 401
 - Verificar na collection [documento](https://github.com/GrupoBRA/Processos-Doc/wiki/DocumentoModel) se existe um registro para  as ids informadas ou retornar 404
@@ -239,7 +239,7 @@ Body:
 ```Javascript
 [
   {documento_id},
-  {documento_id},
+  {arquivo_id},
   {documento_id}
   //...
 ]
