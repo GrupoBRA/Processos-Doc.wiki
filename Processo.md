@@ -92,14 +92,154 @@ Resposta:
 # Listagem dos processos
 
 ### GET /v1/processo/{offset}/{limit}/
+
 Lista todos os processos de uma entidade de uma forma paginada, sem aplicar nenhum filtro.
 
+- Verificar se o usuário possui permissão para acessar este recurs, senão retornar status-code 401
+- Recuperar todos os processos da a entidade concessora com status diferente de "***DESATIVADO***", conforme o Token do usuário e parâmetros de paginação ***offset*** e ***limit*** na url
+- Verificar se existe ao menos 1(um) processo a ser listado, senão retornar status-code 404
+- Retornar os dados conforme o modelo abaixo:
+
+Header:
+
+> Authorizarion: Bearer {JWT}
+
+Resposta:
+```Javascript
+{
+  "success": true,
+  "data": {
+    "ProcessosAPI": [
+      {
+        "numero": "930/2020",
+        "data_processo": "2020-01-01",
+        "tipo_processo": "aposentadoria",
+        "beneficio_id": "{snowflake_id}",
+        "status": "DEFERIDO",
+        "interessado": {
+          "pf_id": "{snowflake_id}",
+          "servidor_id": "{snowflake_id}",
+          "pensionistas": []
+        }
+      }
+    ]
+  }
+}
+```
+> 200 | 401 | 403 | 404
+
+
 ### GET /v1/processo/{processo_id}/
-Lista todos os dados de um processo pela id
+
+Lista todos os dados de um processo pela sua id.
+
+- Verificar se o usuário possui permissão para acessar este recurs, senão retornar status-code 401
+- Verificar se existe na collection processo um regitro para a id informada na url, senão retornar status-code 404
+- Retornar os dados conforme o modelo abaixo:
+
+Header:
+
+> Authorizarion: Bearer {JWT}
+
+Resposta:
+```Javascript
+{
+  "success": true,
+  "data": {
+    "ProcessosAPI": {
+      "tipo_processo": "aposentadoria",
+      "beneficio_id": "{snowflake_id}",
+      "interessado": {
+        "pf_id": "{snowflake_id}",
+        "servidor_id": "{snowflake_id}",
+        "pensionistas": []
+      },
+      "meta_processo": {
+        "numero": "930/2020",
+        "data_processo": "2020-01-01",
+        "data_portaria": "2020-15-01",
+        "data_concessao": "2020-31-01",
+        "uupfid": "{snowflake_id}",
+        "data_hora": "2018-03-30T00:00:00.000Z"
+      },
+      "meta_beneficio_processo": {
+        "incapacidade_em_atividade": false,
+        "uupfid": "{snowflake_id}",
+        "data_hora": "2018-03-30T00:00:00.000Z"
+      },
+      "status": {
+        "id": "DEFERIDO",
+        "uupfid": "{snowflake_id}",
+        "data_hora": "2020-01-01 00:00:00"
+      },
+      "documentos": {
+        "id": "{snowflake_id}",
+        "titulo": "Declaração de acordo e ciência",
+        "tipo": "auto",
+        "obrigatorio": true,
+        "ordem": 0,
+        "active": true,
+        "uupfid": "{snowflake_id}",
+        "data_hora": "2020-01-01 00:00:00"
+      },
+      "arquivos": {
+        "id": "{snowflake_id}",
+        "ordem": 1,
+        "nome": "copia_do_RG_frente_verso.jpg",
+        "uupfid": "{snowflake_id}",
+        "data_hora": "2020-01-01 00:00:00"
+      },
+      "author": {
+        "uupfid": "66eda041f016cc30f4987170ff0f9d",
+        "data_hora": "2018-03-30T00:00:00.000Z"
+      }
+    }
+  }
+}
+```
+> 200 | 401 | 403 | 404
 
 ### POST /v1/processo/search/
+
 Executa uma busca entros todos os processos da entidade aplicando os criterios informados pelo usuário.
 
+- Verificar se o usuário possui permissão para acessar este recurs, senão retornar status-code 401
+- Recuperar todos os processos da a entidade concessora com status diferente de "***DESATIVADO***", conforme o Token do usuário e parâmetros de busca: 
+    * Número do processo
+    * Status do processo
+    * Tipo de processo(aposentadoria/pensão)
+    * Tipo de benefício(regras de aposentadoria/pensão)
+    * Intervalos de data de abertura
+- Verificar se existe ao menos 1(um) processo a ser listado, senão retornar status-code 404
+- Retornar os dados conforme o modelo abaixo:
+
+Header:
+
+> Authorizarion: Bearer {JWT}
+
+Resposta:
+```Javascript
+{
+  "success": true,
+  "data": {
+    "ProcessosAPI": [
+      {
+        "numero": "930/2020",
+        "data_processo": "2020-01-01",
+        "tipo_processo": "aposentadoria",
+        "beneficio_id": "{snowflake_id}",
+        "status": "DEFERIDO",
+        "interessado": {
+          "pf_id": "{snowflake_id}",
+          "servidor_id": "{snowflake_id}",
+          "pensionistas": []
+        }
+      }
+    ]
+  }
+}
+```
+> 200 | 401 | 403 | 404
 
 # Documentos do Processo
 
