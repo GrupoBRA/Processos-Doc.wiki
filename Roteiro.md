@@ -6,6 +6,11 @@
 1. Na tela inicial da aplicação, exibir uma Grid carregando os dados a partir do [end-point](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#get-v1processooffsetlimit).
    * Caso não haja nenhum, exibir uma imagem/ícone no lugar da Grid, denotando a ausência de registros a serem exibidos.
 
+ 2. Os valores para o campo "***Status***" devem ser recuperados da variável ***$store***, onde estão as configurações da entidade.
+
+3. Os valores para o campo "***Tipo de benefício***" devem ser recuperados do [end-point](), que irá retornar a lista de benefícios configuraos para concessão pela entidade.
+
+
 ## Filtragem da grid
 
 Acima da grid, devem ser exibidos os seguintes controles:
