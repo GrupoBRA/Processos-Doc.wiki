@@ -389,7 +389,7 @@ Resposta:
 Verifica se um número de processo informado manualmente pelo usuário está disponível para utilização.
 
 - Verificar se o usuário possui permissão para acessar este recurso, senão retornar status-code 401
-- Verificar na collection [processo](https://github.com/GrupoBRA/Processos-Doc/wiki/DocumentoModel) se existe um registro ativo para  a processo_id informada, caso exista retornar 409
+- Verificar na collection [processo](https://github.com/GrupoBRA/Processos-Doc/wiki/DocumentoModel) se existe um registro ativo e com status diferente de _**IMPROCEDENTE_TCE**_ utilizando a numeração informada, caso exista retornar 409
 - Retornar apenas status-code 200, sem conteúdo.
 
 Header: 
