@@ -1,15 +1,13 @@
 # Geral
 
-* Nome/Razão Social
-* Logomarca
-* CNPJ
-
+* [Nome/Razão Social](https://github.com/GrupoBRA/Processos-Doc/wiki/Configura%C3%A7%C3%B5es#post-v1settingentity)
+* [Logomarca](https://github.com/GrupoBRA/Processos-Doc/wiki/Configura%C3%A7%C3%B5es#post-v1settingentitylogomarca)
+* [Status de processo](https://github.com/GrupoBRA/Processos-Doc/wiki/Configura%C3%A7%C3%B5es#post-v1settingentitystatus)
 
 # Governança
 
-* Responsáveis legais/Gestores
-* Procuradores/Advogados
-* Fatores de atualização monetária
+* [Responsáveis legais/Gestores/Procuradores/Advogados](https://github.com/GrupoBRA/Processos-Doc/wiki/Configura%C3%A7%C3%B5es#post-v1settingentitygestores)
+* [Fatores de atualização monetária](https://github.com/GrupoBRA/Processos-Doc/wiki/Fatores#fatores-de-atualiza%C3%A7%C3%A3o-monet%C3%A1ria)
 
 # Legislação
 
@@ -17,7 +15,7 @@
 
 # Regras de aposentadoria
 
-## Requisitos de elegibilidade
+## [Requisitos de elegibilidade](https://github.com/GrupoBRA/Processos-Doc/wiki/BeneficioModel)
 
 * Requisitos de idade
 * Requisitos de tempo de contribuição
@@ -48,7 +46,7 @@
 
 ## Formas de cálculo dos proventos
 
-* 
+* (A SER ANALISADO)
 
 ## Documentos automatizados
 
