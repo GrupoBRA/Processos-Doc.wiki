@@ -601,6 +601,89 @@ Resposta:
 
 ***
 
+## Status de processo
+
+### POST /v1/setting/entity/status/
+Cria um novo status de processo para a entidade
+
+> section_id: status | access_level: write
+
+1. Checar se o usuário possui permissão para esta operação de acordo estas [instruções](httpshttps://github.com/GrupoBRA/Processos-Doc/wiki/Permiss%C3%B5es).
+
+    * _Caso não possua, retornar status code 401;_*
+
+2. Recuperar na collection "entity" um documento com as chaves "oid" e "oeid" equivalentes às presentes no token do usuário;
+
+3. Verificar no documento localizado no passo 2, se já existe um status com o mesmo "name" do informado no payload;
+
+   * _Caso exista, retornar status code 409;_
+
+5. Inserir o objeto "status" conforme o [exemplo](https://github.com/GrupoBRA/Processos-Doc/wiki/EntityModel).
+
+Header:
+> Authorizarion: Bearer {JWT}
+
+> Content-Checksum: {SHA1-Payload}
+
+Validação do body:
+
+  * Nenhum dos campos pode ser vazio;
+ 
+Caso alguma dessas condições não sejam satisfeitas, retornar status code 406;
+
+
+Body:
+```Javascript
+{
+    "nome": "BENEFÍCIO DEFERIDO"
+}
+```
+
+Resposta:
+
+> 201 | 401 | 403 | 404 | 405 | 406 | 409
+
+### PATCH /v1/setting/entity/status/{status_id}/
+Altera o nome de um status de processo da entidade
+
+> section_id: status | access_level: write
+
+1. Checar se o usuário possui permissão para esta operação de acordo estas [instruções](https://github.com/GrupoBRA/Processos-Doc/wiki/Permiss%C3%B5es).
+
+    * _Caso não possua, retornar status code 401;_*
+
+2. Recuperar na collection "entity" um documento com as chaves "oid" e "oeid" equivalentes às presentes no token do usuário;
+
+3. Verificar no documento localizado no passo 1, se para a "status_id" informado na url existe um objeto no array "status";
+
+   * _Caso não exista, retornar status code 405;_
+
+5. Atualizar o objeto "status" para a "status_id" informada na url com o "nome" informado no payload.
+
+Header:
+> Authorizarion: Bearer {JWT}
+
+> Content-Checksum: {SHA1-Payload}
+
+Validação do body:
+
+  * Nenhum dos campos pode ser vazio;
+ 
+Caso alguma dessas condições não sejam satisfeitas, retornar status code 406;
+
+Body:
+```Javascript
+{
+    "nome": "DEFERIDO"
+}
+```
+
+Resposta:
+
+> 200 | 401 | 403 | 404 | 405 | 406 | 409
+
+***
+
 ## Legislação da entidade
 
 ### POST /v1/setting/entity/legislacao/
