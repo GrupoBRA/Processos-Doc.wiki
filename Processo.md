@@ -207,9 +207,11 @@ Executa uma busca entros todos os processos da entidade aplicando os criterios i
 - Recuperar todos os processos da a entidade concessora com status diferente de "***DESATIVADO***", conforme o Token do usuário e parâmetros de busca: 
     * Número do processo
     * Status do processo
+    * pf_id do interessado
     * Tipo de processo(aposentadoria/pensão)
-    * Tipo de benefício(regras de aposentadoria/pensão)
+    * Id benefício(regras de aposentadoria/pensão)
     * Intervalos de data de abertura
+    * O parâmetros acima são culmulativos, ou seja, para um registro ser listado ele deve coincidir com a busca de todos os parâmetros informados.
 - Verificar se existe ao menos 1(um) processo a ser listado, senão retornar status-code 404
 - Retornar os dados conforme o modelo abaixo:
 
@@ -217,6 +219,26 @@ Header:
 
 > Authorizarion: Bearer {JWT}
 
+> Content-type: {SHA1-Payload}
+
+Body:
+```Javascript
+/** 
+	Todos os campos são opcionais, mas devem ser informados null ou vazios, quando o usuário ignorá-los.
+*/
+
+{
+   "numero": "001/2020",
+   "status": "ENVIADO_TCE",
+   "pf_id": "{snowflake_id}",
+   "tipo_processo": "aposentadoria",
+   "beneficio_id": "{snowflake_id}",
+   "data_abertura": {
+     "start": "2020-01-01",
+     "end": "2020-01-31"
+   }
+}
+```
 Resposta:
 ```Javascript
 {
