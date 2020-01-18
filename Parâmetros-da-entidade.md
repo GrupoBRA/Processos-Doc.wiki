@@ -13,7 +13,7 @@
 
 * Todas as leis que regem a entidade desde a craição até a última reforma
 
-# Regras de aposentadoria
+# [Regras de aposentadoria](https://github.com/GrupoBRA/Processos-Doc/wiki/BeneficioModel)
 
 ## [Requisitos de elegibilidade](https://github.com/GrupoBRA/Processos-Doc/wiki/BeneficioModel)
 
