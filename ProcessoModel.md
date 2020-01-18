@@ -10,7 +10,12 @@ Collection a ser utilizada para armazenar todos os dados acerca de um processo e
   "beneficio_id": "{snowflake_id}",
   "interessado": {
     "pf_id": "{snowflake_id}",
-    "servidor_id": "{snowflake_id}"
+    "servidor_id": "{snowflake_id}",
+    "pensionistas": [
+       {pf_id},
+       {pf_id}
+       // (...)
+    ]
   },
   "meta_processo": [
     {
