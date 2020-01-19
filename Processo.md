@@ -199,9 +199,9 @@ Resposta:
 ```
 > 200 | 401 | 403 | 404
 
-### POST /v1/processo/search/
+### POST /v1/processo/search/{offset}/{limit}/
 
-Executa uma busca entros todos os processos da entidade aplicando os criterios informados pelo usuário.
+Executa uma busca entros todos os processos da entidade aplicando os criterios informados pelo usuário e retorna os resultados de forma paginada.
 
 - Verificar se o usuário possui permissão para acessar este recurs, senão retornar status-code 401
 - Recuperar todos os processos da a entidade concessora com status diferente de "***DESATIVADO***", conforme o Token do usuário e parâmetros de busca: 
@@ -213,7 +213,7 @@ Executa uma busca entros todos os processos da entidade aplicando os criterios i
     * Intervalos de data de abertura
     * O parâmetros acima são culmulativos, ou seja, para um registro ser listado ele deve coincidir com a busca de todos os parâmetros informados.
 - Verificar se existe ao menos 1(um) processo a ser listado, senão retornar status-code 404
-- Retornar os dados conforme o modelo abaixo:
+- Retornar os dados conforme o modelo abaixo e os critérios de paginação na url:
 
 Header:
 
