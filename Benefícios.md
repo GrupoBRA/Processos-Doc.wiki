@@ -17,15 +17,17 @@ Resposta:
 {
   "success": true,
   "data": {
-    "ProcessosAPI": {
-      "beneficio_id": "{snowflake_id}",
-      "tipo_beneficio": "aposentadoria",
-      "nome_beneficio": "Aposentadoria Compulsória",
-      "author": {
-        "uupfid": "66eda041f016cc30f4987170ff0f9d",
-        "data_hora": "2018-03-30T00:00:00.000Z"
+    "ProcessosAPI": [
+      {
+        "beneficio_id": "{snowflake_id}",
+        "tipo_beneficio": "aposentadoria",
+        "nome_beneficio": "Aposentadoria Compulsória",
+        "author": {
+          "uupfid": "66eda041f016cc30f4987170ff0f9d",
+          "data_hora": "2018-03-30T00:00:00.000Z"
+        }
       }
-    }
+    ]
   }
 }
 ```
