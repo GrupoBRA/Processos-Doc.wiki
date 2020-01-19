@@ -1,6 +1,6 @@
 # Listagem dos benefícios concedidos por uma entidade
 
-### GET /v1/configurações/benefícios/{tipo}/
+### GET /v1/configuracoes/beneficios/{tipo}/
 Lista todos os benefícios concedidos por uma entidade filtrando por tipo(aposentadoria/pensão)
 
 - Verificar se o usuário possui permissão para acessar este recurso, senão retornar status-code 401
