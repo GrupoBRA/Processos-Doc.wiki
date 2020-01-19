@@ -8,7 +8,7 @@
 
  2. Os valores para o campo "***Status***" devem ser recuperados da variável ***$store***, onde estão as configurações da entidade.
 
-3. Os valores para o campo "***Tipo de benefício***" devem ser recuperados do [end-point](), que irá retornar a lista de benefícios configuraos para concessão pela entidade.
+3. Os valores para o campo "***Tipo de benefício***" devem ser recuperados do [end-point](), que irá retornar a lista de benefícios configurados para concessão pela entidade.
 
 
 ## Filtragem da grid
