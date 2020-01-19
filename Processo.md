@@ -111,6 +111,7 @@ Resposta:
   "data": {
     "ProcessosAPI": [
       {
+        "processo_id": "{snowflake_id}",
         "numero": "930/2020",
         "data_processo": "2020-01-01",
         "tipo_processo": "aposentadoria",
@@ -246,6 +247,7 @@ Resposta:
   "data": {
     "ProcessosAPI": [
       {
+        "processo_id": "{snowflake_id}",
         "numero": "930/2020",
         "data_processo": "2020-01-01",
         "tipo_processo": "aposentadoria",
