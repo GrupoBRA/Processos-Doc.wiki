@@ -8,7 +8,7 @@
 
  2. Os valores para o campo "***Status***" devem ser recuperados da variável ***$store***, onde estão as configurações da entidade.
 
-3. Os valores para o campo "***Tipo de benefício***" devem ser recuperados do [end-point](), que irá retornar a lista de benefícios configurados para concessão pela entidade.
+3. Os valores para o campo "***Tipo de benefício***" devem ser recuperados do [end-point](https://github.com/GrupoBRA/Processos-Doc/wiki/Benef%C3%ADcios#get-v1configura%C3%A7%C3%B5esbenef%C3%ADciostipo), que irá retornar a lista de benefícios configurados para concessão pela entidade.
 
 
 ## Filtragem da grid
@@ -21,7 +21,7 @@ Acima da grid, devem ser exibidos os seguintes controles:
 
 Suas ações são as seguintes:
 
-1. Deve exibir os campos disponíveis para busca e sempre que algum deles tiver seu valor alterado, submter uma requisição para o [end-point](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#post-v1processosearch) e listar os resultados retornados ou exibir a frase "Nenhum resultado encontrado..." logo abaixo dos headers da grid. Os campos para busca são:
+1. Deve exibir os campos disponíveis para busca e sempre que algum deles tiver seu valor alterado, submter uma requisição para o [end-point](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#post-v1processosearchoffsetlimit) e listar os resultados retornados ou exibir a frase "Nenhum resultado encontrado..." logo abaixo dos headers da grid. Os campos para busca são:
    * Número do processo
    * Status do processo
    * Intervalo de data de abertura do processo(Abertos entre data1 e data2)
