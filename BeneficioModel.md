@@ -51,6 +51,13 @@ Collection utilizada para armazenar as meta-informações como regras de aplicab
         ]
       ]
     }
+  ],
+  "status": [
+    {
+      "active": true,
+      "uupfid": "{snowflake_id}",
+      "data_hora": "2018-03-30T00:00:00.000Z"
+    }
   ]
 }
 ```
