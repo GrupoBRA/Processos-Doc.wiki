@@ -110,13 +110,13 @@ Resposta:
       ],
       "status": [
         {
-          "id": "{3-bytes-hex}",
+          "id": "b76bd7",
           "name": "DESATIVADO",
           "uupfid": "66eda041f016cc30f4987170ff0f9d",
           "data_hora": "2018-03-30T00:00:00.000Z"
         },
         {
-          "id": "{3-bytes-hex}",
+          "id": "56a46d",
           "name": "ABERTO",
           "uupfid": "66eda041f016cc30f4987170ff0f9d",
           "data_hora": "2018-03-30T00:00:00.000Z"
