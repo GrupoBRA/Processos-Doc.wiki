@@ -174,23 +174,27 @@ Resposta:
         "uupfid": "{snowflake_id}",
         "data_hora": "2020-01-01 00:00:00"
       },
-      "documentos": {
-        "id": "{snowflake_id}",
-        "titulo": "Declaração de acordo e ciência",
-        "tipo": "auto",
-        "obrigatorio": true,
-        "ordem": 0,
-        "active": true,
-        "uupfid": "{snowflake_id}",
-        "data_hora": "2020-01-01 00:00:00"
-      },
-      "arquivos": {
-        "id": "{snowflake_id}",
-        "ordem": 1,
-        "nome": "copia_do_RG_frente_verso.jpg",
-        "uupfid": "{snowflake_id}",
-        "data_hora": "2020-01-01 00:00:00"
-      },
+      "documentos": [
+        {
+          "id": "{snowflake_id}",
+          "titulo": "Declaração de acordo e ciência",
+          "tipo": "auto",
+          "obrigatorio": true,
+          "ordem": 0,
+          "active": true,
+          "uupfid": "{snowflake_id}",
+          "data_hora": "2020-01-01 00:00:00"
+        },
+      ],
+      "arquivos": [
+        {
+          "id": "{snowflake_id}",
+          "ordem": 1,
+          "nome": "copia_do_RG_frente_verso.jpg",
+          "uupfid": "{snowflake_id}",
+          "data_hora": "2020-01-01 00:00:00"
+        },
+      ],
       "author": {
         "uupfid": "66eda041f016cc30f4987170ff0f9d",
         "data_hora": "2018-03-30T00:00:00.000Z"
