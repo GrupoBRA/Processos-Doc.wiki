@@ -6,32 +6,62 @@
     {
       "idade": {
         "h": 75,
-        "m": 75
+        "m": 75,
+          "progressao": {
+            "h": 0,
+            "m": 0,
+            "fator": 0
+          }
       },
       "contribuicao": {
         "h": 0,
-        "m": 0
+        "m": 0,
+          "progressao": {
+            "h": 0,
+            "m": 0,
+            "fator": 0
+          }
       },
       "servico_publico": {
         "h": 0,
-        "m": 0
+        "m": 0,
+          "progressao": {
+            "h": 0,
+            "m": 0,
+            "fator": 0
+          }
       },
       "cargo": {
         "h": 0,
-        "m": 0
+        "m": 0,
+          "progressao": {
+            "h": 0,
+            "m": 0,
+            "fator": 0
+          }
       },
       "redutor_professor": {
         "parametro": null,
         "valores": {
           "h": 0,
-          "m": 0
+          "m": 0,
+          "progressao": {
+            "h": 0,
+            "m": 0,
+            "fator": 0
+          }
         }
       },
       "tempo_condicao": {
         "parametro": null,
         "valores": {
           "h": 0,
-          "m": 0
+          "m": 0,
+          "progressao": {
+            "h": 0,
+            "m": 0,
+            "fator": 0
+          }
         }
       }
     }
@@ -47,11 +77,21 @@
     {
       "idade": {
         "h": 65,
-        "m": 62
+        "m": 62,
+          "progressao": {
+            "h": 0,
+            "m": 0,
+            "fator": 0
+          }
       },
       "contribuicao": {
         "h": 25,
-        "m": 25
+        "m": 25,
+          "progressao": {
+            "h": 0,
+            "m": 0,
+            "fator": 0
+          }
       },
       "servico_publico": {
         "h": 10,
@@ -59,20 +99,35 @@
       },
       "cargo": {
         "h": 5,
-        "m": 5
+        "m": 5,
+          "progressao": {
+            "h": 0,
+            "m": 0,
+            "fator": 0
+          }
       },
       "redutor_professor": {
         "parametro": "IDADE",
         "valores": {
           "h": 5,
-          "m": 5
+          "m": 5,
+          "progressao": {
+            "h": 0,
+            "m": 0,
+            "fator": 0
+          }
         }
       },
       "tempo_condicao": {
         "parametro": null,
         "valores": {
           "h": 0,
-          "m": 0
+          "m": 0,
+          "progressao": {
+            "h": 0,
+            "m": 0,
+            "fator": 0
+          }
         }
       }
     }
@@ -92,7 +147,12 @@
       },
       "contribuicao": {
         "h": 25,
-        "m": 25
+        "m": 25,
+          "progressao": {
+            "h": 0,
+            "m": 0,
+            "fator": 0
+          }
       },
       "servico_publico": {
         "h": 10,
@@ -106,14 +166,24 @@
         "parametro": null,
         "valores": {
           "h": 0,
-          "m": 0
+          "m": 0,
+          "progressao": {
+            "h": 0,
+            "m": 0,
+            "fator": 0
+          }
         }
       },
       "tempo_condicao": {
         "parametro": "EXPOSICAO_AGENTES_NOCIVOS",
         "valores": {
           "h": 25,
-          "m": 25
+          "m": 25,
+          "progressao": {
+            "h": 0,
+            "m": 0,
+            "fator": 0
+          }
         }
       }
     }
@@ -129,19 +199,39 @@
     {
       "idade": {
         "h": 0,
-        "m": 0
+        "m": 0,
+          "progressao": {
+            "h": 0,
+            "m": 0,
+            "fator": 0
+          }
       },
       "contribuicao": {
         "h": 25,
-        "m": 20
+        "m": 20,
+          "progressao": {
+            "h": 0,
+            "m": 0,
+            "fator": 0
+          }
       },
       "servico_publico": {
         "h": 0,
-        "m": 0
+        "m": 0,
+          "progressao": {
+            "h": 0,
+            "m": 0,
+            "fator": 0
+          }
       },
       "cargo": {
         "h": 0,
-        "m": 0
+        "m": 0,
+          "progressao": {
+            "h": 0,
+            "m": 0,
+            "fator": 0
+          }
       },
       "redutor_professor": {
         "parametro": null,
@@ -154,14 +244,24 @@
         "parametro": "PCD_GRAVE",
         "valores": {
           "h": 1,
-          "m": 1
+          "m": 1,
+          "progressao": {
+            "h": 0,
+            "m": 0,
+            "fator": 0
+          }
         }
       }
     },
     {
       "idade": {
         "h": 0,
-        "m": 0
+        "m": 0,
+          "progressao": {
+            "h": 0,
+            "m": 0,
+            "fator": 0
+          }
       },
       "contribuicao": {
         "h": 29,
@@ -169,39 +269,74 @@
       },
       "servico_publico": {
         "h": 0,
-        "m": 0
+        "m": 0,
+          "progressao": {
+            "h": 0,
+            "m": 0,
+            "fator": 0
+          }
       },
       "cargo": {
         "h": 0,
-        "m": 0
+        "m": 0,
+          "progressao": {
+            "h": 0,
+            "m": 0,
+            "fator": 0
+          }
       },
       "redutor_professor": {
         "parametro": null,
         "valores": {
           "h": 0,
-          "m": 0
+          "m": 0,
+          "progressao": {
+            "h": 0,
+            "m": 0,
+            "fator": 0
+          }
         }
       },
       "tempo_condicao": {
         "parametro": "PCD_MODERADA",
         "valores": {
           "h": 1,
-          "m": 1
+          "m": 1,
+          "progressao": {
+            "h": 0,
+            "m": 0,
+            "fator": 0
+          }
         }
       }
     },
     {
       "idade": {
         "h": 0,
-        "m": 0
+        "m": 0,
+          "progressao": {
+            "h": 0,
+            "m": 0,
+            "fator": 0
+          }
       },
       "contribuicao": {
         "h": 33,
-        "m": 28
+        "m": 28,
+          "progressao": {
+            "h": 0,
+            "m": 0,
+            "fator": 0
+          }
       },
       "servico_publico": {
         "h": 0,
-        "m": 0
+        "m": 0,
+          "progressao": {
+            "h": 0,
+            "m": 0,
+            "fator": 0
+          }
       },
       "cargo": {
         "h": 0,
@@ -211,46 +346,86 @@
         "parametro": null,
         "valores": {
           "h": 0,
-          "m": 0
+          "m": 0,
+          "progressao": {
+            "h": 0,
+            "m": 0,
+            "fator": 0
+          }
         }
       },
       "tempo_condicao": {
         "parametro": "PCD_LEVE",
         "valores": {
           "h": 1,
-          "m": 1
+          "m": 1,
+          "progressao": {
+            "h": 0,
+            "m": 0,
+            "fator": 0
+          }
         }
       }
     },
     {
       "idade": {
         "h": 60,
-        "m": 55
+        "m": 55,
+          "progressao": {
+            "h": 0,
+            "m": 0,
+            "fator": 0
+          }
       },
       "contribuicao": {
         "h": 0,
-        "m": 0
+        "m": 0,
+          "progressao": {
+            "h": 0,
+            "m": 0,
+            "fator": 0
+          }
       },
       "servico_publico": {
         "h": 0,
-        "m": 0
+        "m": 0,
+          "progressao": {
+            "h": 0,
+            "m": 0,
+            "fator": 0
+          }
       },
       "cargo": {
         "h": 0,
-        "m": 0
+        "m": 0,
+          "progressao": {
+            "h": 0,
+            "m": 0,
+            "fator": 0
+          }
       },
       "redutor_professor": {
         "parametro": null,
         "valores": {
           "h": 0,
-          "m": 0
+          "m": 0,
+          "progressao": {
+            "h": 0,
+            "m": 0,
+            "fator": 0
+          }
         }
       },
       "tempo_condicao": {
         "parametro": "PCD_TODAS",
         "valores": {
           "h": 15,
-          "m": 15
+          "m": 15,
+          "progressao": {
+            "h": 0,
+            "m": 0,
+            "fator": 0
+          }
         }
       }
     }
