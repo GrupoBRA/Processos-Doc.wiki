@@ -1,3 +1,94 @@
+### Prototype - Base model para todas as regras
+```Javascript
+{
+  "regra": "Aposentadoria Voluntária por Idade - Geral (Regra Transição 1 ingresso até a aprovação da Lei)",
+  "requirements": [
+    {
+      "idade": {
+        "h": 0,
+        "m": 0,
+        "progressao": {
+          "h": 0,
+          "m": 0,
+          "fator": 0
+        }
+      },
+      "contribuicao": {
+        "h": 0,
+        "m": 0,
+        "progressao": {
+          "h": 0,
+          "m": 0,
+          "fator": 0
+        }
+      },
+      "servico_publico": {
+        "h": 0,
+        "m": 0,
+        "progressao": {
+          "h": 0,
+          "m": 0,
+          "fator": 0
+        }
+      },
+      "cargo": {
+        "h": 0,
+        "m": 0,
+        "progressao": {
+          "h": 0,
+          "m": 0,
+          "fator": 0
+        }
+      },
+      "transicao_data": {
+        "parametro_data": null,
+        "valores": {
+          "h": null,
+          "m": null
+        }
+      },
+      "redutor_professor": {
+        "parametro": null,
+        "valores": {
+          "h": 0,
+          "m": 0,
+          "progressao": {
+            "h": 0,
+            "m": 0,
+            "fator": 0
+          }
+        }
+      },
+      "tempo_condicao": {
+        "parametro": null,
+        "valores": {
+          "h": 0,
+          "m": 0,
+          "progressao": {
+            "h": 0,
+            "m": 0,
+            "fator": 0
+          }
+        }
+      },
+      "pontuacao": {
+        "parametros": [
+        ],
+        "valores": {
+          "h": 0,
+          "m": 0,
+          "progressao": {
+            "h": 0,
+            "m": 0,
+            "fator": 0
+          }
+        }
+      }
+    }
+  ]
+}
+```
+
 ### Aposentadoria Compulsória
 ```Javascript
 {
@@ -425,6 +516,99 @@
             "h": 0,
             "m": 0,
             "fator": 0
+          }
+        }
+      }
+    }
+  ]
+}
+```
+
+### Aposentadoria Voluntária por Idade - Geral (Regra Transição 1 ingresso até a aprovação da Lei)
+```Javascript
+{
+  "regra": "Aposentadoria Voluntária por Idade - Geral (Regra Transição 1 ingresso até a aprovação da Lei)",
+  "requirements": [
+    {
+      "idade": {
+        "h": 61,
+        "m": 56,
+        "progressao": {
+          "h": 0,
+          "m": 0,
+          "fator": 0
+        }
+      },
+      "contribuicao": {
+        "h": 35,
+        "m": 30,
+        "progressao": {
+          "h": 0,
+          "m": 0,
+          "fator": 0
+        }
+      },
+      "servico_publico": {
+        "h": 20,
+        "m": 20,
+        "progressao": {
+          "h": 0,
+          "m": 0,
+          "fator": 0
+        }
+      },
+      "cargo": {
+        "h": 5,
+        "m": 5,
+        "progressao": {
+          "h": 0,
+          "m": 0,
+          "fator": 0
+        }
+      },
+      "transicao": {
+        "parametro": "DATA_ADMISSAO",
+        "valores": {
+          "h": "$_DATA_LEI",
+          "m": "$_DATA_LEI"
+        }
+      },
+      "redutor_professor": {
+        "parametro": null,
+        "valores": {
+          "h": 0,
+          "m": 0,
+          "progressao": {
+            "h": 0,
+            "m": 0,
+            "fator": 0
+          }
+        }
+      },
+      "tempo_condicao": {
+        "parametro": null,
+        "valores": {
+          "h": 1,
+          "m": 1,
+          "progressao": {
+            "h": 0,
+            "m": 0,
+            "fator": 0
+          }
+        }
+      },
+      "pontuacao": {
+        "parametros": [
+          "IDADE",
+          "TEMPO_CONTRIBUICAO"
+        ],
+        "valores": {
+          "h": 96,
+          "m": 86,
+          "progressao": {
+            "h": 105,
+            "m": 100,
+            "fator": 1
           }
         }
       }
