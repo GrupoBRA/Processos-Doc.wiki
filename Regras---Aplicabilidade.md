@@ -1,3 +1,33 @@
+### Aposentadoria Compulsória
+```Javascript
+{
+  "regra": "Aposentadoria Compulsória",
+  "requirements": [
+    {
+      "idade": {
+        "h": 75,
+        "m": 75
+      },
+      "contribuicao": {
+        "h": 0,
+        "m": 0
+      },
+      "cargo": {
+        "h": 0,
+        "m": 0
+      },
+      "redutor_professor": {
+        "parametro": null,
+        "valores": {
+          "h": 0,
+          "m": 0
+        }
+      }
+    }
+  ]
+}
+```
+
 ### Aposentadoria por Idade(Normal e Professor): 
 ```
 {
