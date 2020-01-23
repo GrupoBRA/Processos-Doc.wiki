@@ -12,6 +12,10 @@
         "h": 0,
         "m": 0
       },
+      "servico_publico": {
+        "h": 0,
+        "m": 0
+      },
       "cargo": {
         "h": 0,
         "m": 0
@@ -41,6 +45,10 @@
       "contribuicao": {
         "h": 25,
         "m": 25
+      },
+      "servico_publico": {
+        "h": 10,
+        "m": 10
       },
       "cargo": {
         "h": 5,
