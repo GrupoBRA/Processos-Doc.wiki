@@ -1,9 +1,10 @@
 ### Prototype - Base model para todas as regras
 ```Javascript
 {
-  "regra": "Protoype",
+  "regra": "Prototype",
   "requirements": [
     {
+      "exclusiva_professor": false,
       "idade": {
         "h": 0,
         "m": 0,
@@ -47,18 +48,6 @@
           "m": null
         }
       },
-      "redutor_professor": {
-        "parametro": null,
-        "valores": {
-          "h": 0,
-          "m": 0,
-          "progressao": {
-            "h": 0,
-            "m": 0,
-            "fator": 0
-          }
-        }
-      },
       "tempo_condicao": {
         "parametro": null,
         "valores": {
@@ -72,8 +61,7 @@
         }
       },
       "pontuacao": {
-        "parametros": [
-        ],
+        "parametros": [],
         "valores": {
           "h": 0,
           "m": 0,
