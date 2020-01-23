@@ -4,7 +4,6 @@
   "regra": "Aposentadoria Compulsória",
   "requirements": [
     {
-      "default": true,
       "idade": {
         "h": 75,
         "m": 75
@@ -39,7 +38,6 @@
   "regra": "Aposentadoria por Idade",
   "requirements": [
     {
-      "default": true,
       "idade": {
         "h": 65,
         "m": 62
@@ -74,7 +72,6 @@
   "regra": "Aposentadoria por Idade - Atividade exposta a agentes nocivos",
   "requirements": [
     {
-      "default": true,
       "idade": {
         "h": 60,
         "m": 60
