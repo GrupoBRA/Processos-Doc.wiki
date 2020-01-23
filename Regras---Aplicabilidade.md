@@ -1,7 +1,7 @@
 ### Prototype - Base model para todas as regras
 ```Javascript
 {
-  "regra": "Aposentadoria Voluntária por Idade - Geral (Regra Transição 1 ingresso até a aprovação da Lei)",
+  "regra": "Protoype",
   "requirements": [
     {
       "idade": {
