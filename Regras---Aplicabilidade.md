@@ -42,14 +42,14 @@
         }
       },
       "transicao_data": {
-        "parametro_data": null,
+        "parametro_data": "DATA_ADMISSAO",
         "valores": {
           "h": null,
           "m": null
         }
       },
       "tempo_condicao": {
-        "parametro": null,
+        "parametro": "EXPOSICAO_AGENTES_NOCIVOS|PCD_GRAVE|PCD_MODERADA|PCD_LEVE|PCD_TODAS",
         "valores": {
           "h": 0,
           "m": 0,
@@ -61,7 +61,10 @@
         }
       },
       "pontuacao": {
-        "parametros": [],
+        "parametros": [
+          "IDADE",
+          "TEMPO_CONTRIBUICAO"
+        ],
         "valores": {
           "h": 0,
           "m": 0,
@@ -71,6 +74,11 @@
             "fator": 0
           }
         }
+      },
+      "pedagio": {
+        "parametro": "TEMPO_CONTRIBUICAO",
+        "fator": 100.00,
+        "parametro_data": "$_DATA_LEI"
       }
     }
   ]
