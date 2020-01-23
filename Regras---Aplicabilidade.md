@@ -6,20 +6,20 @@
     {
       "exclusiva_professor": false,
       "idade": {
-        "h": 0,
-        "m": 0,
+        "h": 55,
+        "m": 60,
         "progressao": {
-          "h": 0,
-          "m": 0,
-          "fator": 0
+          "limite_h": 65,
+          "limite_m": 60,
+          "fator": 1
         }
       },
       "contribuicao": {
-        "h": 0,
-        "m": 0,
+        "h": 30,
+        "m": 25,
         "progressao": {
-          "h": 0,
-          "m": 0,
+          "limite_h": 0,
+          "limite_m": 0,
           "fator": 0
         }
       },
@@ -27,8 +27,8 @@
         "h": 0,
         "m": 0,
         "progressao": {
-          "h": 0,
-          "m": 0,
+          "limite_h": 0,
+          "limite_m": 0,
           "fator": 0
         }
       },
@@ -36,8 +36,8 @@
         "h": 0,
         "m": 0,
         "progressao": {
-          "h": 0,
-          "m": 0,
+          "limite_h": 0,
+          "limite_m": 0,
           "fator": 0
         }
       },
@@ -54,8 +54,8 @@
           "h": 0,
           "m": 0,
           "progressao": {
-            "h": 0,
-            "m": 0,
+            "limite_h": 0,
+            "limite_m": 0,
             "fator": 0
           }
         }
@@ -69,8 +69,8 @@
           "h": 0,
           "m": 0,
           "progressao": {
-            "h": 0,
-            "m": 0,
+            "limite_h": 0,
+            "limite_m": 0,
             "fator": 0
           }
         }
@@ -85,6 +85,7 @@
 }
 ```
 
+Obs.: Estes models ainda carecem de atualização de acordo com o Prototype acima.
 ### Aposentadoria Compulsória
 ```Javascript
 {
