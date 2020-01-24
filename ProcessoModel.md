@@ -63,7 +63,14 @@ Collection a ser utilizada para armazenar todos os dados acerca de um processo e
       "ordem": 1,
       "nome": "copia_do_RG_frente_verso.jpg",
       "uupfid": "{snowflake_id}",
-      "data_hora": "2020-01-01 00:00:00"
+      "data_hora": "2020-01-01 00:00:00",
+      "status": [
+        {
+          "active": true,
+          "uupfid": "{snowflake_id}",
+          "data_hora": "2020-01-01 00:00:00"
+        }
+      ]
     }
   ]
 }
