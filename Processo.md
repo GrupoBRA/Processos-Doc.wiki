@@ -455,7 +455,6 @@ Vincula um arquivo de documento a um processo
 
 - Verificar se o usuário possui permissão para acessar este recurs, senão retornar status-code 401
 - Validar o input ou retornar status-code 406
--   Inserir os dados na collection  [documento](https://github.com/GrupoBRA/Processos-Doc/wiki/DocumentoModel)
 - Insere os dados do arquivo criado no array "arquivos" da collection [processo](https://github.com/GrupoBRA/Processos-Doc/wiki/ProcessoModel)
 
 Header: 
