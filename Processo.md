@@ -74,17 +74,6 @@ Remove um processo da listagem de processos, seja aposentadoria ou pensão.
 - Verificar na collection [processo](https://github.com/GrupoBRA/Processos-Doc/wiki/ProcessoModel) se  existe um processo registrado para a id informada, senão retornar status-code 404
 - Atualizar a collection para que o processo fique com status de _**DESATIVADO**_, e retornar status-code 204.
 
-Body: 
-```Javascript
-{
-  "numero": "930/2020", // string(30)
-  "data_processo": "2020-01-31", // date
-  "data_portaria": "2020-15-01",
-  "data_concessao": "2020-31-01",
-  "incapacidade_em_atividade": false // bool - apenas para benefício de aposentadoria por incapacidade
-}
-```
-
 Resposta:
 > 200 | 400 | 401 | 406 | 409
 
