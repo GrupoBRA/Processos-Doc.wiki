@@ -46,6 +46,20 @@
           "fator": 0
         }
       },
+      "redutor_professor": [
+        {
+          "parametro": "IDADE",
+          "valores": {
+            "h": 5,
+            "m": 5,
+            "progressao": {
+              "limite_h": 0,
+              "limite_m": 0,
+              "fator": 0
+            }
+          }
+        }
+      ],
       "transicao_data": {
         "data_inicio": null,
         "parametro_data": "DATA_ADMISSAO",
@@ -85,13 +99,12 @@
       },
       "pedagio": {
         "parametro": "TEMPO_CONTRIBUICAO",
-        "fator": 100.00,
+        "fator": 100,
         "parametro_data": "$_DATA_LEI"
       }
     }
   ]
 }
-
 ```
 ---
 Obs.: Estes models ainda carecem de atualização de acordo com o Prototype acima.
