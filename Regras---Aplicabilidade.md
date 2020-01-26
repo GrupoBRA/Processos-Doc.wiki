@@ -2,6 +2,7 @@
 ```Javascript
 {
   "regra": "Prototype",
+  "data_lei": "2020-02-05",
   "requirements": [
     {
       "exclusiva_professor": false,
@@ -9,6 +10,7 @@
         "h": 55,
         "m": 60,
         "progressao": {
+          "data_inicio": null,
           "limite_h": 65,
           "limite_m": 60,
           "fator": 1
@@ -18,6 +20,7 @@
         "h": 30,
         "m": 25,
         "progressao": {
+          "data_inicio": null,
           "limite_h": 0,
           "limite_m": 0,
           "fator": 0
@@ -27,6 +30,7 @@
         "h": 0,
         "m": 0,
         "progressao": {
+          "data_inicio": null,
           "limite_h": 0,
           "limite_m": 0,
           "fator": 0
@@ -36,12 +40,14 @@
         "h": 0,
         "m": 0,
         "progressao": {
+          "data_inicio": null,
           "limite_h": 0,
           "limite_m": 0,
           "fator": 0
         }
       },
       "transicao_data": {
+        "data_inicio": null,
         "parametro_data": "DATA_ADMISSAO",
         "valores": {
           "h": null,
@@ -54,6 +60,7 @@
           "h": 0,
           "m": 0,
           "progressao": {
+            "data_inicio": null,
             "limite_h": 0,
             "limite_m": 0,
             "fator": 0
@@ -69,6 +76,7 @@
           "h": 0,
           "m": 0,
           "progressao": {
+            "data_inicio": null,
             "limite_h": 0,
             "limite_m": 0,
             "fator": 0
@@ -83,6 +91,7 @@
     }
   ]
 }
+
 ```
 ---
 Obs.: Estes models ainda carecem de atualização de acordo com o Prototype acima.
