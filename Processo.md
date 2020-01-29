@@ -285,7 +285,44 @@ Resposta:
 
 > 201 | 400 | 401 | 403 | 404 | 406
 
-### POST /v1/processo/{processo_id}/documento/{documento_id}/revision/
+
+### GET /v1/documento/{documento_id}/
+
+Lista os meta-dados e conteúdos de um documento e suas revisões anteriores pela id.
+
+- Verificar se o usuário possui permissão para acessar este recurs, senão retornar status-code 401
+- Verificar se existe na collection documento um registro para a id informada na url, senão retornar status-code 404
+- Retornar os dados conforme o modelo abaixo, sendo que os dados nos campos "***titulo***" e "***content***" devem ser os da última revisão do documento, que não deve estart presente no array "revisoes":
+
+Header:
+
+> Authorizarion: Bearer {JWT}
+
+Resposta:
+```Javascript
+{
+  "success": true,
+  "data": {
+    "ProcessosAPI": {
+      "tipo": "auto|input",
+      "titulo": "Documento do usuário",
+      "content": "{long_text}",
+      "uupfid": "{snowflake_id}",
+      "data_hora": "2018-03-30T00:00:00.000Z",
+      "revisoes": [
+        {
+          "id": "{3-bytes-hex}",
+          "uupfid": "{snowflake_id}",
+          "data_hora": "2018-03-30T00:00:00.000Z"
+        }
+      ]
+    }
+  }
+}
+```
+> 200 | 401 | 403 | 404
+
+### POST /v1/documento/{documento_id}/revisao/
 Cria uma nova revisão para um documento já existente de um processo
 
 - Verificar se o usuário possui permissão para acessar este recurso, senão retornar status-code 401
@@ -309,11 +346,41 @@ Resposta:
 
 > 200 | 400 | 401 | 403 | 404 | 406
 
-### POST /v1/processo/{processo_id}/documento/{documento_id}/reconstruir-auto/
+### GET /v1/documento/{documento_id}/revisao/{revisao_id}/
+
+Lista os dados de uma revisão específica de um documento pela id.
+
+- Verificar se o usuário possui permissão para acessar este recurs, senão retornar status-code 401
+- Verificar se existe na collection documento um registro para a id informada na url, senão retornar status-code 404
+- Verificar se o documento localizado possui uma revisão com a id informada na url, senão retornar status-code 405
+- Retornar os dados conforme o modelo:
+
+Header:
+
+> Authorizarion: Bearer {JWT}
+
+Resposta:
+```Javascript
+{
+  "success": true,
+  "data": {
+    "ProcessosAPI": {
+      "titulo": "Documento",
+      "content": "{long text}"
+      "uupfid": "{snowflake_id}",
+      "data_hora": "2018-03-30T00:00:00.000Z"
+    }
+  }
+}
+```
+> 200 | 401 | 403 | 404
+
+
+### POST /v1/documento/{documento_id}/reconstruir-auto/
 Reprocessa um documento automatizado que foi gerado a partir de templates pré-configurados, carregando valores atualizados para todas as variáveis presentes no template.
 
 - Verificar se o usuário possui permissão para acessar este recurso, senão retornar status-code 401
-- Verificar na collection [documento](https://github.com/GrupoBRA/Processos-Doc/wiki/DocumentoModel) se existe um registro para  as ids informadas ou retornar 404
+- Verificar na collection [documento](https://github.com/GrupoBRA/Processos-Doc/wiki/DocumentoModel) se existe um registro para  a id informada ou retornar 404
 - Verificar se o documento localizado é do tipo "auto", senão retornar status-code 405
 - Executar o procedimento para processamento de documentos a partir de um template, apenas para este documento.
 
@@ -363,24 +430,6 @@ Resposta:
 Resposta:
 
 > 200 | 401 | 403 | 404 | 405
-
-### POST /v1/processo/{processo_id}/documento/{documento_id}/reconstruir-auto/
-Reprocessa um documento automatizado que foi gerado a partir de templates pré-configurados, carregando valores atualizados para todas as variáveis presentes no template.
-
-- Verificar se o usuário possui permissão para acessar este recurso, senão retornar status-code 401
-- Verificar na collection [documento](https://github.com/GrupoBRA/Processos-Doc/wiki/DocumentoModel) se existe um registro para  as ids informadas ou retornar 404
-- Verificar se o documento localizado é do tipo "auto", senão retornar status-code 405
-- Executar o procedimento para processamento de documentos a partir de um template, apenas para este documento.
-
-Header: 
-> Authorizarion: Bearer {JWT}
-
-Body:
-(empty)
-
-Resposta:
-
-> 200 | 400 | 401 | 403 | 404 | 406
 
 ### POST /v1/processo/{processo_id}/documento/imprimir/
 Gera um arquivo PDF a partir dos conteúdos dos documentos e arquivos informados e o disponibiliza para download.
