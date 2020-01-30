@@ -283,7 +283,20 @@ Body:
 }
 ```
 Resposta:
-
+```Javascript
+{
+  "success": true,
+  "data": {
+    "ProcessosAPI": {
+      {
+        "documento_id": "{snowflake_id}",
+        "uupfid": "{snowflake_id}",
+        "data_hora": "{%Y-%m-%d %H:%M:%S}",
+      }
+    }
+  }
+}
+```
 > 201 | 400 | 401 | 403 | 404 | 406
 
 
