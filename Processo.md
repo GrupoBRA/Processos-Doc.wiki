@@ -543,7 +543,7 @@ Altera o nome de exibição de arquivo já vinculado a um processo
 - Verificar na collection [processo](https://github.com/GrupoBRA/Processos-Doc/wiki/DocumentoModel) se existe um registro ativo para  a processo_id informada, senão retornar 404
 - Verificar no documento encontrado se existe um registro ativo para a file_id informada, senão retornar status-code 405
 - Validar o input ou retornar status-code 406
--   Atualizar os dados no processo criando um novo registrado com o nome informado
+-   Atualizar o nome do arquivo in-place
 
 Header: 
 > Authorizarion: Bearer {JWT}
