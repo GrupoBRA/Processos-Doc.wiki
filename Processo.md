@@ -518,7 +518,7 @@ Vincula um arquivo de documento a um processo
 
 - Verificar se o usuário possui permissão para acessar este recurs, senão retornar status-code 401
 - Validar o input ou retornar status-code 406
-- Insere os dados do arquivo criado no array "arquivos" da collection [processo](https://github.com/GrupoBRA/Processos-Doc/wiki/ProcessoModel)
+- Insere os dados do arquivo enviado no array "arquivos" da collection [processo](https://github.com/GrupoBRA/Processos-Doc/wiki/ProcessoModel)
 
 Header: 
 > Authorizarion: Bearer {JWT}
@@ -531,6 +531,31 @@ Body:
   "file_id": "{snowflake_id}", // string(30)
   "nome": "copia_do_rg" // string(255)
 }
+```
+Resposta:
+
+> 201 | 401 | 403 | 404 
+
+### POST /v1/processo/{processo_id}/arquivos/
+Vincula vários arquivos de documentos a um processo
+
+- Verificar se o usuário possui permissão para acessar este recurs, senão retornar status-code 401
+- Validar o input ou retornar status-code 406
+- Insere os dados dos arquivos enviados no array "arquivos" da collection [processo](https://github.com/GrupoBRA/Processos-Doc/wiki/ProcessoModel)
+
+Header: 
+> Authorizarion: Bearer {JWT}
+
+> Content-type: {SHA1-Payload}
+
+Body:
+```Javascript
+[
+  {
+    "file_id": "{snowflake_id}",
+    "nome": "copia_do_rg"
+  }
+]
 ```
 Resposta:
 
