@@ -3,16 +3,13 @@
 
 // Aposentadoria por incapacidade
 calculo1 = {
-  "_id": "bd3260ab4e7baabb125e39409ec1f1",
-  "name": "Incapacidade. Incapacidade decorrente de atividade",
   "calculos": [
     {
-      "constraints": [
-        {
-          "default": true
-        }
-      ],
-      "steps": [
+      "descricao": "60% da méia + 2%",
+      "requerimentos": {
+        "default": true
+      },
+      "passos": [
         {
           "tipo": "media",
           "media": 60
@@ -20,25 +17,24 @@ calculo1 = {
         {
           "tipo": "bonus",
           "bonus": {
-            "tipo": "contribuicao",
-            "min": 20,
+            "parametro": "contribuicao",
+            "min": 21,
             "max": null,
             "bonus": 2,
-            "step": 1
+            "unidade": 1
           }
         }
       ]
     },
     {
-      "constraints": [
-        {
-          "default": false,
-          "input": {
-            'em_atividade': true  //Incapacidade adquirida em decorrência da ativade(Parâmetro do processo individual)
-          }
+      "descricao": "100% da média",
+      "requerimentos": {
+        "default": false,
+        "parametro": {
+          "INCAPACITADO_EM_ATIVIDADE": true
         }
-      ],
-      "steps": [
+      },
+      "passos": [
         {
           "tipo": "media",
           "media": 100
