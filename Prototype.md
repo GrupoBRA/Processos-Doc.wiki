@@ -54,12 +54,13 @@ calculo2 = {
   "name": "Compulsória, Idade(Geral), Idade(Normal/Professor), Idade(PNE(Geral)), Idade(Nocivos)",
   "calculos": [
     {
-      "constraints": [
+      "descricao": "60% da méia + 2% ano > 20 de contribuição",
+      "requerimentos": [
         {
           "default": true
         }
       ],
-      "steps": [
+      "passos": [
         {
           "tipo": "media",
           "media": 60
@@ -67,11 +68,11 @@ calculo2 = {
         {
           "tipo": "bonus",
           "bonus": {
-            "tipo": "contribuicao",
-            "min": 20,
+            "parametro": "contribuicao",
+            "min": 21,
             "max": null,
             "bonus": 2,
-            "step": 1
+            "unidade": 1
           }
         }
       ]
@@ -86,12 +87,13 @@ calculo3 = {
   "name": "Idade(Transição 1 Normal), Idade(Transição 1 Professor), Idade(Transição 2 Normal), Idade(Transição 2 Professor) e Idade(Transição PNE)",
   "calculos": [
     {
-      "constraints": [
+      "descricao": "60% da méia + 2%",
+      "requerimentos": [
         {
           "default": true
         }
       ],
-      "steps": [
+      "passos": [
         {
           "tipo": "media",
           "media": 60
@@ -99,30 +101,30 @@ calculo3 = {
         {
           "tipo": "bonus",
           "bonus": {
-            "tipo": "contribuicao",
-            "min": 20,
+            "parametro": "contribuicao",
+            "min": 21,
             "max": null,
             "bonus": 2,
-            "step": 1
+            "unidade": 1
           }
         }
       ]
     },
     {
-      "constraints": [
+      "descricao": "Paridade",
+      "requerimentos": [
         {
           "default": false,
           "input": {
-            'ingresso': "2003-12-31"  //Data máxima para ingresso no serviço público
+            "ingresso": "2003-12-31"
           },
           "idade_m": 62,
           "idade_h": 65
         }
       ],
-      "steps": [
+      "passos": [
         {
-          "tipo": "paridade",
-          "media": null
+          "tipo": "paridade"
         }
       ]
     }
