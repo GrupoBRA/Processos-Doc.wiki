@@ -5,7 +5,7 @@
 calculo1 = {
   "calculos": [
     {
-      "descricao": "60% da méia + 2%",
+      "descricao": "60% da méia + 2% ao ano > 20 anos de contribuição",
       "requerimentos": {
         "default": true
       },
@@ -48,7 +48,7 @@ calculo1 = {
 calculo2 = {
   "calculos": [
     {
-      "descricao": "60% da méia + 2%",
+      "descricao": "60% da méia + 2% ao ano > 20 anos de contribuição",
       "requerimentos": {
         "default": true
       },
@@ -77,7 +77,7 @@ calculo2 = {
 calculo3 = {
   "calculos": [
     {
-      "descricao": "60% da méia + 2%",
+      "descricao": "60% da méia + 2% ao ano > 20 anos de contribuição",
       "requerimentos": {
         "default": true
       },
