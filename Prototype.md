@@ -102,15 +102,17 @@ calculo3 = {
       "descricao": "Paridade",
       "requerimentos": {
         "default": false,
-        "transicao": {
+        "transicao_data": {
           "parametro_data": "DATA_ADMISSAO",
           "valores": {
             "h": "2003-12-31",
             "m": "2003-12-31"
           }
         },
-        "idade_m": 62,
-        "idade_h": 65
+        "idade": {
+          "h": 65,
+          "m": 62
+        }
       },
       "passos": [
         {
