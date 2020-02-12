@@ -31,7 +31,8 @@ calculo1 = {
       "requerimentos": {
         "default": false,
         "parametro": {
-          "INCAPACITADO_EM_ATIVIDADE": true
+          "nome": "INCAPACITADO_EM_ATIVIDADE",
+          "valor": true
         }
       },
       "passos": [
