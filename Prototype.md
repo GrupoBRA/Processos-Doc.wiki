@@ -32,7 +32,7 @@ calculo1 = {
         "default": false,
         "parametro": {
           "nome": "INCAPACITADO_EM_ATIVIDADE",
-          "valor": true
+          "valor": 'true'
         }
       },
       "passos": [
