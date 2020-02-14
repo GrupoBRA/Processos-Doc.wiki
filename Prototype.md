@@ -6,6 +6,7 @@ calculo1 = {
   "calculos": [
     {
       "descricao": "60% da méia + 2% ao ano > 20 anos de contribuição",
+      "tipo": "media",
       "requerimentos": {
         "default": true
       },
@@ -28,6 +29,7 @@ calculo1 = {
     },
     {
       "descricao": "100% da média",
+      "tipo": "media",
       "requerimentos": {
         "default": false,
         "parametro": {
@@ -50,6 +52,7 @@ calculo2 = {
   "calculos": [
     {
       "descricao": "60% da méia + 2% ao ano > 20 anos de contribuição",
+      "tipo": "media",
       "requerimentos": {
         "default": true
       },
@@ -79,6 +82,7 @@ calculo3 = {
   "calculos": [
     {
       "descricao": "60% da méia + 2% ao ano > 20 anos de contribuição",
+      "tipo": "media",
       "requerimentos": {
         "default": true
       },
@@ -101,6 +105,7 @@ calculo3 = {
     },
     {
       "descricao": "Paridade",
+      "tipo": "paridade",
       "requerimentos": {
         "default": false,
         "transicao_data": {
@@ -129,6 +134,7 @@ calculo4 = {
   "calculos": [
     {
       "descricao": "60% da méia + 2% ao ano > 25 anos de contribuição",
+      "tipo": "media",
       "requerimentos": {
         "default": true
       },
