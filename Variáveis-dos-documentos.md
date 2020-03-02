@@ -3,7 +3,6 @@ Lista todas as variáveis disponíveis para utilização nos templates de docume
 ### Dados da entidade*
 - ENTIDADE_SIGLA
 - ENTIDADE_NOME_COMPLETO
-- 
 
 ### Metadados do processo
 
