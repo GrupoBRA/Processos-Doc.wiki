@@ -59,6 +59,7 @@ Lista todas as variáveis disponíveis para utilização nos templates de docume
 - INTERESSADO_RG
 - INTERESSADO_TITULO_ELEITOR
 - INTERESSADO_PPN
+- INTERESSADO_ENDERECO
 
 ### Dados funcionais do interessado
 
