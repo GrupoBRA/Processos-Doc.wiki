@@ -4,8 +4,11 @@ Lista todas as variáveis disponíveis para utilização nos templates de docume
 ### Metadados do processo
 
 - DATA_PROCESSO
+- DATA_PROCESSO_EXTENSO
 - DATA_PORTARIA
+- DATA_PORTARIA_EXTENSO
 - DATA_CONCESSAO
+- DATA_CONCESSAO_EXTENSO
 - PROCESSO_NUMERO
 - PROCESSO_ASSUNTO
 
