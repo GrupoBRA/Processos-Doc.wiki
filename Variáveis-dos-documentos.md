@@ -1,16 +1,23 @@
 Lista todas as variáveis disponíveis para utilização nos templates de documentos de um processo.
 
+### Dados da entidade*
+- ENTIDADE_SIGLA
+- ENTIDADE_NOME_COMPLETO
+- 
 
 ### Metadados do processo
 
 - DATA_PROCESSO
-- DATA_PROCESSO_EXTENSO
+- DATA_PROCESSO_EXTENSO*
 - DATA_PORTARIA
-- DATA_PORTARIA_EXTENSO
+- DATA_PORTARIA_EXTENSO*
 - DATA_CONCESSAO
-- DATA_CONCESSAO_EXTENSO
+- DATA_CONCESSAO_EXTENSO*
 - PROCESSO_NUMERO
 - PROCESSO_ASSUNTO
+- NUMERO_OFICIO
+- DATA_OFICIO
+- DATA_OFICIO_EXTENSO
 
 ### Dados da localidade
 
@@ -57,4 +64,4 @@ Lista todas as variáveis disponíveis para utilização nos templates de docume
 - INTERESSADO_DATA_INGRESSO_CARGO
 
 
-
+(*) A SER IMPLEMENTADO
