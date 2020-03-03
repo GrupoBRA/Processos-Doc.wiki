@@ -3,6 +3,8 @@ Lista todas as variáveis disponíveis para utilização nos templates de docume
 ### Dados da entidade*
 - ENTIDADE_SIGLA: IPREV
 - ENTIDADE_NOME_COMPLETO: Instituto de Previdencia, Aposentadoria e Pensoes dos Servidores do Municipio de Maragogi. 
+- ENTIDADE_CNPJ: 04.503.396/0001-40
+- ENTIDADE_RESPONSAVEL: Recuperar da seção "***GESTORES***" do EntityModel
 
 ### Metadados do processo
 
