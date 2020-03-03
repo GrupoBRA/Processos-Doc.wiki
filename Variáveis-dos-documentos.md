@@ -61,7 +61,7 @@ Lista todas as variáveis disponíveis para utilização nos templates de docume
 - INTERESSADO_RG
 - INTERESSADO_TITULO_ELEITOR
 - INTERESSADO_PPN
-- INTERESSADO_ENDERECO: RUA DO OITI, 531(S/N, caso não informado), CENTRO, PORTO CALVO/AL
+- INTERESSADO_ENDERECO*: RUA DO OITI, 531(S/N, caso não informado), CENTRO, PORTO CALVO/AL
 
 ### Dados funcionais do interessado
 
