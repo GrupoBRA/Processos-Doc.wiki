@@ -9,6 +9,8 @@ Collection utilizada para armazenar os templates de documentos gerados automatic
   "revisões": [
     {
       "id": "{3-bytes-hex}",
+      "tipo": "auto|auto_input",
+      "logomarca": true,
       "content": "",
       "uupfid": "{snowflake_id}",
       "data_hora": "2018-03-30T00:00:00.000Z"
