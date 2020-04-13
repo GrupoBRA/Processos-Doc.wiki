@@ -318,6 +318,7 @@ Resposta:
   "success": true,
   "data": {
     "ProcessosAPI": {
+      "logomarca": true,
       "tipo": "auto|input",
       "titulo": "Documento do usuário",
       "content": "{long_text}",
@@ -352,6 +353,7 @@ Header:
 Body:
 ```Javascript
 {
+  "logomarca": false,
   "titulo": "Requerimento de aposentadoria",
   "content": "" // Texto completo podendo conter HTML/CSS
 }
@@ -379,6 +381,7 @@ Resposta:
   "success": true,
   "data": {
     "ProcessosAPI": {
+      "logomarca": true,
       "titulo": "Documento",
       "content": "{long text}"
       "uupfid": "{snowflake_id}",
