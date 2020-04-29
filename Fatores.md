@@ -1,3 +1,4 @@
+
 # Fatores de atualização monetária
 
 ### POST /v1/fatores/
@@ -89,6 +90,30 @@ Body:
           "fator": 7.94933  // float(10,2)
         }
     ]
+}
+```
+Resposta:
+
+> 200 | 401 | 403 | 404 | 406
+
+### PATCH /v1/fatores/{id}/
+End-point para desativar e reativar um registro de portaria de fatores.
+
+- Verificar se o usuário possui permissão para acessar este recurso ou retornar status-code 401
+- Verificar se a {id} informada existe na collection ou retornar status-code 404
+- Validar o input ou retornar status-code 406
+- Atualizar os dados na collection [fatores](https://github.com/GrupoBRA/Processos-Doc/wiki/FatoresModel)
+  * adicionar um objeto ao final do array "*status*" com o valor informado no payload.
+
+Header: 
+> Authorizarion: Bearer {JWT}
+
+> Content-Checksum: {SHA1-Payload}
+
+Body:
+```Javascript
+{
+  "active": false
 }
 ```
 Resposta:
