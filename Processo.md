@@ -398,7 +398,7 @@ Reprocessa um documento automatizado que foi gerado a partir de templates pré-c
 
 - Verificar se o usuário possui permissão para acessar este recurso, senão retornar status-code 401
 - Verificar na collection [documento](https://github.com/GrupoBRA/Processos-Doc/wiki/DocumentoModel) se existe um registro para  a id informada ou retornar 404
-- Verificar se o documento localizado é do tipo "auto", senão retornar status-code 405
+- Verificar se o documento localizado é do tipo "auto" ou "auto_input", senão retornar status-code 405
 - Executar o procedimento para processamento de documentos a partir de um template, apenas para este documento.
 
 Header: 
