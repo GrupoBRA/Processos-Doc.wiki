@@ -20,6 +20,13 @@ Collection utilizada para armazenar os fatores de atualização monetária para 
       "ano": 1994,
       "fator": 7.432021
     }
+  ],
+  "status": [
+     {
+       "active": true,
+       "uupfid": "{snow-flake-id}",
+       "data_hora": "{%Y-%m-%d %H:%M:%S}"
+     }
   ]
 }
 ```
