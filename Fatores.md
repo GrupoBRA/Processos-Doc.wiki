@@ -55,7 +55,8 @@ Resposta:
                       "ano": 1994,  // int(4): 1 - 9999
                       "fator": 7.94933  // float(10,2)
                     }
-                ]
+                ],
+                "active": true
             }
         }
     ]
