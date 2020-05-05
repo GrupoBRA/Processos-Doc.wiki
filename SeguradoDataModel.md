@@ -8,7 +8,7 @@ Também será indicado na collection quais as informações - static_data - que 
   "servidor_id": "66eda041f016cc30f4987170ff0f9d",
   "data_hora": "2018-03-30T00:00:00.000Z",
   "applicable": true,
-  "social_data": {
+  "social_data": {  // contera o retorno exato do social exchange
     "pf_id": "e95b6c032f7af21dc24d3e1f60a810",
     "nome": "Feliphe Augusto Bueno",
     "cpf": "02401627146",
@@ -20,14 +20,14 @@ Também será indicado na collection quais as informações - static_data - que 
     "estado_civil": "krcd3f",
     "escolaridade": "t0bnoy"
   },
-  "rh_data": {
+  "rh_data": {  // contera o retorno exato da rh exchange
     "pf_id": "4782477959305283505",
     "servidor_id": "5167190947462112861",
     "movimento_id": "5167190903357308571",
     "matricula": "2142",
     "categoria_cod": 1
   },
-  "gov_data": {
+  "gov_data": {  // contera o retorno exato do gov exchange
     "cargos": [
       {
         "cargo_id": "{id}",
