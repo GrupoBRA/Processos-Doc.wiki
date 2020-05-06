@@ -44,32 +44,18 @@ Também será indicado na collection quais as informações - static_data - que 
   },
   "static_data": {
     "social": {
-      "data_nascimento": {
-        "data_nascimento": "%Y-%m-%d",  // valor do campo que não será atualizado
-        "exchange_location": "nascimento"  // onde está localizado no exchange
-      },
+      "data_nascimento": "%Y-%m-%d",
       "pcd": {
-        "pcd": {  // caso o valor seja um objeto, cada um de seus atributos será levado em consideração
-          "pne": "i9s723",
-          "pne_data": "2020-01-01",
-          "pne_grau": "PCD_*"
-        },
-        "exchange_location": "bio"
+        "pne": "i9s723",
+        "pne_data": "2020-01-01",
+        "pne_grau": "PCD_*"
       }
     },
     "rh": {
-      "data_admissao": {
-        "data_admissao": "%Y-%m-%d",
-        "exchange_location": "data_movimento"
-      },
-      "magisterio": {
-        "magisterio": true,
-        "exchange_location": "extras__efetivo_magesterio"  // quando for um atributo de outro atributo usar o seprador "__" para indicar a localização
-      },
-      "agentes_nocivos": {
-        "agentes_nocivos": true,
-        "exchange_location": "extras__efetivo_magesterio"
-      }
+      "data_admissao": "%Y-%m-%d",
+      "exchange_location": "data_movimento",
+      "magisterio": true,
+      "agentes_nocivos": true
     }
   }
 }
