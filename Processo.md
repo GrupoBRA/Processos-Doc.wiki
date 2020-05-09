@@ -99,21 +99,25 @@ Resposta:
 {
   "success": true,
   "data": {
-    "ProcessosAPI": [
-      {
-        "processo_id": "{snowflake_id}",
-        "numero": "930/2020",
-        "data_processo": "2020-01-01",
-        "tipo_processo": "aposentadoria",
-        "beneficio_id": "{snowflake_id}",
-        "status": "DEFERIDO",
-        "interessado": {
-          "pf_id": "{snowflake_id}",
-          "servidor_id": "{snowflake_id}",
-          "pensionistas": []
+    "ProcessosAPI": {
+      "processos": [
+        {
+          "processo_id": "{snowflake_id}",
+          "numero": "930/2020",
+          "data_processo": "2020-01-01",
+          "tipo_processo": "aposentadoria",
+          "beneficio_id": "{snowflake_id}",
+          "status": "DEFERIDO",
+          "interessado": {
+            "pf_id": "{snowflake_id}",
+            "servidor_id": "{snowflake_id}",
+            "pensionistas": []
+          }
         }
-      }
-    ]
+      ],
+      "total": 10,
+      "next": true
+    }
   }
 }
 ```
@@ -240,21 +244,25 @@ Resposta:
 {
   "success": true,
   "data": {
-    "ProcessosAPI": [
-      {
-        "processo_id": "{snowflake_id}",
-        "numero": "930/2020",
-        "data_processo": "2020-01-01",
-        "tipo_processo": "aposentadoria",
-        "beneficio_id": "{snowflake_id}",
-        "status": "DEFERIDO",
-        "interessado": {
-          "pf_id": "{snowflake_id}",
-          "servidor_id": "{snowflake_id}",
-          "pensionistas": []
+    "ProcessosAPI": {
+      "processos": [
+        {
+          "processo_id": "{snowflake_id}",
+          "numero": "930/2020",
+          "data_processo": "2020-01-01",
+          "tipo_processo": "aposentadoria",
+          "beneficio_id": "{snowflake_id}",
+          "status": "DEFERIDO",
+          "interessado": {
+            "pf_id": "{snowflake_id}",
+            "servidor_id": "{snowflake_id}",
+            "pensionistas": []
+          }
         }
-      }
-    ]
+      ],
+      "total": 10,
+      "next": true
+    }
   }
 }
 ```
