@@ -22,6 +22,36 @@ Resposta:
 
 > 201 | 403 | 409 
 
+### PATCH /v1/setting/entity/
+
+Cria a entidade
+
+1. Verificar se existe na collection "entity" um documento com as chaves "oid" e "oeid" equivalentes às presentes no token do usuário.
+
+    * _Caso não exista, retornar status code 404;_
+
+2. Verificar se o usuário possui permissão para alteração deste recurso.
+
+    * _Caso não possua, retornar status code 401;_
+
+3. Atualizar o documento da entidade, conforme os campos do payload.
+
+Header:
+> Authorizarion: Bearer {JWT}
+
+Body:
+```Javascript
+{
+  "sigla": "PREV",
+  "razao": "INSTITUTO DE PREVIDÊNCIA",
+  "cnpj": "12345678900000"
+}
+```
+
+Resposta:
+
+> 200 | 401 |  404 | 409 
+
 
 ### GET /v1/setting/entity/
 
