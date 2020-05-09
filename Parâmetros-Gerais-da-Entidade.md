@@ -1,0 +1,76 @@
+## Params
+
+### POST /v1/setting/entity/params/
+
+Adiciona um novo registro de parâmetros para a Entidade
+
+1. Verificar se existe na collection ["entity_params"](https://github.com/GrupoBRA/Processos-Doc/wiki/EntityParams) um documento com as chaves "oid" e "oeid" equivalentes às presentes no token do usuário;
+
+   * _Caso exista, retornar status code 409;_
+
+2. Verificar se o usuário possui permissão para alteração deste recurso.
+
+    * _Caso não possua, retornar status code 401;_
+
+3. Atualizar o documento dos parâmetros da entidade, conforme os campos do payload.
+
+Header:
+> Authorizarion: Bearer {JWT}
+
+> Content-Checksum: {SHA1-Payload}
+
+Validação do body:
+
+  * Nenhum dos campos pode ser vazio;
+
+Caso alguma dessas condições não sejam satisfeitas, retornar status code 406;
+
+Body:
+```Javascript
+{
+      "idade_limite_pensao": 21,
+      "compulsoria_felixvel": false
+}
+```
+
+Resposta:
+
+> 201 | 401 | 403 | 404 | 406 |
+
+### PATCH /v1/setting/entity/params/
+
+Atualiza o registro de parâmetros para a Entidade
+
+1. Verificar se existe na collection ["entity_params"](https://github.com/GrupoBRA/Processos-Doc/wiki/EntityParams) um documento com as chaves "oid" e "oeid" equivalentes às presentes no token do usuário;
+
+   * _Caso exista, retornar status code 409;_
+
+2. Verificar se o usuário possui permissão para alteração deste recurso.
+
+    * _Caso não possua, retornar status code 401;_
+
+3. Atualizar o documento dos parâmetros da entidade, conforme os campos do payload.
+
+Header:
+> Authorizarion: Bearer {JWT}
+
+> Content-Checksum: {SHA1-Payload}
+
+Validação do body:
+
+  * Nenhum dos campos pode ser vazio;
+
+Caso alguma dessas condições não sejam satisfeitas, retornar status code 406;
+
+Body:
+```Javascript
+{
+      "idade_limite_pensao": 21,
+      "compulsoria_felixvel": false
+}
+```
+
+Resposta:
+
+> 200 | 401 | 403 | 404 | 406 |
+
