@@ -1,5 +1,5 @@
 Collection para armazenar configurações diversas referentes aos processos de concessão em cada entidade.
-
+```Javascript
 {
   "oid": "3a95c3e244e390e7ca8ced6d3abc0b",
   "oeid": "3a95c3e244e390e7ca8ced6d3aXXXX",
@@ -14,4 +14,4 @@ Collection para armazenar configurações diversas referentes aos processos de c
     }
   ]
 }
-  
+```
