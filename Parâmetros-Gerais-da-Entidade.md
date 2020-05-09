@@ -73,4 +73,40 @@ Body:
 Resposta:
 
 > 200 | 401 | 403 | 404 | 406 |
+### GET /v1/setting/entity/params/
+
+Lista os parâmetros para a Entidade
+
+1. Verificar se existe na collection ["entity_params"](https://github.com/GrupoBRA/Processos-Doc/wiki/EntityParams) um documento com as chaves "oid" e "oeid" equivalentes às presentes no token do usuário;
+
+   * _Caso exista, retornar status code 409;_
+
+2. Verificar se o usuário possui permissão para acesso a este recurso.
+
+    * _Caso não possua, retornar status code 401;_
+
+3. Retornar os dados conforme o exemplo.
+
+Header:
+> Authorizarion: Bearer {JWT}
+
+
+Body:
+```Javascript
+{
+  "success": true,
+  "data": {
+    "ProcessosAPI": {
+      "idade_limite_pensao": 21,
+      "compulsoria_felixvel": false
+    }
+  }
+}
+```
+
+Resposta:
+
+> 200 | 401 | 403 | 404 |
+
+
 
