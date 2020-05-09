@@ -21,7 +21,10 @@ Collection a ser utilizada para armazenar todos os dados acerca de um processo e
     {
       "numero": "930/2020",
       "data_processo": "2020-01-01",
+      "numero_portaria": "001",
       "data_portaria": "2020-15-01",
+      "numero_oficio": "001",
+      "data_oficio": "2020-15-01",
       "data_concessao": "2020-31-01",
       "uupfid": "{snowflake_id}",
       "data_hora": "2018-03-30T00:00:00.000Z"
