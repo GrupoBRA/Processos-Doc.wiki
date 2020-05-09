@@ -673,7 +673,8 @@ Caso alguma dessas condições não sejam satisfeitas, retornar status code 406;
 Body:
 ```Javascript
 {
-    "nome": "BENEFÍCIO DEFERIDO"
+    "nome": "BENEFÍCIO DEFERIDO",
+    "cor": "{hex}"
 }
 ```
 
@@ -712,7 +713,9 @@ Caso alguma dessas condições não sejam satisfeitas, retornar status code 406;
 Body:
 ```Javascript
 {
-    "nome": "DEFERIDO"
+    "nome": "DEFERIDO",
+    "cor": "{hex}",
+    "active": true
 }
 ```
 
