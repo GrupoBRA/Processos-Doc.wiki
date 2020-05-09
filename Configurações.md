@@ -24,7 +24,7 @@ Resposta:
 
 ### PATCH /v1/setting/entity/
 
-Cria a entidade
+Atualiza a entidade
 
 1. Verificar se existe na collection "entity" um documento com as chaves "oid" e "oeid" equivalentes às presentes no token do usuário.
 
