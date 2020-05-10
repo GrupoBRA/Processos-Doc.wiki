@@ -8,6 +8,7 @@ Collection utilizada para armazenar as meta-informações como regras de aplicab
   "data_hora": "2018-03-30T00:00:00.000Z",
   "tipo_beneficio": "aposentadoria/pensao",
   "nome_beneficio": "Aposentadoria por Idade",
+  "texto_legal": "Constituição Federal - Art 40.",
   "documentos_auto": [
     {
       "titulo": "requerimento de documentação funcional",
