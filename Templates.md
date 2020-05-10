@@ -1,0 +1,166 @@
+
+### POST /v1/template/
+Cria um novo template de documento
+
+- Verificar se o usuário possui permissão para acessar este recurso, senão retornar status-code 401
+- Verificar se ja existe um template com o mesmo título(case-sensitive) para entidade do usuário, caso exista, retornar status-code 409
+-   Validar o input ou retornar status-code 406
+- Inserir o documento conforme o modelo [template](https://github.com/GrupoBRA/Processos-Doc/wiki/TemplateModel)
+- Retorno conforme o exemplo
+
+Header: 
+> Authorizarion: Bearer {JWT}
+
+Body: 
+```Javascript
+{
+  "tipo": "auto|auto_input",
+  "logomarca": true,
+  "titulo": "Requerimento de documentação funcional",
+  "content": "{long_text}"
+}
+```
+
+Resposta:
+```Javascript
+{
+  "success": true,
+  "data": {
+    "ProcessosAPI": {
+	    "template_id": "{snow-flake-id}"
+    }
+  }
+}
+```
+Satus-codes:
+> 201 | 401 | 403 | 404 | 409
+
+### GET /v1/template/search/{needle}/{offset}/{limit}/
+Executa uma busca nos templates(campos 'titulo' e 'content') da entidade e lista os resultados de forma paginada
+
+- Verificar se o usuário possui permissão para acessar este recurso, senão retornar status-code 401
+- Ao informar o valor 'all' para o parâmetro {needle}, retornar todos os documentos para a entidade do usuário
+- Verificar se existe ao menos um template para ser listado com base na pesquisa do usuário, caso contrário, retornar status-code 404
+- Retorno conforme o exemplo
+
+Header: 
+> Authorizarion: Bearer {JWT}
+
+Resposta:
+
+```Javascript
+{
+  "success": true,
+  "data": {
+    "ProcessosAPI": {
+      "templates": [
+        {
+          "template_id": "{snowflake_id}",
+	      "tipo": "auto",
+	      "logomarca": true,
+	      "titulo": "Requerimento de documentação funcional",
+	      "uupfid": "{snowflake_id}",
+	      "data_hora": "2018-03-30T00:00:00.000Z"
+        }
+      ],
+      "total": 10,
+      "next": false
+    }
+  }
+}
+```
+
+Status-codes:
+> 200 | 401 | 403 | 404
+
+### GET /v1/template/default/search/{needle}/{offset}/{limit}/
+End-point similar a [este](), porém, a pesquisa deve ser feita entre os documentos do OID default "Grupo BRA".
+
+
+### GET /v1/template/{template_id}/
+Lista os dados de 
+- Verificar se o usuário possui permissão para acessar este recurso, senão retornar status-code 401
+- Caso a {template_id} informada não exista na entidade do usuário, retornar status-code 404
+- Limitar o número de registros no array 'revisões' a no máximo 50 itens, priorizando os mais recentes
+- Retorno conforme o exemplo
+
+Header: 
+> Authorizarion: Bearer {JWT}
+
+Resposta:
+
+```Javascript
+{
+  "success": true,
+  "data": {
+    "ProcessosAPI": {
+      "template_id": "{snowflake_id}",
+      "tipo": "auto",
+      "logomarca": true,
+      "titulo": "Requerimento de documentação funcional",
+      "content": "{long_text}",
+      "uupfid": "{snowflake_id}",
+      "data_hora": "2018-03-30T00:00:00.000Z",
+      "revisoes": [
+        {
+          "id": "{3-bytes-hex}",
+          "uupfid": "{snowflake_id}",
+          "data_hora": "2018-03-30T00:00:00.000Z"
+        }
+      ]
+    }
+  }
+}
+```
+
+Status-codes:
+> 200 | 401 | 403 | 404
+
+### PUT /v1/template/{template_id}/
+Edita os dados de um template de documento
+
+- Verificar se o usuário possui permissão para acessar este recurso, senão retornar status-code 401
+- Caso o título tenha sido alterado em relação à revisão anterior deste template, verificar se ja existe um registro com o mesmo título(case-sensitive) para entidade do usuário, caso exista, retornar status-code 409
+-   Validar o input ou retornar status-code 406
+- Inserir o documento conforme o modelo [template](https://github.com/GrupoBRA/Processos-Doc/wiki/TemplateModel)
+- Atualizar o documento de acordo com o payload
+
+Header: 
+> Authorizarion: Bearer {JWT}
+
+Body: 
+```Javascript
+{
+  "tipo": "auto|auto_input",
+  "logomarca": true,
+  "titulo": "Requerimento de documentação funcional",
+  "content": "{long_text}"
+}
+```
+
+Resposta:
+> 201 | 401 | 403 | 404 | 409
+
+### PATCH /v1/template/{template_id}/
+End-point para desativar e reativar um registro de template.
+
+-   Verificar se o usuário possui permissão para acessar este recurso ou retornar status-code 401
+- Verificar se a {template_id} informada existe na collection ou retornar status-code 404
+- Validar o input ou retornar status-code 406
+- Atualizar o documento encontrado, de acordo com o payload
+
+Header:
+
+> Authorizarion: Bearer {JWT}
+
+> Content-Checksum: {SHA1-Payload}
+
+Body:
+```Javascript
+{
+  "active": false
+}
+```
+Resposta:
+
+> 200 | 401 | 403 | 404 | 406
