@@ -383,28 +383,6 @@ Resposta:
 
 > 200 | 401 | 403 | 404 | 406
 
-### POST /v1/configuracoes/beneficio/{beneficio_id}/docs-auto/
-Insere um novo registro na lista de documentos automáticos de um benefício
-
-- Verificar se o usuário possui permissão para acessar este recurso, senão retornar status-code 401
-- Caso a {beneficio_id} informada não exista na entidade do usuário, retornar status-code 404
-- Caso a {template_id} informada já esteja no array "documentos_auto" e com status ativo, retornar status-code 409
--   Validar o input ou retornar status-code 406
-- Inserir os dados do template selecionado no array "documentos_auto" do documento localizado ou reativá-lo, caso este já exista no array e esteja com status desativado
-
-Header: 
-> Authorizarion: Bearer {JWT}
-
-Body: 
-```Javascript
-{
-  "template_id": "{snow-flake-id}",
-  "obrigatorio": true
-}
-```
-
-Resposta:
-> 201 | 401 | 403 | 404 | 409
 
 ### PATCH /v1/configuracoes/beneficio/{beneficio_id}/docs-auto/{template_id}/
 Atualiza os dados de um registro da lista de documentos automáticos de um benefício
