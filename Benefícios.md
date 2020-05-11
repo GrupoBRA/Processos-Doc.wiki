@@ -384,33 +384,6 @@ Resposta:
 > 200 | 401 | 403 | 404 | 406
 
 
-### PATCH /v1/configuracoes/beneficio/{beneficio_id}/docs-auto/{template_id}/
-Atualiza os dados de um registro da lista de documentos automáticos de um benefício
-
--   Verificar se o usuário possui permissão para acessar este recurso ou retornar status-code 401
-- Verificar se a {beneficio_id} informada existe na collection ou retornar status-code 404
-- Verificar se a {template_id} informada existe na collection ou retornar status-code 405
-- Validar o input ou retornar status-code 406
-- Atualizar o documento encontrado, de acordo com o payload
-
-Header:
-
-> Authorizarion: Bearer {JWT}
-
-> Content-Checksum: {SHA1-Payload}
-
-Body:
-```Javascript
-{
-  "active": false,
-  "obrigatorio": false
-}
-```
-Resposta:
-
-> 200 | 401 | 403 | 404 | 406
-
-
 ### POST /v1/configuracoes/beneficio/{beneficio_id}/regra/
 Insere um novo registro no array "regras_elegibilidade" de um beneficio
 
