@@ -34,3 +34,352 @@ Resposta:
 
 > 200 | 401 | 403 | 404
 
+
+### POST /v1/configuracoes/beneficio/
+Cria um novo registro de benefício.
+
+- Verificar se o usuário possui permissão para acessar este recurso, senão retornar status-code 401
+- Verificar se ja existe um benefício com o mesmo título(case-sensitive) para entidade do usuário, caso exista, retornar status-code 409
+-   Validar o input ou retornar status-code 406
+- Inserir o documento conforme o modelo [beneficio](https://github.com/GrupoBRA/Processos-Doc/wiki/BeneficioModel)
+- Retorno conforme o exemplo
+
+Header: 
+> Authorizarion: Bearer {JWT}
+
+Body: 
+```Javascript
+{
+  "tipo": "aposentadoria|pensao",
+  "nome_beneficio": "Aposentadoria Compulsória",
+  "texto_legal": "Art. 40, § 1º, inciso II da Constituição Federal, de 05/10/1988"
+  "classe_beneficio": "C"
+}
+```
+
+Resposta:
+```Javascript
+{
+  "success": true,
+  "data": {
+    "ProcessosAPI": {
+	    "beneficio_id": "{snow-flake-id}"
+    }
+  }
+}
+```
+Satus-codes:
+> 201 | 401 | 403 | 404 | 409
+
+### GET /v1/configuracoes/beneficio/search/{needle}/{offset}/{limit}/
+Executa uma busca nos benefícios(campos 'nome_beneficio' e 'texto_legal') da entidade e lista os resultados de forma paginada.
+
+- Verificar se o usuário possui permissão para acessar este recurso, senão retornar status-code 401
+- Ao informar o valor 'all' para o parâmetro {needle}, retornar todos os documentos para a entidade do usuário
+- Verificar se existe ao menos um benefício para ser listado com base na pesquisa do usuário, caso contrário, retornar status-code 404
+- Retorno conforme o exemplo
+
+Header: 
+> Authorizarion: Bearer {JWT}
+
+Resposta:
+
+```Javascript
+{
+  "success": true,
+  "data": {
+    "ProcessosAPI": {
+      "beneficios": [
+        {
+          "beneficio_id": "{snowflake_id}",
+	      "tipo": "aposentadoria",
+	      "nome_beneficio": "Aposentadoria Compulsória",
+	      "classe_beneficio": "R",
+	      "text_legal": "Art. 40, § 1º, inciso II da Constituição Federal, de 05/10/1988",
+	      "uupfid": "{snowflake_id}",
+	      "data_hora": "2018-03-30T00:00:00.000Z"
+        }
+      ],
+      "total": 10,
+      "next": false
+    }
+  }
+}
+```
+
+Status-codes:
+> 200 | 401 | 403 | 404
+
+### GET /v1/configuracoes/beneficio/default/search/{needle}/{offset}/{limit}/
+End-point similar a [este](), porém, a pesquisa deve ser feita entre os documentos do OID default "Grupo BRA".
+
+### POST /v1/configuracoes/beneficio/clone/
+Clona um registro de benefício do OID default(Grupo BRA) e insere na entidade do usuário.
+
+- Verificar se o usuário possui permissão para acessar este recurso, senão retornar status-code 401
+- Verificar se a beneficio_id informada no payload existe na entidade default(Grupo BRA) ou retornar status-code 404
+- Verificar se ja existe um benefício com o mesmo título(case-sensitive) para entidade do usuário, caso exista, retornar status-code 409
+-   Validar o input ou retornar status-code 406
+- Clonar o registro do {beneficio_id} informado no payload para a entidade do usuário, copiando apenas os seguintes campos:
+   * "tipo_beneficio"
+   * "nome_beneficio"
+   * "texto_legal"
+   * "classe_beneficio"
+   * "regras_elegibilidade"
+   * "regras_calculo"
+- Retorno conforme o exemplo
+
+Header: 
+> Authorizarion: Bearer {JWT}
+
+Body: 
+```Javascript
+{
+  "beneficio_id": "{snow-flake-id}"
+}
+```
+
+Resposta:
+```Javascript
+{
+  "success": true,
+  "data": {
+    "ProcessosAPI": {
+	    "beneficio_id": "{snow-flake-id}"
+    }
+  }
+}
+```
+Satus-codes:
+> 201 | 401 | 403 | 404 | 409
+
+### GET /v1/configuracoes/beneficio/{beneficio_id}/
+Lista os dados de um benefício específico
+
+- Verificar se o usuário possui permissão para acessar este recurso, senão retornar status-code 401
+- Caso a {beneficio_id} informada não exista na entidade do usuário, retornar status-code 404
+- Retorno conforme o exemplo
+
+Header: 
+> Authorizarion: Bearer {JWT}
+
+Resposta:
+
+```Javascript
+{
+  "success": true,
+  "data": {
+    "ProcessosAPI": {
+      "beneficio_id": "{snowflake_id}",
+      "tipo": "aposentadoria",
+      "nome_beneficio": "Aposentadoria Compulsória",
+      "texto_legal": "Art. 40, § 1º, inciso II da Constituição Federal, de 05/10/1988",
+      "classe_beneficio": "C",
+      "uupfid": "{snowflake_id}",
+      "data_hora": "2018-03-30T00:00:00.000Z",
+      "documentos_auto": [
+        {
+          "titulo": "requerimento de documentação funcional",
+          "template_id": "{snowflake_id}",
+          "obrigatorio": true,
+          "uupfid": "{snowflake_id}",
+          "data_hora": "2018-03-30T00:00:00.000Z"
+        }
+      ],
+      "regras_elegibilidade": {
+        "regra": "Aposentadoria por Idade",
+        "data_lei": "2020-02-05T22:25:20.202Z",
+        "requirements": [
+          {
+            "exclusiva_professor": false,
+            "idade": {
+              "h": 65,
+              "m": 62,
+              "progressao": {
+                "data_inicio": null,
+                "limite_h": 0,
+                "limite_m": 0,
+                "fator": 0
+              }
+            },
+            "tempo_contribuicao": {
+              "h": 25,
+              "m": 25,
+              "progressao": {
+                "data_inicio": null,
+                "limite_h": 0,
+                "limite_m": 0,
+                "fator": 0
+              }
+            },
+            "tempo_servico_publico": {
+              "h": 10,
+              "m": 10,
+              "progressao": {
+                "data_inicio": null,
+                "limite_h": 0,
+                "limite_m": 0,
+                "fator": 0
+              }
+            },
+            "tempo_cargo": {
+              "h": 5,
+              "m": 5,
+              "progressao": {
+                "data_inicio": null,
+                "limite_h": 0,
+                "limite_m": 0,
+                "fator": 0
+              }
+            },
+            "redutor_professor": [
+              {
+                "parametro": "IDADE",
+                "valores": {
+                  "h": 5,
+                  "m": 5,
+                  "progressao": {
+                    "limite_h": 0,
+                    "limite_m": 0,
+                    "fator": 0
+                  }
+                }
+              },
+              {
+                "parametro": "CONTRIBUICAO",
+                "valores": {
+                  "h": 5,
+                  "m": 5,
+                  "progressao": {
+                    "limite_h": 0,
+                    "limite_m": 0,
+                    "fator": 0
+                  }
+                }
+              }
+            ],
+            "transicao_data": {
+              "parametro_data": null,
+              "valores": {
+                "h": null,
+                "m": null
+              }
+            },
+            "tempo_condicao": {
+              "parametro": null,
+              "valores": {
+                "h": 0,
+                "m": 0,
+                "progressao": {
+                  "data_inicio": null,
+                  "limite_h": 0,
+                  "limite_m": 0,
+                  "fator": 0
+                }
+              }
+            },
+            "pontuacao": {
+              "parametros_soma": [],
+              "valores": {
+                "h": 0,
+                "m": 0,
+                "progressao": {
+                  "data_inicio": null,
+                  "limite_h": 0,
+                  "limite_m": 0,
+                  "fator": 0
+                }
+              }
+            },
+            "pedagio": {
+              "parametro": null,
+              "fator": 0,
+              "parametro_data": null
+            }
+          }
+        ]
+      },
+      "regras_calculo": [
+        {
+          "requerimentos": [
+            {
+              "default": true
+            }
+          ],
+          "passos": [
+            [
+              {
+                "tipo": "media",
+                "media": 60
+              },
+              {
+                "tipo": "bonus",
+                "bonus": {
+                  "parametro": "contribuicao",
+                  "min": 21,
+                  "max": null,
+                  "bonus": 2,
+                  "unidade": 1
+                }
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  }
+}
+```
+
+Status-codes:
+> 200 | 401 | 403 | 404
+
+### POST /v1/configuracoes/beneficio/{beneficio_id}/docs-auto/
+Insere um novo registro na lista de documentos automáticos de um benefício
+
+- Verificar se o usuário possui permissão para acessar este recurso, senão retornar status-code 401
+- Caso a {beneficio_id} informada não exista na entidade do usuário, retornar status-code 404
+- Caso a {template_id} informada já esteja no array "documentos_auto" e com status ativo, retornar status-code 409
+-   Validar o input ou retornar status-code 406
+- Inserir os dados do template selecionado no array "documentos_auto" do documento localizado ou reativá-lo, caso este já exista no array e esteja com status desativado
+
+Header: 
+> Authorizarion: Bearer {JWT}
+
+Body: 
+```Javascript
+{
+  "template_id": "{snow-flake-id}",
+  "obrigatorio": true
+}
+```
+
+Resposta:
+> 201 | 401 | 403 | 404 | 409
+
+### PATCH /v1/configuracoes/beneficio/{beneficio_id}/docs-auto/{template_id}/
+Atualiza os dados de um registro da lista de documentos automáticos de um benefício
+
+-   Verificar se o usuário possui permissão para acessar este recurso ou retornar status-code 401
+- Verificar se a {beneficio_id} informada existe na collection ou retornar status-code 404
+- Verificar se a {template_id} informada existe na collection ou retornar status-code 405
+- Validar o input ou retornar status-code 406
+- Atualizar o documento encontrado, de acordo com o payload
+
+Header:
+
+> Authorizarion: Bearer {JWT}
+
+> Content-Checksum: {SHA1-Payload}
+
+Body:
+```Javascript
+{
+  "active": false,
+  "obrigatorio": false
+}
+```
+Resposta:
+
+> 200 | 401 | 403 | 404 | 406
+
