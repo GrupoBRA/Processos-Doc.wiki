@@ -390,9 +390,15 @@ Insere um novo registro no array "regras_elegibilidade" de um beneficio
 ### PATCH /v1/configuracoes/beneficio/{beneficio_id}/regra/
 Edita os dados de um registro no array "regras_elegibilidade" de um beneficio
 
+### DELETE /v1/configuracoes/beneficio/{beneficio_id}/regra/
+Remove um registro no array "regras_elegibilidade" de um beneficio
+
 
 ### POST /v1/configuracoes/beneficio/{beneficio_id}/calculo/
 Insere um novo registro no array "regras_calculo" de um beneficio
 
 ### PATCH /v1/configuracoes/beneficio/{beneficio_id}/calculo/
 Edita os dados de um registro no array "regras_calculo" de um beneficio
+
+### DELETE /v1/configuracoes/beneficio/{beneficio_id}/calculo/
+Remove um registro no array "regras_calculo" de um beneficio
