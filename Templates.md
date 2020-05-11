@@ -1,5 +1,5 @@
 
-### POST /v1/template/
+### POST /v1/configuracoes/template/
 Cria um novo template de documento
 
 - Verificar se o usuário possui permissão para acessar este recurso, senão retornar status-code 401
@@ -35,7 +35,7 @@ Resposta:
 Satus-codes:
 > 201 | 401 | 403 | 404 | 409
 
-### GET /v1/template/search/{needle}/{offset}/{limit}/
+### GET /v1/configuracoes/template/search/{needle}/{offset}/{limit}/
 Executa uma busca nos templates(campos 'titulo' e 'content') da entidade e lista os resultados de forma paginada
 
 - Verificar se o usuário possui permissão para acessar este recurso, senão retornar status-code 401
@@ -73,7 +73,7 @@ Resposta:
 Status-codes:
 > 200 | 401 | 403 | 404
 
-### GET /v1/template/default/search/{needle}/{offset}/{limit}/
+### GET /v1/configuracoes/template/default/search/{needle}/{offset}/{limit}/
 End-point similar a [este](), porém, a pesquisa deve ser feita entre os documentos do OID default "Grupo BRA".
 
 
@@ -116,7 +116,7 @@ Resposta:
 Status-codes:
 > 200 | 401 | 403 | 404
 
-### PUT /v1/template/{template_id}/
+### PUT /v1/configuracoes/template/{template_id}/
 Edita os dados de um template de documento
 
 - Verificar se o usuário possui permissão para acessar este recurso, senão retornar status-code 401
@@ -141,7 +141,7 @@ Body:
 Resposta:
 > 201 | 401 | 403 | 404 | 409
 
-### PATCH /v1/template/{template_id}/
+### PATCH /v1/configuracoes/template/{template_id}/
 End-point para desativar e reativar um registro de template.
 
 -   Verificar se o usuário possui permissão para acessar este recurso ou retornar status-code 401
