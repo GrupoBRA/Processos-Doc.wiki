@@ -1,0 +1,99 @@
+### Configurações
+
+ * [Configurações](https://github.com/GrupoBRA/Processos-Doc/wiki/Configura%C3%A7%C3%B5es)
+
+# Processos
+
+### Abertura
+
+ * [Abrir Processo](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#post-v1processo)
+ * [Altera Meta Dados](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#patch-v1processoprocesso_idmeta) 
+ * [Altera Status](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#patch-v1processoprocesso_idstatus)
+ * [Remove Processo](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#delete-v1processoprocesso_idremover)
+
+### Listagem
+
+ * [Lista Todos os Processos Paginados](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#get-v1processooffsetlimit)
+ * [Lista um Processo](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#get-v1processoprocesso_id)
+ * [Pesquisa Processo](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#post-v1processosearchoffsetlimit)
+
+### Documentos do Processo
+
+ * [Vincula Documento em um Processo](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#post-v1processoprocesso_iddocumento)
+ * [Lista um Documento](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#get-v1documentodocumento_id)
+ * [Adiciona uma Revisão de um Documento](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#post-v1documentodocumento_idrevisao)
+ * [Lista os Dados de uma Revisão](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#get-v1documentodocumento_idrevisaorevisao_id)
+ * [Reprocessa um Documento](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#post-v1documentodocumento_idreconstruir-auto)
+ * [Desvincula Documento de um Processo](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#delete-v1processoprocesso_iddocumentodocumento_id)
+ * [Recria o Vinculo entre Documento e um Processo](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#head-v1processoprocesso_iddocumentodocumento_id)
+ * [Imprimir Documentos](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#post-v1processoprocesso_iddocumentoimprimir)
+ * [Reordena os Documentos](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#patch-v1processoprocesso_iddocumentoreordenar)
+
+### Arquivos
+
+ * [Vincula um Arquivo em um Processo](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#post-v1processoprocesso_idarquivo)
+ * [Vincula Arquivos em um Processo](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#post-v1processoprocesso_idarquivos)
+ * [Renomeia um Arquivo](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#patch-v1processoprocesso_idarquivofile_idrenomear)
+ * [Desvincula um arquivo de um Processo](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#delete-v1processoprocesso_idarquivofile_id)
+ * [Recria o Vinculo entre um Arquivo e um Processo](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#get-v1processonumero)
+
+### Numeração
+
+ * [Retorna Próximo Número](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#get-v1processonumero)
+ * [Verifica a Disponibilidade de um número](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#head-v1processonumeronumerodisponibilidade)
+
+# Templates
+
+ * [Criar Template](https://github.com/GrupoBRA/Processos-Doc/wiki/Templates#post-v1configuracoestemplate)
+ * [Pesquisa Template](https://github.com/GrupoBRA/Processos-Doc/wiki/Templates#get-v1configuracoestemplatesearchneedleoffsetlimit)
+ * [Pesquisa Template Default](https://github.com/GrupoBRA/Processos-Doc/wiki/Templates#get-v1configuracoestemplatedefaultsearchneedleoffsetlimit)
+ * [Lista um Template](https://github.com/GrupoBRA/Processos-Doc/wiki/Templates#get-v1configuracoestemplatetemplate_id)
+ * [Altera um Template](https://github.com/GrupoBRA/Processos-Doc/wiki/Templates#put-v1configuracoestemplatetemplate_id)
+ * [Desativa um Template](https://github.com/GrupoBRA/Processos-Doc/wiki/Templates#patch-v1configuracoestemplatetemplate_id)
+
+### Fatores
+
+ * [Inserir Fatores](https://github.com/GrupoBRA/Processos-Doc/wiki/Fatores#post-v1fatores)
+ * [Listar Fatores](https://github.com/GrupoBRA/Processos-Doc/wiki/Fatores#get-v1fatores)
+ * [Alterar Fatores](https://github.com/GrupoBRA/Processos-Doc/wiki/Fatores#put-v1fatoresid)
+ * [Desativar Fator](https://github.com/GrupoBRA/Processos-Doc/wiki/Fatores#patch-v1fatoresfator_id)
+
+### Ofícios
+
+ * [Verifica disponibilidade de número de oficio](https://github.com/GrupoBRA/Processos-Doc/wiki/Of%C3%ADcios#head-v1oficionumeronumerodisponibilidade)
+
+### Portarias
+
+ * [Verifica disponibilidade de número da portaria](https://github.com/GrupoBRA/Processos-Doc/wiki/Portarias#head-v1portarianumeronumerodisponibilidade)
+
+### Regras
+
+ * [Regras de Aplicabilidade](https://github.com/GrupoBRA/Processos-Doc/wiki/Regras---Aplicabilidade)
+
+### Variáveis dos Documentos
+
+ * [Variáveis](https://github.com/GrupoBRA/Processos-Doc/wiki/Vari%C3%A1veis-dos-documentos)
+
+### Roteiro
+
+ * [Roteiro do Processo](https://github.com/GrupoBRA/Processos-Doc/wiki/Roteiro)
+
+### Seções
+
+ * [Listagem das seções](https://github.com/GrupoBRA/Processos-Doc/wiki/Se%C3%A7%C3%B5es)
+
+### Simulação
+
+ * [Simula Regras para um servidor](https://github.com/GrupoBRA/Processos-Doc/wiki/Simul%C3%A7%C3%A3o#regra-espec%C3%ADfica-para-um-servidor)
+
+# Collections
+
+ * [Beneficio](https://github.com/GrupoBRA/Processos-Doc/wiki/BeneficioModel)
+ * [Documento](https://github.com/GrupoBRA/Processos-Doc/wiki/DocumentoModel)
+ * [Entity](https://github.com/GrupoBRA/Processos-Doc/wiki/EntityModel)
+ * [EntityParams](https://github.com/GrupoBRA/Processos-Doc/wiki/EntityParams)
+ * [Fatores](https://github.com/GrupoBRA/Processos-Doc/wiki/FatoresModel) 
+ * [Processo](https://github.com/GrupoBRA/Processos-Doc/wiki/ProcessoModel)
+ * [Segurado Data](https://github.com/GrupoBRA/Processos-Doc/wiki/SeguradoDataModel)
+ * [Template](https://github.com/GrupoBRA/Processos-Doc/wiki/TemplateModel)
+ * [Prototype](https://github.com/GrupoBRA/Processos-Doc/wiki/Prototype)
