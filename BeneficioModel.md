@@ -26,31 +26,143 @@ Collection utilizada para armazenar as meta-informações como regras de aplicab
       ]
     }
   ],
-  "regras_elegibilidade": [], // Em análise
+  "regras_elegibilidade": [
+    {
+      "regra": "Aposentadoria por Idade",
+      "data_lei": "2020-02-05T22:25:20.202Z",
+      "requirements": [
+        {
+          "exclusiva_professor": false,
+          "idade": {
+            "h": 65,
+            "m": 62,
+            "progressao": {
+              "data_inicio": null,
+              "limite_h": 0,
+              "limite_m": 0,
+              "fator": 0
+            }
+          },
+          "tempo_contribuicao": {
+            "h": 25,
+            "m": 25,
+            "progressao": {
+              "data_inicio": null,
+              "limite_h": 0,
+              "limite_m": 0,
+              "fator": 0
+            }
+          },
+          "tempo_servico_publico": {
+            "h": 10,
+            "m": 10,
+            "progressao": {
+              "data_inicio": null,
+              "limite_h": 0,
+              "limite_m": 0,
+              "fator": 0
+            }
+          },
+          "tempo_cargo": {
+            "h": 5,
+            "m": 5,
+            "progressao": {
+              "data_inicio": null,
+              "limite_h": 0,
+              "limite_m": 0,
+              "fator": 0
+            }
+          },
+          "redutor_professor": [
+            {
+              "parametro": "IDADE",
+              "valores": {
+                "h": 5,
+                "m": 5,
+                "progressao": {
+                  "limite_h": 0,
+                  "limite_m": 0,
+                  "fator": 0
+                }
+              }
+            },
+            {
+              "parametro": "CONTRIBUICAO",
+              "valores": {
+                "h": 5,
+                "m": 5,
+                "progressao": {
+                  "limite_h": 0,
+                  "limite_m": 0,
+                  "fator": 0
+                }
+              }
+            }
+          ],
+          "transicao_data": {
+            "parametro_data": null,
+            "valores": {
+              "h": null,
+              "m": null
+            }
+          },
+          "tempo_condicao": {
+            "parametro": null,
+            "valores": {
+              "h": 0,
+              "m": 0,
+              "progressao": {
+                "data_inicio": null,
+                "limite_h": 0,
+                "limite_m": 0,
+                "fator": 0
+              }
+            }
+          },
+          "pontuacao": {
+            "parametros_soma": [],
+            "valores": {
+              "h": 0,
+              "m": 0,
+              "progressao": {
+                "data_inicio": null,
+                "limite_h": 0,
+                "limite_m": 0,
+                "fator": 0
+              }
+            }
+          },
+          "pedagio": {
+            "parametro": null,
+            "fator": 0,
+            "parametro_data": null
+          }
+        }
+      ]
+    }
+  ],
   "regras_calculo": [
     {
-      "requerimentos": [
-        {
-          "default": true
-        }
-      ],
+      "descricao": "60% da méia + 2% ao ano > 20 anos de contribuição",
+      "tipo": "media",
+      "requerimentos": {
+        "default": true
+      },
       "passos": [
-        [
-          {
-            "tipo": "media",
-            "media": 60
-          },
-          {
-            "tipo": "bonus", // Vide descrição abaixo
-            "bonus": {
-              "parametro": "contribuicao", // Parâmetro temporal, que será utilizado para calcular o bônus do servidor: idade ou tempo de contribuição
-              "min": 21, // Valor minimo do parametro que o servidor deve poussuir para aplicação do bônus
-              "max": null, // Valor máximo do parametro para multiplicação
-              "bonus": 2, // Porcentagem a ser multiplicada pela unidade de multiplicação
-              "unidade": 1  // Unidade de multiplição
-            }
+        {
+          "tipo": "media",
+          "media": 60
+        },
+        {
+          "tipo": "bonus",
+          "bonus": {
+            "parametro": "TEMPO_CONTRIBUICAO_ANOS",
+            "min": 20,
+            "max": null,
+            "bonus": 2,
+            "unidade": 1
           }
-        ]
+        }
       ]
     }
   ],
