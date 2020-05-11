@@ -78,7 +78,8 @@ End-point similar a [este](https://github.com/GrupoBRA/Processos-Doc/wiki/Templa
 
 
 ### GET /v1/configuracoes/template/{template_id}/
-Lista os dados de 
+Lista os dados de um template de documento específico
+
 - Verificar se o usuário possui permissão para acessar este recurso, senão retornar status-code 401
 - Caso a {template_id} informada não exista na entidade do usuário, retornar status-code 404
 - Limitar o número de registros no array 'revisões' a no máximo 50 itens, priorizando os mais recentes
@@ -120,6 +121,7 @@ Status-codes:
 Edita os dados de um template de documento
 
 - Verificar se o usuário possui permissão para acessar este recurso, senão retornar status-code 401
+- Caso a {template_id} informada não exista na entidade do usuário, retornar status-code 404
 - Caso o título tenha sido alterado em relação à revisão anterior deste template, verificar se ja existe um registro com o mesmo título(case-sensitive) para entidade do usuário, caso exista, retornar status-code 409
 -   Validar o input ou retornar status-code 406
 - Inserir o documento conforme o modelo [template](https://github.com/GrupoBRA/Processos-Doc/wiki/TemplateModel)
@@ -142,10 +144,10 @@ Resposta:
 > 201 | 401 | 403 | 404 | 409
 
 ### PATCH /v1/configuracoes/template/{template_id}/
-End-point para desativar e reativar um registro de template.
+Desativa e reativa um registro de template de documento
 
--   Verificar se o usuário possui permissão para acessar este recurso ou retornar status-code 401
-- Verificar se a {template_id} informada existe na collection ou retornar status-code 404
+- Verificar se o usuário possui permissão para acessar este recurso ou retornar status-code 401
+- Caso a {template_id} informada não exista na entidade do usuário, retornar status-code 404
 - Validar o input ou retornar status-code 406
 - Atualizar o documento encontrado, de acordo com o payload
 
