@@ -8,6 +8,7 @@ Também será indicado na collection quais as informações - static_data - que 
   "servidor_id": "66eda041f016cc30f4987170ff0f9d",
   "data_hora": "2018-03-30T00:00:00.000Z",
   "applicable": true,
+  "checksum": "{sha256sum}",  //Checksum dos dados no momento em quem foram coletados das APIs
   "social_data": {  // contera o retorno exato do social exchange
     "pf_id": "e95b6c032f7af21dc24d3e1f60a810",
     "nome": "Feliphe Augusto Bueno",
