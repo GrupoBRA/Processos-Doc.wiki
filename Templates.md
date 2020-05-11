@@ -77,7 +77,7 @@ Status-codes:
 End-point similar a [este](), porém, a pesquisa deve ser feita entre os documentos do OID default "Grupo BRA".
 
 
-### GET /v1/template/{template_id}/
+### GET /v1/configuracoes/template/{template_id}/
 Lista os dados de 
 - Verificar se o usuário possui permissão para acessar este recurso, senão retornar status-code 401
 - Caso a {template_id} informada não exista na entidade do usuário, retornar status-code 404
