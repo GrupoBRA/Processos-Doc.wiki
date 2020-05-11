@@ -29,7 +29,7 @@ Body:
 ```Javascript
 {
       "idade_limite_pensao": 21,
-      "compulsoria_felixvel": false
+      "compulsoria_flexivel": false
 }
 ```
 
@@ -66,7 +66,7 @@ Body:
 ```Javascript
 {
       "idade_limite_pensao": 21,
-      "compulsoria_felixvel": false
+      "compulsoria_flexivel": false
 }
 ```
 
@@ -98,7 +98,7 @@ Body:
   "data": {
     "ProcessosAPI": {
       "idade_limite_pensao": 21,
-      "compulsoria_felixvel": false
+      "compulsoria_flexivel": false
     }
   }
 }
