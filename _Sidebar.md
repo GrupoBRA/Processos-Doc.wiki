@@ -66,9 +66,23 @@
 
  * [Verifica disponibilidade de número da portaria](https://github.com/GrupoBRA/Processos-Doc/wiki/Portarias#head-v1portarianumeronumerodisponibilidade)
 
-### Regras
-
- * [Regras de Aplicabilidade](https://github.com/GrupoBRA/Processos-Doc/wiki/Regras---Aplicabilidade)
+### Benefícios
+ * [Benefícios concedidos pela entidade](https://github.com/GrupoBRA/Processos-Doc/wiki/Benef%C3%ADcios#get-v1configuracoesbeneficiostipo)
+ * [Criar um novo Benefício](https://github.com/GrupoBRA/Processos-Doc/wiki/Benef%C3%ADcios#post-v1configuracoesbeneficio)
+ * [Listar/Pesquisar os benefícios da entidade](https://github.com/GrupoBRA/Processos-Doc/wiki/Benef%C3%ADcios#get-v1configuracoesbeneficiosearchneedleoffsetlimit)
+ * [Listar/Pesquisar os benefícios default](https://github.com/GrupoBRA/Processos-Doc/wiki/Benef%C3%ADcios#get-v1configuracoesbeneficiodefaultsearchneedleoffsetlimit)
+ * [Clonar um benefício default](https://github.com/GrupoBRA/Processos-Doc/wiki/Benef%C3%ADcios#post-v1configuracoesbeneficioclone)
+ * [Listar um benefício](https://github.com/GrupoBRA/Processos-Doc/wiki/Benef%C3%ADcios#get-v1configuracoesbeneficiobeneficio_id)
+ * [Alterar informações de um benefício](https://github.com/GrupoBRA/Processos-Doc/wiki/Benef%C3%ADcios#patch-v1configuracoesbeneficiobeneficio_idmeta)
+ * [Desativar um benefício](https://github.com/GrupoBRA/Processos-Doc/wiki/Benef%C3%ADcios#patch-v1configuracoesbeneficiobeneficio_id)
+ * [Vincular um documento automático](https://github.com/GrupoBRA/Processos-Doc/wiki/Benef%C3%ADcios#post-v1configuracoesbeneficiobeneficio_iddocs-auto)
+ * [Desvincular um documento automático](https://github.com/GrupoBRA/Processos-Doc/wiki/Benef%C3%ADcios#patch-v1configuracoesbeneficiobeneficio_iddocs-autotemplate_id)
+ * [Inserir uma regra de aplicabilidade](https://github.com/GrupoBRA/Processos-Doc/wiki/Benef%C3%ADcios#post-v1configuracoesbeneficiobeneficio_idregra)
+ * [Editar os dados de uma regra de aplicabilidade](https://github.com/GrupoBRA/Processos-Doc/wiki/Benef%C3%ADcios#patch-v1configuracoesbeneficiobeneficio_idregra)
+ * [Remover uma regra de aplicabilidade](https://github.com/GrupoBRA/Processos-Doc/wiki/Benef%C3%ADcios#delete-v1configuracoesbeneficiobeneficio_idregra)
+ * [Inserir uma regra de cálculo](https://github.com/GrupoBRA/Processos-Doc/wiki/Benef%C3%ADcios#post-v1configuracoesbeneficiobeneficio_idcalculo)
+ * [Editar os dados de uma regra de cálculo](https://github.com/GrupoBRA/Processos-Doc/wiki/Benef%C3%ADcios#patch-v1configuracoesbeneficiobeneficio_idcalculo)
+ * [Remover uma regra de cálculo](https://github.com/GrupoBRA/Processos-Doc/wiki/Benef%C3%ADcios#delete-v1configuracoesbeneficiobeneficio_idcalculo)
 
 ### Variáveis dos Documentos
 
