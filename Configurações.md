@@ -151,7 +151,7 @@ Resposta:
         {
           "id": "b76bd7",
           "nome": "DESATIVADO",
-          "cor": "{3-digit-hex}",
+          "cor": "{6-digit-hex}",
           "uupfid": "66eda041f016cc30f4987170ff0f9d",
           "data_hora": "2018-03-30T00:00:00.000Z"
         },
