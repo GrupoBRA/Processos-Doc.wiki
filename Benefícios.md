@@ -92,12 +92,13 @@ Resposta:
       "beneficios": [
         {
           "beneficio_id": "{snowflake_id}",
-	      "tipo": "aposentadoria",
-	      "nome_beneficio": "Aposentadoria Compulsória",
-	      "classe_beneficio": "R",
-	      "text_legal": "Art. 40, § 1º, inciso II da Constituição Federal, de 05/10/1988",
-	      "uupfid": "{snowflake_id}",
-	      "data_hora": "2018-03-30T00:00:00.000Z"
+          "tipo": "aposentadoria",
+          "nome_beneficio": "Aposentadoria Compulsória",
+          "classe_beneficio": "R",
+          "text_legal": "Art. 40, § 1º, inciso II da Constituição Federal, de 05/10/1988",
+          "active": true,
+          "uupfid": "{snowflake_id}",
+          "data_hora": "2018-03-30T00:00:00.000Z"
         }
       ],
       "total": 10,
@@ -111,7 +112,7 @@ Status-codes:
 > 200 | 401 | 403 | 404
 
 ### GET /v1/configuracoes/beneficio/default/search/{needle}/{offset}/{limit}/
-End-point similar a [este](), porém, a pesquisa deve ser feita entre os documentos do OID default "Grupo BRA".
+End-point similar a [este](https://github.com/GrupoBRA/Processos-Doc/wiki/Benef%C3%ADcios/_edit#get-v1configuracoesbeneficiosearchneedleoffsetlimit), porém, a pesquisa deve ser feita entre os documentos do OID default "Grupo BRA", com status "ATIVO".
 
 ### POST /v1/configuracoes/beneficio/clone/
 Clona um registro de benefício do OID default(Grupo BRA) e insere na entidade do usuário.
