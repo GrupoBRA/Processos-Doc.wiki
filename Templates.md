@@ -74,7 +74,7 @@ Status-codes:
 > 200 | 401 | 403 | 404
 
 ### GET /v1/configuracoes/template/default/search/{needle}/{offset}/{limit}/
-End-point similar a [este](https://github.com/GrupoBRA/Processos-Doc/wiki/Templates#get-v1configuracoestemplatesearchneedleoffsetlimit), porém, a pesquisa deve ser feita entre os documentos do OID default "Grupo BRA".
+End-point similar a [este](https://github.com/GrupoBRA/Processos-Doc/wiki/Templates#get-v1configuracoestemplatesearchneedleoffsetlimit), porém, a pesquisa deve ser feita entre os documentos do OID default "Grupo BRA", com status "ATIVO".
 
 
 ### GET /v1/configuracoes/template/{template_id}/
