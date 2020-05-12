@@ -610,6 +610,24 @@ Resposta:
 
 Remove um gestor da lista de gestores responsáveis pela Entidade
 
+1. Verificar se existe na collection "entity" um documento com as chaves "oid" e "oeid" equivalentes às presentes no token do usuário;
+
+   * _Não existindo, retornar status code 404;_
+  
+2. Verificar no documento localizado no passo 1, se o uupfid do token do usuário está no array "admin" e com status ativo;
+
+   * _Caso contrário, retornar status code 401;_
+
+3. Verificar no documento localizado no passo 1, se para o "gestor_id" informada na url existe um objeto no array "gestores";
+
+   * _Caso não exista, retornar status code 405;_
+
+4. Remover do array de gestores o array informando na url
+
+
+Resposta:
+
+> 204 | 401 | 403 | 404 | 405
 ***
 
 ## Logomarca da Entidade
