@@ -334,6 +334,29 @@ Resposta:
 Status-codes:
 > 200 | 401 | 403 | 404
 
+### PATCH /v1/configuracoes/beneficio/{beneficio_id}/
+Altera as informações de um benefício
+
+- Verificar se o usuário possui permissão para acessar este recurso, senão retornar status-code 401
+- Verificar se existe um documento para a {beneficio_id} informada na entidade do usuário ou retornar status-code 404
+- Caso o nome tenha sido alterado em relação ao anterior, verificar se ja existe um benefício com o mesmo título(case-sensitive) para entidade do usuário, caso exista, retornar status-code 409
+- Validar o input ou retornar status-code 406
+- Atualizar o documento
+
+Header: 
+> Authorizarion: Bearer {JWT}
+
+Body: 
+```Javascript
+{
+  "nome_beneficio": "Aposentadoria Compulsória",
+  "texto_legal": "Art. 40, § 1º, inciso II da Constituição Federal, de 05/10/1988"
+  "classe_beneficio": "C"
+}
+```
+Satus-codes:
+> 200 | 401 | 403 | 404 | 406 | 409
+
 ### POST /v1/configuracoes/beneficio/{beneficio_id}/docs-auto/
 Insere um novo registro na lista de documentos automáticos de um benefício
 
