@@ -545,6 +545,7 @@ Resposta:
     "ProcessosAPI": [
         {
           "id": "{snowflake_id}",
+          "pf_id": "66eda041f016cc30f4987170ff0f9d"
           "cargo": "Diretor(a) Presidente",
           "active": true
           "uupfid": "66eda041f016cc30f4987170ff0f9d",
@@ -601,7 +602,7 @@ Resposta:
 
 > 200 | 401 | 403 | 404 | 405 | 406 |
 
-### DEL /v1/setting/entity/gestor/{categoria_cod}/
+### DEL /v1/setting/entity/gestores/{gestor_id}/
 
 Remove um gestor da lista de gestores responsáveis pela Entidade
 
