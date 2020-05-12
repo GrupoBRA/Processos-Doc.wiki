@@ -74,6 +74,7 @@ Collection utilizada para armazenar os dados da entidade, como suas configura√ß√
   ],
   "gestores": [
     {
+      "id": "{snow_flake}"
       "pf_id": "bd3260ab4e7baabb125e39409ec1f1",
       "cargo": "Diretor(a) Presidente",
       "active": true,
