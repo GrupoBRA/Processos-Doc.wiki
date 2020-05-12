@@ -334,8 +334,8 @@ Resposta:
 Status-codes:
 > 200 | 401 | 403 | 404
 
-### PATCH /v1/configuracoes/beneficio/{beneficio_id}/
-Altera as informações de um benefício
+### PATCH /v1/configuracoes/beneficio/{beneficio_id}/meta/
+Altera as informações básicas de um benefício
 
 - Verificar se o usuário possui permissão para acessar este recurso, senão retornar status-code 401
 - Verificar se existe um documento para a {beneficio_id} informada na entidade do usuário ou retornar status-code 404
@@ -425,3 +425,23 @@ Edita os dados de um registro no array "regras_calculo" de um beneficio
 
 ### DELETE /v1/configuracoes/beneficio/{beneficio_id}/calculo/
 Remove um registro no array "regras_calculo" de um beneficio
+
+### PATCH /v1/configuracoes/beneficio/{beneficio_id}/
+Desativa e reativa um benefício
+
+- Verificar se o usuário possui permissão para acessar este recurso, senão retornar status-code 401
+- Verificar se existe um documento para a {beneficio_id} informada na entidade do usuário ou retornar status-code 404
+- Validar o input ou retornar status-code 406
+- Atualizar o documento, de acordo com o payload
+
+Header: 
+> Authorizarion: Bearer {JWT}
+
+Body: 
+```Javascript
+{
+  "active": false
+}
+```
+Satus-codes:
+> 200 | 401 | 403 | 404 | 406 | 409
