@@ -532,7 +532,11 @@ Lista todos os gestores responáveis pela Entidade
 
    * _Não existindo, retornar status code 404;_
 
-2. Listar os objetos presentes no array "gestores", conforme o exemplo abaixo, caso não exista nenhuma, listar o array vazio. 
+2. Verificar no documento localizado no passo 1, se o uupfid do token do usuário está no array "admin" e com status ativo;
+
+   * _Caso contrário, retornar status code 401;_
+
+3. Listar os objetos presentes no array "gestores", conforme o exemplo abaixo, caso não exista nenhuma, listar o array vazio. 
 
 Header:
 > Authorizarion: Bearer {JWT}
