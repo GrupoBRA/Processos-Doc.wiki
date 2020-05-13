@@ -147,3 +147,4 @@
  * [Segurado Data](https://github.com/GrupoBRA/Processos-Doc/wiki/SeguradoDataModel)
  * [Template](https://github.com/GrupoBRA/Processos-Doc/wiki/TemplateModel)
  * [Prototype](https://github.com/GrupoBRA/Processos-Doc/wiki/Prototype)
+ * [NextNumeroModel](https://github.com/GrupoBRA/Processos-Doc/wiki/NextNumeroModel)
