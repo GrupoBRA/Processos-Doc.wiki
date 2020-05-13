@@ -7,6 +7,7 @@ Collection onde será feito o controle dos próximos números disponíveis para 
   "oeid": "3a95c3e244e390e7ca8ced6d3aXXXX",
   "tipo": "processo", // processo, portaria ou oficio
   "next_number": 5,
+  "numers_used": [1, 4],
   "numbers_not_used": [
     {
       "number": 2,
