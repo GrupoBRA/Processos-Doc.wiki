@@ -1,6 +1,36 @@
-### Configurações
+# Entidade
 
- * [Configurações](https://github.com/GrupoBRA/Processos-Doc/wiki/Configura%C3%A7%C3%B5es)
+### Criação
+
+ * [Criar Entidade](https://github.com/GrupoBRA/Processos-Doc/wiki/Configura%C3%A7%C3%B5es#post-v1settingentity)
+ * [Atualizar Entidade](https://github.com/GrupoBRA/Processos-Doc/wiki/Configura%C3%A7%C3%B5es#patch-v1settingentity)
+ * [Listar Entidade](https://github.com/GrupoBRA/Processos-Doc/wiki/Configura%C3%A7%C3%B5es#get-v1settingentity)
+
+### Administração
+
+ * [Adicionar Admin](https://github.com/GrupoBRA/Processos-Doc/wiki/Configura%C3%A7%C3%B5es#post-v1settingentityadminuupfid)
+ * [Remover Admin](https://github.com/GrupoBRA/Processos-Doc/wiki/Configura%C3%A7%C3%B5es#del-v1settingentityadminuupfid)
+ * [Permissão para Usuário](https://github.com/GrupoBRA/Processos-Doc/wiki/Configura%C3%A7%C3%B5es#post-v1settingentityaccessuupfid)
+ * [Lista Usuários da Entidade](https://github.com/GrupoBRA/Processos-Doc/wiki/Configura%C3%A7%C3%B5es#get-v1settingentityaccess)
+ * [Lista Entidade para Qualquer Usuário](https://github.com/GrupoBRA/Processos-Doc/wiki/Configura%C3%A7%C3%B5es#get-v1settingentityuser)
+ * [Alterar permissão do Usuário](https://github.com/GrupoBRA/Processos-Doc/wiki/Configura%C3%A7%C3%B5es#patch-v1settingentityaccessuupfid)
+ * [Remove Usuário da Entidade](https://github.com/GrupoBRA/Processos-Doc/wiki/Configura%C3%A7%C3%B5es#del-v1settingentityaccessuupfid)
+
+### Gestores
+
+ * [Adicionar Gestor](https://github.com/GrupoBRA/Processos-Doc/wiki/Configura%C3%A7%C3%B5es#post-v1settingentitygestores)
+ * [Lista os Gestores](https://github.com/GrupoBRA/Processos-Doc/wiki/Configura%C3%A7%C3%B5es#get-v1settingentitygestores)
+ * [Altera um Gestor](https://github.com/GrupoBRA/Processos-Doc/wiki/Configura%C3%A7%C3%B5es#put-v1settingentitygestoresgestor_id)
+ * [Remove um gestor](https://github.com/GrupoBRA/Processos-Doc/wiki/Configura%C3%A7%C3%B5es#del-v1settingentitygestoresgestor_id)
+
+### Logomarca
+
+ * [Adicionar uma Logomarca](https://github.com/GrupoBRA/Processos-Doc/wiki/Configura%C3%A7%C3%B5es#post-v1settingentitylogomarca)
+
+### Status
+
+ * [Adiciona um Status de Processo](https://github.com/GrupoBRA/Processos-Doc/wiki/Configura%C3%A7%C3%B5es#post-v1settingentitystatus)
+ * [Altera um Status](https://github.com/GrupoBRA/Processos-Doc/wiki/Configura%C3%A7%C3%B5es#patch-v1settingentitystatusstatus_id)
 
 # Processos
 
