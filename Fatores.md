@@ -58,8 +58,8 @@ Resposta:
                 ],
                 "active": true
             }
-        }
-    ]
+        ]
+    }
 }
 ```
 Resposta:
@@ -120,3 +120,34 @@ Body:
 Resposta:
 
 > 200 | 401 | 403 | 404 | 406
+
+### GET /v1/fatores/ultimo/
+
+- Verificar se o usuário possui permissão para acessar este recurso ou retornar status-code 401
+- Pesquisar collection [fatores](https://github.com/GrupoBRA/Processos-Doc/wiki/FatoresModel), com a data de publicação mais recente, primeiro no oid do usurio, caso não exista nenhum registro, pesquisar no oid default(Grupo BRA)
+- Listar o documento localizado de acordo com o modelo abaixo:
+
+Header: 
+> Authorizarion: Bearer {JWT}
+
+Resposta:
+```Javascript
+{
+  "success": true,
+  "data": {
+    "ProcessosAPI": {
+      "id": "{snowflake_id}",
+      "portaria": "Portaria SEPRT/ME 1406/2019",
+      "publicacao": "2019-12-16",
+      "fator": {
+        "mes": 12,
+        "ano": 2010,
+        "fator": 7.94933
+      }
+    }
+  }
+}
+```
+Resposta:
+
+> 200 | 401 | 403 | 404 
