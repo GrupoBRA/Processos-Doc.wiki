@@ -683,9 +683,10 @@ Cria um novo status de processo para a entidade
 
 2. Recuperar na collection "entity" um documento com as chaves "oid" e "oeid" equivalentes às presentes no token do usuário;
 
-3. Verificar no documento localizado no passo 2, se já existe um status com o mesmo "name" do informado no payload;
+3. Verificar no documento localizado no passo 2, se já existe um status com o mesmo "name" do informado no payload, com status ativo;
 
    * _Caso exista, retornar status code 409;_
+   * _Caso esteja desativado, ele deve ser reativado;_
 
 5. Inserir o objeto "status" conforme o [exemplo](https://github.com/GrupoBRA/Processos-Doc/wiki/EntityModel).
 
@@ -728,7 +729,13 @@ Altera o nome de um status de processo da entidade
 
    * _Caso não exista, retornar status code 405;_
 
+4. Verificar no documento localizado no passo 2, se já existe um status com o mesmo "name" do informado no payload;
+
+   * _Caso exista, retornar status code 409;_
+
 5. Atualizar o objeto "status" para a "status_id" informada na url com o "nome" informado no payload.
+
+6. Ao desativar um status, consultar se existem processos vinculados este, caso existam, esses processos devem ser movidos para o status "ABERTO";
 
 Header:
 > Authorizarion: Bearer {JWT}
