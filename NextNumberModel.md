@@ -2,7 +2,7 @@ Collection onde será feito o controle dos próximos números disponíveis para 
 
 ```Javascript
 {
-  "_id": "551651651213151899956318",
+  "_id": "3a95c3e244e390e7ca8ced6d3abc0b_3a95c3e244e390e7ca8ced6d3aXXXX_processo_2020",
   "oid": "3a95c3e244e390e7ca8ced6d3abc0b",
   "oeid": "3a95c3e244e390e7ca8ced6d3aXXXX",
   "tipo": "processo", // processo, portaria ou oficio
