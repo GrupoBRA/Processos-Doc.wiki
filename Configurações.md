@@ -727,15 +727,19 @@ Altera o nome de um status de processo da entidade
 
 3. Verificar no documento localizado no passo 1, se para a "status_id" informado na url existe um objeto no array "status";
 
-   * _Caso não exista, retornar status code 405;_
+   * _Caso não exista, retornar status code 404;_
 
-4. Verificar no documento localizado no passo 2, se já existe um status com o mesmo "name" do informado no payload;
+4. Ao tentar desativar os status "ABERTO" e "REMOVIDO";
+
+   * _Retornar status code 405;_
+
+5. Verificar no documento localizado no passo 2, se já existe um status com o mesmo "name" do informado no payload;
 
    * _Caso exista, retornar status code 409;_
 
-5. Atualizar o objeto "status" para a "status_id" informada na url com o "nome" informado no payload.
+6. Atualizar o objeto "status" para a "status_id" informada na url com o "nome" informado no payload.
 
-6. Ao desativar um status, consultar se existem processos vinculados este, caso existam, esses processos devem ser movidos para o status "ABERTO";
+7. Ao desativar um status, consultar se existem processos vinculados este, caso existam, esses processos devem ser movidos para o status "ABERTO";
 
 Header:
 > Authorizarion: Bearer {JWT}
