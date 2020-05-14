@@ -58,7 +58,7 @@ Resposta:
                 ],
                 "active": true,
                 "uupfid": "{snow-flake-id}",
-                "active": "YYYY-MM-DD HH:MM:SS",
+                "data_hora": "YYYY-MM-DD HH:MM:SS",
             }
         ]
     }
