@@ -122,7 +122,8 @@ Resposta:
       ],
       "gestores": [
         {
-          "pf_id": "inativos",
+          "id": "{snow-flake-id}",
+          "pf_id": "{snow-flake-id}",
           "cargo": "Diretor(a) Presidente",
           "active": true,
           "uupfid": "66eda041f016cc30f4987170ff0f9d",
