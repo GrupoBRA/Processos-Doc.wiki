@@ -56,7 +56,9 @@ Resposta:
                       "fator": 7.94933  // float(10,2)
                     }
                 ],
-                "active": true
+                "active": true,
+                "uupfid": "{snow-flake-id}",
+                "active": "YYYY-MM-DD HH:MM:SS",
             }
         ]
     }
