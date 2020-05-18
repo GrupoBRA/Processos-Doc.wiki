@@ -669,7 +669,7 @@ Resposta:
 Verifica se um número de processo informado manualmente pelo usuário está disponível para utilização.
 
 - Verificar se o usuário possui permissão para acessar este recurso, senão retornar status-code 401
-- Verificar na collection [processo](https://github.com/GrupoBRA/Processos-Doc/wiki/DocumentoModel) se existe um registro ativo utilizando a numeração informada, caso exista retornar 409
+- Verificar na collection [NextNumber](https://github.com/GrupoBRA/Processos-Doc/wiki/NextNumberModel) se o número informado está diponível, caso contrário retornar 409
 - Retornar apenas status-code 200, sem conteúdo.
 
 Header: 
