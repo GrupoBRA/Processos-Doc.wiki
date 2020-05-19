@@ -40,9 +40,9 @@ Body:
 {
   "data_processo": "2020-01-31", // date
   "data_portaria": "2020-05-31", // date
-  "numero_portaria": "001", //String
+  "numero_portaria": "001/2020", //String
   "data_oficio": "2020-05-31", // date
-  "numero_oficio": "001", //String
+  "numero_oficio": "001/2020", //String
   "data_concessao": "2020-01-31", // date
   "incapacidade_em_atividade": false // bool - apenas para benefício de aposentadoria por incapacidade
 }
@@ -156,9 +156,9 @@ Resposta:
         "numero": "930/2020",
         "data_processo": "2020-01-01",
         "data_portaria": "2020-15-01",
-        "numero_portaria": "001", //String
+        "numero_portaria": "001/2020", //String
         "data_oficio": "2020-15-01", // date
-        "numero_oficio": "001", //String
+        "numero_oficio": "001/2020", //String
         "data_concessao": "2020-31-01",
         "uupfid": "{snowflake_id}",
         "data_hora": "2018-03-30T00:00:00.000Z"
