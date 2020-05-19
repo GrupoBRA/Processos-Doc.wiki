@@ -16,6 +16,7 @@ Lista todas as variáveis disponíveis para utilização nos templates de docume
 - DATA_CONCESSAO_EXTENSO*
 - PROCESSO_NUMERO
 - PROCESSO_ASSUNTO
+- NUMERO_PORTARIA
 - NUMERO_OFICIO
 - DATA_OFICIO
 - DATA_OFICIO_EXTENSO
