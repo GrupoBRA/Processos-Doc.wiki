@@ -306,22 +306,20 @@ Resposta:
             "default": true
           },
           "passos": [
-            [
-              {
-                "tipo": "media",
-                "media": 60
-              },
-              {
-                "tipo": "bonus",
-                "bonus": {
-                  "parametro": "contribuicao",
-                  "min": 21,
-                  "max": null,
-                  "bonus": 2,
-                  "unidade": 1
-                }
+            {
+              "tipo": "media",
+              "media": 60
+            },
+            {
+              "tipo": "bonus",
+              "bonus": {
+                "parametro": "contribuicao",
+                "min": 21,
+                "max": null,
+                "bonus": 2,
+                "unidade": 1
               }
-            ]
+            }
           ]
         }
       ]
