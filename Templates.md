@@ -56,11 +56,12 @@ Resposta:
       "templates": [
         {
           "template_id": "{snowflake_id}",
-	      "tipo": "auto",
-	      "logomarca": true,
-	      "titulo": "Requerimento de documentação funcional",
-	      "uupfid": "{snowflake_id}",
-	      "data_hora": "2018-03-30T00:00:00.000Z"
+	  "tipo": "auto",
+	  "logomarca": true,
+	  "titulo": "Requerimento de documentação funcional",
+          "active": true,
+	  "uupfid": "{snowflake_id}",
+	  "data_hora": "2018-03-30T00:00:00.000Z"
         }
       ],
       "total": 10,
