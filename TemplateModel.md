@@ -16,6 +16,14 @@ Collection utilizada para armazenar os templates de documentos gerados automatic
       "uupfid": "{snowflake_id}",
       "data_hora": "2018-03-30T00:00:00.000Z"
     }
-  ]
+  ],
+  "status": [
+     {
+       "active": true,
+       "uupfid": "{snow-flake-id}",
+       "data_hora": "{%Y-%m-%d %H:%M:%S}"
+     }
+    ]
+  }
 }
 ```
