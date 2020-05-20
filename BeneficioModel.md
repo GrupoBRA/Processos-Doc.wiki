@@ -9,7 +9,7 @@ Collection utilizada para armazenar as meta-informações como regras de aplicab
   "tipo_beneficio": "aposentadoria/pensao",
   "nome_beneficio": "Aposentadoria por Idade",
   "texto_legal": "Constituição Federal - Art 40.",
-  "classe_beneficio": "C, T, R, P, PT", //Compulsória, Transição ou Regular, Pensão Vitalícia, Pensão Temporária
+  "classe_beneficio": "C, T, R, P, PT", //Compulsória, Transição, Regular, Pensão Vitalícia, Pensão Temporária
   "documentos_auto": [
     {
       "titulo": "requerimento de documentação funcional",
