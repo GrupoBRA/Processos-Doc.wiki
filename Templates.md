@@ -101,6 +101,7 @@ Resposta:
       "logomarca": true,
       "titulo": "Requerimento de documentação funcional",
       "content": "{long_text}",
+      "active": true,
       "uupfid": "{snowflake_id}",
       "data_hora": "2018-03-30T00:00:00.000Z",
       "revisoes": [
