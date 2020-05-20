@@ -302,11 +302,9 @@ Resposta:
       },
       "regras_calculo": [
         {
-          "requerimentos": [
-            {
-              "default": true
-            }
-          ],
+          "requerimentos":{
+            "default": true
+          },
           "passos": [
             [
               {
