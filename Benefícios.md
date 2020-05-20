@@ -95,7 +95,7 @@ Resposta:
           "tipo": "aposentadoria",
           "nome_beneficio": "Aposentadoria Compulsória",
           "classe_beneficio": "R",
-          "text_legal": "Art. 40, § 1º, inciso II da Constituição Federal, de 05/10/1988",
+          "texto_legal": "Art. 40, § 1º, inciso II da Constituição Federal, de 05/10/1988",
           "active": true,
           "uupfid": "{snowflake_id}",
           "data_hora": "2018-03-30T00:00:00.000Z"
