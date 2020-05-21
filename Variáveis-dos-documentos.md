@@ -5,7 +5,7 @@ Lista todas as variáveis disponíveis para utilização nos templates de docume
 - ENTIDADE_NOME_COMPLETO: Instituto de Previdencia, Aposentadoria e Pensoes dos Servidores do Municipio de Maragogi. 
 - ENTIDADE_CNPJ: 04.503.396/0001-40
 - ENTIDADE_RESPONSAVEL: Fulano de Tal - Recuperar da seção "***GESTORES***" do EntityModel
-- GESTOR_ENTIDADE_{N} - Fulano de Tal <br />\n Pesidente - {N} deve ser um integer de 1 a infinito, representando o índice do array "***GESTORES***" do EntityModel a ser exibido.
+- GESTOR_ENTIDADE_{N} - Fulano de Tal \<br /\>\n Pesidente - {N} deve ser um integer de 1 a infinito, representando o índice do array "***GESTORES***" do EntityModel a ser exibido.
 
 ### Metadados do processo
 
