@@ -139,7 +139,7 @@ Collection utilizada para armazenar as meta-informações como regras de aplicab
         },
         "pedagio": {
           "parametro": null,
-          "fator": 0,
+          "fator": 0.0,
           "parametro_data": null
         }
       }
