@@ -294,7 +294,7 @@ Resposta:
             },
             "pedagio": {
               "parametro": null,
-              "fator": 0,
+              "fator": 0.0,
               "parametro_data": null
             }
           }
