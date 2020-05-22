@@ -1,4 +1,4 @@
-# Listagem dos benefícios concedidos por uma entidade
+### Listagem dos benefícios concedidos por uma entidade
 
 ### GET /v1/configuracoes/beneficios/{tipo}/
 Lista todos os benefícios concedidos por uma entidade filtrando por tipo(aposentadoria/pensão)
