@@ -354,6 +354,10 @@ Body:
 Satus-codes:
 > 200 | 401 | 403 | 404 | 406 | 409
 
+***
+
+## Documentos Automáticos
+
 ### POST /v1/configuracoes/beneficio/{beneficio_id}/docs-auto/
 Insere um novo registro na lista de documentos automáticos de um benefício
 
@@ -404,6 +408,32 @@ Resposta:
 > 200 | 401 | 403 | 404 | 406
 
 
+### DELETE /v1/configuracoes/beneficio/{beneficio_id}/docs-auto/{template_id}/
+
+Remove um registro da lista de documentos automáticos de um benefício
+
+-   Verificar se o usuário possui permissão para acessar este recurso ou retornar status-code 401
+-   Verificar se a {beneficio_id} informada existe na collection ou retornar status-code 404
+-   Verificar se a {template_id} informada existe na collection ou retornar status-code 405
+- Remover o registro do {template_id} informado do array "documentos_auto" do documento localizado no passo 2.
+
+Header:
+
+> Authorizarion: Bearer {JWT}
+
+> Content-Checksum: {SHA1-Payload}
+
+Body:
+(empty)
+Resposta:
+
+> 204 | 401 | 403 | 404 | 405 | 406
+
+
+***
+
+## Regras de Aplicabilidade 
+
 ### POST /v1/configuracoes/beneficio/{beneficio_id}/regra/
 Insere um novo registro no array "regras_elegibilidade" de um beneficio
 
@@ -413,6 +443,9 @@ Edita os dados de um registro no array "regras_elegibilidade" de um beneficio
 ### DELETE /v1/configuracoes/beneficio/{beneficio_id}/regra/
 Remove um registro no array "regras_elegibilidade" de um beneficio
 
+
+***
+## Regras de Cálculo
 
 ### POST /v1/configuracoes/beneficio/{beneficio_id}/calculo/
 Insere um novo registro no array "regras_calculo" de um beneficio
