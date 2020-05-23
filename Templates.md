@@ -119,6 +119,41 @@ Resposta:
 Status-codes:
 > 200 | 401 | 403 | 404
 
+
+### GET /v1/configuracoes/template/{template_id}/revisao/{revisao_id}/
+
+Lista os dados de uma revisão específica de um template pela id.
+
+ - Verificar se o usuário possui permissão para acessar este recurs, senão retornar status-code 401
+ - Verificar se existe na collection template um registro para a id informada na url, senão retornar status-code 404
+ - Verificar se o template localizado possui uma revisão com a id informada na url, senão retornar status-code 405
+ - Retornar os dados conforme o exemplo abaixo:
+
+Header:
+
+> Authorizarion: Bearer {JWT}
+
+Resposta:
+```Javascript
+{
+  "success": true,
+  "data": {
+    "ProcessosAPI": {
+      "template_id": "{snowflake_id}",
+      "tipo": "auto",
+      "logomarca": true,
+      "titulo": "Requerimento de documentação funcional",
+      "content": "{long_text}",
+      "active": true,
+      "uupfid": "{snowflake_id}",
+      "data_hora": "2018-03-30T00:00:00.000Z",
+    }
+  }
+}
+```
+
+> 200 | 401 | 403 | 404
+
 ### PUT /v1/configuracoes/template/{template_id}/
 Edita os dados de um template de documento
 
