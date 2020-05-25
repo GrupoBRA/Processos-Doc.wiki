@@ -469,6 +469,7 @@ Insere um novo objeto no array "requerimentos" da regra de um benefício.
 - Inserir os dados do payload no objeto da última posição do array "*requirements*" do objeto "regras_elegibilidade" do documento localizado.
 - Os demais "*requirements*" do objeto devem ser inicializados e salvos com os seus respectivos valores *default*, já determinados no model.
 - Inserir todos os "*requirements*" que forem informados.
+- [Requirements](https://github.com/GrupoBRA/Processos-Doc/wiki/Benef%C3%ADcios#requirementos-de-aplicabilidade) suportados e suas especificações
 
 Header:
 
