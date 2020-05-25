@@ -435,14 +435,123 @@ Resposta:
 ## Regras de Aplicabilidade 
 
 ### POST /v1/configuracoes/beneficio/{beneficio_id}/regra/
-Insere um novo registro no array "regras_elegibilidade" de um beneficio
 
-### PATCH /v1/configuracoes/beneficio/{beneficio_id}/regra/
-Edita os dados de um registro no array "regras_elegibilidade" de um beneficio
+Atualiza os meta-dados do objeto "regras_elegibilidade" de um beneficio
 
-### DELETE /v1/configuracoes/beneficio/{beneficio_id}/regra/
-Remove um registro no array "regras_elegibilidade" de um beneficio
+- Verificar se o usuário possui permissão para acessar este recurso, senão retornar status-code 401
+- Caso a {beneficio_id} informada não exista na entidade do usuário, retornar status-code 404
+- Validar o input ou retornar status-code 406
+- Inserir os dados do payload no objeto "regras_elegibilidade" do documento localizado, caso este ainda não exista ou atualizá-lo ***in-place*** sobreescrevendo os valores existentes.
 
+Header:
+
+> Authorizarion: Bearer {JWT}
+
+Body:
+```Javascript
+{
+  "regra": "Aposentadoria por Idade",
+  "data_lei": "2020-01-20",
+}
+```
+
+Resposta:
+
+> 201 | 401 | 403 | 404 | 409
+
+### POST /v1/configuracoes/beneficio/{beneficio_id}/regra/requirement/
+
+Insere um novo objeto no array "requerimentos" da regra de um benefício.
+
+- Verificar se o usuário possui permissão para acessar este recurso, senão retornar status-code 401
+- Caso a {beneficio_id} informada não exista na entidade do usuário, retornar status-code 404
+- Validar o input ou retornar status-code 406
+- Inserir os dados do payload no objeto da última posição do array "*requirements*" do objeto "regras_elegibilidade" do documento localizado.
+- Os demais "*requirements*" do objeto devem ser inicializados e salvos com os seus respectivos valores *default*, já determinados no model.
+- Inserir todos os "*requirements*" que forem informados.
+
+Header:
+
+> Authorizarion: Bearer {JWT}
+
+Body:
+
+```Javascript
+{
+  "exclusiva_professor": false,
+  "idade": {
+    "h": 55,
+    "m": 60,
+    "progressao": {
+      "data_inicio": null,
+      "limite_h": 65,
+      "limite_m": 60,
+      "fator": 1
+    }
+  }
+  //tempo_contribuicao, tempo_servico_publico etc
+}
+```
+
+Resposta:
+
+> 201 | 401 | 403 | 404 | 409
+
+### PATCH /v1/configuracoes/beneficio/{beneficio_id}/regra/requirement/
+
+Edita os dados de um objeto no array "requirements" do objeto regras_elegibilidade" de um beneficio.
+
+- Verificar se o usuário possui permissão para acessar este recurso, senão retornar status-code 401
+- Caso a {beneficio_id} informada não exista na entidade do usuário, retornar status-code 404
+- Validar o input ou retornar status-code 406
+- Inserir os dados do payload no objeto da última posição do array "*requirements*" do objeto "regras_elegibilidade" do documento localizado, *in-place*.
+- Atualizar todos os "*requirements*" que forem informados.
+
+Header:
+
+> Authorizarion: Bearer {JWT}
+
+Body:
+
+```Javascript
+{
+  "exclusiva_professor": true,
+  "idade": {
+    "h": 50,
+    "m": 55,
+    "progressao": {
+      "data_inicio": null,
+      "limite_h": 65,
+      "limite_m": 60,
+      "fator": 1
+    }
+  }
+  //tempo_contribuicao, tempo_servico_publico etc
+}
+```
+
+Resposta:
+
+> 200 | 401 | 403 | 404 | 409
+
+### DELETE /v1/configuracoes/beneficio/{beneficio_id}/regra/requirement/{requirement_id}/
+
+Reseta os dados de um objeto no array "requirements" do objeto regras_elegibilidade" de um beneficio.
+
+- Verificar se o usuário possui permissão para acessar este recurso, senão retornar status-code 401
+- Caso a {beneficio_id} informada não exista na entidade do usuário, retornar status-code 404
+- Validar o input ou retornar status-code 406
+- Resetar os dados do objeto(*requirement_id*) da última posição do array "*requirements*" do objeto "regras_elegibilidade" do documento localizado, *in-place*.
+
+Header:
+
+> Authorizarion: Bearer {JWT}
+
+Body:
+(empty)
+
+Resposta:
+> 204 | 401 | 403 | 404 | 409
 
 ***
 ## Regras de Cálculo
