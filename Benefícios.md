@@ -584,3 +584,174 @@ Body:
 ```
 Satus-codes:
 > 200 | 401 | 403 | 404 | 406 | 409
+
+
+
+## Requirementos de Aplicabilidade
+
+> Regra de aplicação exclusiva a professores
+```Javascript
+{
+  "exclusiva_professor": false,
+}
+```
+
+> Requisitos mínimos de idade
+```Javascript
+{
+  "idade": {
+    "h": 65,
+    "m": 62,
+    "progressao": {
+      "data_inicio": null,
+      "limite_h": 0,
+      "limite_m": 0,
+      "fator": 0
+    }
+  }
+}
+```
+
+> Requisitos mínimos de tempo de contribuição
+```Javascript
+{
+  "tempo_contribuicao": {
+    "h": 25,
+    "m": 25,
+    "progressao": {
+      "data_inicio": null,
+      "limite_h": 0,
+      "limite_m": 0,
+      "fator": 0
+    }
+  }
+}
+```
+
+> Requisitos mínimos de tempo de contribuição no serviço público
+```Javascript
+{
+  "tempo_servico_publico": {
+    "h": 10,
+    "m": 10,
+    "progressao": {
+      "data_inicio": null,
+      "limite_h": 0,
+      "limite_m": 0,
+      "fator": 0
+    }
+  }
+}
+```
+
+> Requisitos mínimos de tempo no cargo em que se dará a aposentadoria
+```Javascript
+{
+  "tempo_cargo": {
+    "h": 5,
+    "m": 5,
+    "progressao": {
+      "data_inicio": null,
+      "limite_h": 0,
+      "limite_m": 0,
+      "fator": 0
+    }
+  }
+}
+```
+
+> Redutores de tempo dos requisitos para professores
+```Javascript
+{
+  "redutor_professor": [
+    {
+      "parametro": "IDADE",
+      "valores": {
+        "h": 5,
+        "m": 5,
+        "progressao": {
+          "limite_h": 0,
+          "limite_m": 0,
+          "fator": 0
+        }
+      }
+    },
+    {
+      "parametro": "CONTRIBUICAO",
+      "valores": {
+        "h": 5,
+        "m": 5,
+        "progressao": {
+          "limite_h": 0,
+          "limite_m": 0,
+          "fator": 0
+        }
+      }
+    }
+  ]
+}
+```
+
+> Especificações para regras de transição. Ex: data de ingresso anterior  ou igual à 2003-12-31(EC 41/2003)
+
+```Javascript
+{
+  "transicao_data": {
+    "parametro_data": null,
+    "valores": {
+      "h": null,
+      "m": null
+    }
+  }
+}
+```
+
+> Requisitos mínimos de tempo em uma determinada condição. Ex: Em exercício por 20 anos ou mais sendo Portador de Deficiência Grave.
+
+```Javascript
+{
+  "tempo_condicao": {
+    "parametro": null,
+    "valores": {
+      "h": 0,
+      "m": 0,
+      "progressao": {
+        "data_inicio": null,
+        "limite_h": 0,
+        "limite_m": 0,
+        "fator": 0
+      }
+    }
+  }
+}
+```
+
+> Especificação de pontuação para elegibilidade de modo que X anos de tempo de contribuição, mais Y anos de idade, deve ser igual ou maior a Z pontos. Ex: 30 anos de contribução, 55 anos de idade igual a 85 pontos.
+```Javascript
+{
+  "pontuacao": {
+    "parametros_soma": [],
+    "valores": {
+      "h": 0,
+      "m": 0,
+      "progressao": {
+        "data_inicio": null,
+        "limite_h": 0,
+        "limite_m": 0,
+        "fator": 0
+      }
+    }
+  }
+}
+```
+
+> Especificação de pedágio para elegebilidade.
+```Javascript
+{
+  "pedagio": {
+    "parametro": null,
+    "fator": 0,
+    "parametro_data": null
+  }
+}
+```
