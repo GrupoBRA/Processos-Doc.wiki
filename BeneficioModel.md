@@ -34,7 +34,7 @@ Collection utilizada para armazenar as meta-informações como regras de aplicab
   ],
   "regras_elegibilidade": {
     "regra": "Aposentadoria por Idade",
-    "data_lei": "2020-02-05T22:25:20.202Z",
+    "data_lei": "2020-02-05",
     "requirements": [
       {
         "exclusiva_professor": false,
