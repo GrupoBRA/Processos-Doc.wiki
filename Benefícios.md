@@ -183,6 +183,7 @@ Resposta:
           "titulo": "requerimento de documentação funcional",
           "template_id": "{snowflake_id}",
           "obrigatorio": true,
+          "active": true,
           "uupfid": "{snowflake_id}",
           "data_hora": "2018-03-30T00:00:00.000Z"
         }
