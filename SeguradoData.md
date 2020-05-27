@@ -1,4 +1,4 @@
-### GET /v1/segurado-data/{pf_id}/servidor/{servidor_id}/
+### GET /v1/segurado-data/{pf_id}/servidor/{servidor_id}/processo/{processo_id}/
 Verifica se há informações novas no cadastro social e de servidor
 
 - Executar as requisições necessárias para carregamento do [SeguradoDataModel](https://github.com/GrupoBRA/Processos-Doc/wiki/SeguradoDataModel), calcular o checksum do retorno atualizado considerando apenas os dados que _**NÃO PODEM**_ ser atualizados e comparar com o último salvo no model
