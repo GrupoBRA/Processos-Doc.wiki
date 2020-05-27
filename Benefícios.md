@@ -356,6 +356,26 @@ Body:
 Satus-codes:
 > 200 | 401 | 403 | 404 | 406 | 409
 
+### PATCH /v1/configuracoes/beneficio/{beneficio_id}/
+Desativa e reativa um benefício
+
+- Verificar se o usuário possui permissão para acessar este recurso, senão retornar status-code 401
+- Verificar se existe um documento para a {beneficio_id} informada na entidade do usuário ou retornar status-code 404
+- Validar o input ou retornar status-code 406
+- Atualizar o documento, de acordo com o payload
+
+Header: 
+> Authorizarion: Bearer {JWT}
+
+Body: 
+```Javascript
+{
+  "active": false
+}
+```
+Satus-codes:
+> 200 | 401 | 403 | 404 | 406 | 409
+
 ***
 
 ## Documentos Automáticos
@@ -711,29 +731,6 @@ Body:
 
 Status-codes:
 > 204 | 404 | 405 | 406 
-
-
-### PATCH /v1/configuracoes/beneficio/{beneficio_id}/
-Desativa e reativa um benefício
-
-- Verificar se o usuário possui permissão para acessar este recurso, senão retornar status-code 401
-- Verificar se existe um documento para a {beneficio_id} informada na entidade do usuário ou retornar status-code 404
-- Validar o input ou retornar status-code 406
-- Atualizar o documento, de acordo com o payload
-
-Header: 
-> Authorizarion: Bearer {JWT}
-
-Body: 
-```Javascript
-{
-  "active": false
-}
-```
-Satus-codes:
-> 200 | 401 | 403 | 404 | 406 | 409
-
-
 
 ## Requirementos de Aplicabilidade
 
