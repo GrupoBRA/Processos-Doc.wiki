@@ -303,6 +303,7 @@ Resposta:
       },
       "regras_calculo": [
         {
+          "id": "{3-byte-hex}",
           "requerimentos":{
             "default": true
           },
