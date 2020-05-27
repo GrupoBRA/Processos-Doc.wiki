@@ -559,14 +559,159 @@ Resposta:
 ***
 ## Regras de Cálculo
 
+
 ### POST /v1/configuracoes/beneficio/{beneficio_id}/calculo/
 Insere um novo registro no array "regras_calculo" de um beneficio
 
-### PATCH /v1/configuracoes/beneficio/{beneficio_id}/calculo/
+- Verificar se o usuário possui permissão para acessar este recurso, senão retornar **status-code 401**
+- Caso a {beneficio_id} informada não exista na entidade do usuário, retornar **status-code 404**
+- Validar o input ou retornar **status-code 406**
+- Inserir o objeto informado no payload na collection conforme o exemplo em [BeneficioModel](https://github.com/GrupoBRA/Processos-Doc/wiki/BeneficioModel) e as seguintes restrições:
+   * O primeiro objeto do array "regras_calculo" deve ter a combinação "default: true" no seu objeto "requirements";
+   * Apenas o primeiro objeto do array "regras_calculo" deve ter a combinação citada item anterior;
+
+Header:
+
+> Authorizarion: Bearer {JWT}
+> Content-Checksum: {sha1-payload}
+
+Validação do input
+  * No array "passos", ao menos um objeto dos tipos "media" ou "paridade" deve estar presente;
+  * O objeto do tipo "bonus" não pode ser o único do array;
+  * Quando presente, o tipo "paridade" deve ser o único objeto do array;
+  * Listas com os [requerimentos](https://github.com/GrupoBRA/Processos-Doc/wiki/Benef%C3%ADcios#regras-de-c%C3%A1lculo---requirementos) e [tipos de passos](https://github.com/GrupoBRA/Processos-Doc/wiki/Benefícios#regras-de-cálculo---tipos-de-cálculo) suportados; 
+
+Body:
+```Javascript
+{
+  "descricao": "60% da méia + 2% ao ano > 20 anos de contribuição",
+  "tipo": "media",
+  "requerimentos": {
+    "default": true
+  },
+  "passos": [
+    {
+      "tipo": "media",
+      "media": 60
+    },
+    {
+      "tipo": "bonus",
+      "bonus": {
+        "parametro": "TEMPO_CONTRIBUICAO_ANOS",
+        "min": 20,
+        "max": null,
+        "bonus": 2,
+        "unidade": 1
+      }
+    },
+    {
+      "tipo": "paridade"
+    }
+  ]
+}
+```
+
+Status-codes:
+> 201 | 404 | 405 | 406 | 409
+
+### PUT /v1/configuracoes/beneficio/{beneficio_id}/calculo/{regra_calculo_id}/
 Edita os dados de um registro no array "regras_calculo" de um beneficio
 
-### DELETE /v1/configuracoes/beneficio/{beneficio_id}/calculo/
+- Verificar se o usuário possui permissão para acessar este recurso, senão retornar **status-code 401**
+- Caso a {beneficio_id} informada não exista na entidade do usuário, retornar **status-code 404**
+- Verificar se no array "regras_calculo" do documento localizado no passo anterior existe um objeto com a id igual a informada em *regra_calculo_id* da url, senão retornar **status-code** 405
+- Validar o input de acordo com as mesmas regras do POST ou retornar **status-code 406**
+- Atualizar o objeto localizado *in-place*.
+
+Header:
+
+> Authorizarion: Bearer {JWT}
+> Content-Checksum: {sha1-payload}
+
+Validação do input
+  * No array "passos", ao menos um objeto dos tipos "media" ou "paridade" deve estar presente;
+  * O objeto do tipo "bonus" não pode ser o único do array;
+  * Quando presente, o tipo "paridade" deve ser o único objeto do array;
+  * Listas com os [requerimentos](https://github.com/GrupoBRA/Processos-Doc/wiki/Benef%C3%ADcios#regras-de-c%C3%A1lculo---requirementos) e [tipos de passos](https://github.com/GrupoBRA/Processos-Doc/wiki/Benefícios#regras-de-cálculo---tipos-de-cálculo) suportados; 
+
+Body:
+```Javascript
+{
+  "descricao": "60% da méia + 2% ao ano > 20 anos de contribuição",
+  "tipo": "media",
+  "requerimentos": {
+    "default": true
+  },
+  "passos": [
+    {
+      "tipo": "media",
+      "media": 60
+    },
+    {
+      "tipo": "bonus",
+      "bonus": {
+        "parametro": "TEMPO_CONTRIBUICAO_ANOS",
+        "min": 20,
+        "max": null,
+        "bonus": 2,
+        "unidade": 1
+      }
+    },
+    {
+      "tipo": "paridade"
+    }
+  ]
+}
+```
+
+Status-codes:
+> 200 | 404 | 405 | 406 
+
+### PATCH /v1/configuracoes/beneficio/{beneficio_id}/calculo/{regra_calculo_id}/
+Edita apenas o campo "descrição" de um registro no array "regras_calculo" de um beneficio
+
+- Verificar se o usuário possui permissão para acessar este recurso, senão retornar **status-code 401**
+- Caso a {beneficio_id} informada não exista na entidade do usuário, retornar **status-code 404**
+- Verificar se no array "regras_calculo" do documento localizado no passo anterior existe um objeto com a id igual a informada em *regra_calculo_id* da url, senão retornar **status-code** 405
+- Validar o input ou retornar **status-code 406**
+- Atualizar o objeto localizado *in-place*.
+
+Header:
+
+> Authorizarion: Bearer {JWT}
+> Content-Checksum: {sha1-payload}
+
+Validação do input
+  * O campo descrição deve ser uma string com 3 ou mais caracteres; 
+
+Body:
+```Javascript
+{
+  "descricao": "60% da méia + 2% ao ano > 20 anos de contribuição"
+}
+```
+
+Status-codes:
+> 200 | 404 | 405 | 406 
+
+### DELETE /v1/configuracoes/beneficio/{beneficio_id}/calculo/{regra_calculo_id}/
 Remove um registro no array "regras_calculo" de um beneficio
+
+- Verificar se o usuário possui permissão para acessar este recurso, senão retornar **status-code 401**
+- Caso a {beneficio_id} informada não exista na entidade do usuário, retornar **status-code 404**
+- Verificar se no array "regras_calculo" do documento localizado no passo anterior existe um objeto com a id igual a informada em *regra_calculo_id* da url, senão retornar **status-code** 405
+- Remover o objeto localizado do array.
+
+Header:
+
+> Authorizarion: Bearer {JWT}
+
+Body:
+(empty)
+
+Status-codes:
+> 204 | 404 | 405 | 406 
+
 
 ### PATCH /v1/configuracoes/beneficio/{beneficio_id}/
 Desativa e reativa um benefício
