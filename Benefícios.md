@@ -5,6 +5,9 @@ Lista todos os benefícios concedidos por uma entidade filtrando por tipo(aposen
 
 - Verificar se o usuário possui permissão para acessar este recurso, senão retornar status-code 401
 - Recuperar todos os benefícios configurados para a entidade na collection "***[benefício](https://github.com/GrupoBRA/Processos-Doc/wiki/BeneficioModel)***" com status diferente de "DESATIVADO", conforme o Token do usuário e parâmetro tipo informado na url
+- Filtrar somente os resultados da seguinte forma: 
+   - aposentadoria: documentos que possuam ao menos 1(um) objeto no array "documentos_auto", 1(um) objeto no array "regras_elegibilidade.requirements" e 1(um) objeto no array "regras_calculo";
+   - pensao: documentos que possuam ao menos 1(um) objeto no array "documentos_auto";
 - Verificar se existe ao menos 1(um) registro a ser listado, senão retornar status-code 404
 - Retornar os dados conforme o modelo abaixo:
 
