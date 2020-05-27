@@ -758,3 +758,85 @@ Satus-codes:
   }
 }
 ```
+
+## Regras de Cálculo - Requirementos
+
+> Indica que esta é a regra de cálculo padrão para o benefício
+```Javascript
+{
+  "default": true
+}
+```
+
+> Indica que esta é a regra de cálculo é aplicável somente a servidores que ingressaram até as dadas especificadas no objeto "valores"
+```Javascript
+{
+  "transicao_data": {
+    "parametro_data": "DATA_ADMISSAO",
+    "valores": {
+      "h": "2003-12-31",
+      "m": "2003-12-31"
+    }
+  }
+}
+```
+
+> Indica que esta é a regra de cálculo é aplicável somente a servidores que possuem o valor para o parâmetro informado igual ao descrito no campo "valor".
+```Javascript
+{
+  "parametro": {
+    "nome": "INCAPACITADO_EM_ATIVIDADE",
+    "valor": true
+  }
+}
+```
+
+> Indica que esta é a regra de cálculo é aplicável somente a servidores que possuem idade igual ou superior ao informado no campo dos seus respctivos sexos.
+```Javascript
+{
+  "idade": {
+    "h": 65,
+    "m": 62
+  }
+}
+```
+
+## Regras de Cálculo - Tipos de Cálculo
+
+> Média simples das remunerações de contribuição
+```Javascript
+{
+  "tipo": "media",
+  "media": 60
+}
+````
+
+> Média das maiores(%) remunerações de contribuição
+```Javascript
+{
+  "tipo": "media_maiores",
+  "media": 80
+}
+````
+
+> Bônus a ser aplicado sobre a média, de acordo com o parâmetro e os valores do servidor para este.
+```Javascript
+{
+  "tipo": "bonus",
+  "bonus": {
+    "parametro": "TEMPO_CONTRIBUICAO_ANOS",
+    "min": 20,
+    "max": null,
+    "bonus": 2,
+    "unidade": 1
+  }
+}
+````
+
+> Última remuneração de contribuição
+```Javascript
+{
+  "tipo": "paridade"
+}
+```
+
