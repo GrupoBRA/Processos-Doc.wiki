@@ -308,7 +308,22 @@ Resposta:
         {
           "id": "{3-byte-hex}",
           "requerimentos":{
-            "default": true
+            "default": true,
+            "transicao_data": { // or null
+              "parametro_data": "DATA_ADMISSAO",
+              "valores": {
+                "h": "2003-12-31",
+                "m": "2003-12-31"
+              }
+            },
+            "parametro": {  // or null
+              "nome": "INCAPACITADO_EM_ATIVIDADE",
+              "valor": true
+            },
+            "idade": {  // or null
+              "h": 65,
+              "m": 62
+            }
           },
           "passos": [
             {
@@ -324,6 +339,13 @@ Resposta:
                 "bonus": 2,
                 "unidade": 1
               }
+            },
+            {
+              "tipo": "media_maiores",
+              "media": 80
+            },
+            {
+              "tipo": "paridade"
             }
           ]
         }
