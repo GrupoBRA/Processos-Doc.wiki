@@ -610,10 +610,11 @@ Insere um novo registro no array "regras_calculo" de um beneficio
 
 - Verificar se o usuário possui permissão para acessar este recurso, senão retornar **status-code 401**
 - Caso a {beneficio_id} informada não exista na entidade do usuário, retornar **status-code 404**
-- Validar o input ou retornar **status-code 406**
+- Validar o input ou retornar **status-code 412**
 - Inserir o objeto informado no payload na collection conforme o exemplo em [BeneficioModel](https://github.com/GrupoBRA/Processos-Doc/wiki/BeneficioModel) e as seguintes restrições:
    * O primeiro objeto do array "regras_calculo" deve ter a combinação "default: true" no seu objeto "requirements";
    * Apenas o primeiro objeto do array "regras_calculo" deve ter a combinação citada item anterior;
+   * Retornar 412 caso alguma das restrinções não seja atendida
 
 Header:
 
@@ -665,7 +666,7 @@ Edita os dados de um registro no array "regras_calculo" de um beneficio
 - Verificar se o usuário possui permissão para acessar este recurso, senão retornar **status-code 401**
 - Caso a {beneficio_id} informada não exista na entidade do usuário, retornar **status-code 404**
 - Verificar se no array "regras_calculo" do documento localizado no passo anterior existe um objeto com a id igual a informada em *regra_calculo_id* da url, senão retornar **status-code** 405
-- Validar o input de acordo com as mesmas regras do POST ou retornar **status-code 406**
+- Validar o input de acordo com as mesmas regras do POST ou retornar **status-code 412**
 - Atualizar o objeto localizado *in-place*.
 
 Header:
