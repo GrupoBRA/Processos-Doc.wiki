@@ -307,6 +307,8 @@ Resposta:
       "regras_calculo": [
         {
           "id": "{3-byte-hex}",
+          "descricao": "60% da méia + 2% ao ano > 20 anos de contribuição",
+          "tipo": "media",
           "requerimentos":{
             "default": true,
             "transicao_data": { // or null
