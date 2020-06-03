@@ -491,6 +491,7 @@ Atualiza os meta-dados do objeto "regras_elegibilidade" de um beneficio
 - Caso a {beneficio_id} informada não exista na entidade do usuário, retornar status-code 404
 - Validar o input ou retornar status-code 406
 - Inserir os dados do payload no objeto "regras_elegibilidade" do documento localizado, caso este ainda não exista ou atualizá-lo ***in-place*** sobreescrevendo os valores existentes.
+- Todos os "*[requirements](https://github.com/GrupoBRA/Processos-Doc/wiki/Benef%C3%ADcios#requirementos-de-aplicabilidade)*" do objeto "regras_elegibilidade" devem ser inicializados e salvos com os seus respectivos valores *default*, já determinados no model.
 
 Header:
 
@@ -516,7 +517,6 @@ Insere um novo objeto no array "requerimentos" da regra de um benefício.
 - Caso a {beneficio_id} informada não exista na entidade do usuário, retornar status-code 404
 - Validar o input ou retornar status-code 406
 - Inserir os dados do payload no objeto da última posição do array "*requirements*" do objeto "regras_elegibilidade" do documento localizado.
-- Os demais "*requirements*" do objeto devem ser inicializados e salvos com os seus respectivos valores *default*, já determinados no model.
 - Inserir todos os "*requirements*" que forem informados.
 - [Requirements](https://github.com/GrupoBRA/Processos-Doc/wiki/Benef%C3%ADcios#requirementos-de-aplicabilidade) suportados e suas especificações
 
