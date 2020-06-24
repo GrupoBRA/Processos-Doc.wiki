@@ -6,7 +6,7 @@
 # Regra específica para um servidor
 
 
-### POST # /v1/simulador/{beneficio_id}/
+### POST /v1/simulador/{beneficio_id}/
 
 Simula a possibilidade de um servidor abrir um processo de concessão de um determinado benefício
 
