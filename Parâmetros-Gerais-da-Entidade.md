@@ -21,7 +21,7 @@ Header:
 
 Validação do body:
 
-  * Nenhum dos campos pode ser vazio;
+  * 'idade_limite_pensao' e 'compulsoria_flexivel' sempre devem ser informados;
 
 Caso alguma dessas condições não sejam satisfeitas, retornar status code 406;
 
@@ -29,7 +29,9 @@ Body:
 ```Javascript
 {
       "idade_limite_pensao": 21,
-      "compulsoria_flexivel": false
+      "compulsoria_flexivel": false,
+      "ctc_fonte_informacao": "SECRETARIA DE ADMINISTRAÇÃO",
+      "ctc_url_homologacao": "https://iprev.maragogi.al.gov.br"
 }
 ```
 
@@ -58,7 +60,7 @@ Header:
 
 Validação do body:
 
-  * Nenhum dos campos pode ser vazio;
+  * 'idade_limite_pensao' e 'compulsoria_flexivel' sempre devem ser informados;
 
 Caso alguma dessas condições não sejam satisfeitas, retornar status code 406;
 
@@ -66,7 +68,9 @@ Body:
 ```Javascript
 {
       "idade_limite_pensao": 21,
-      "compulsoria_flexivel": false
+      "compulsoria_flexivel": false,
+      "ctc_fonte_informacao": "SECRETARIA DE ADMINISTRAÇÃO",
+      "ctc_url_homologacao": "https://iprev.maragogi.al.gov.br"
 }
 ```
 
@@ -98,7 +102,9 @@ Body:
   "data": {
     "ProcessosAPI": {
       "idade_limite_pensao": 21,
-      "compulsoria_flexivel": false
+      "compulsoria_flexivel": false,
+      "ctc_fonte_informacao": "SECRETARIA DE ADMINISTRAÇÃO",
+      "ctc_url_homologacao": "https://iprev.maragogi.al.gov.br"
     }
   }
 }
