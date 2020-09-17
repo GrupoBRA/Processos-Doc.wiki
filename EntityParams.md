@@ -9,6 +9,8 @@ Collection para armazenar configurações diversas referentes aos processos de c
     {
       "idade_limite_pensao": 21,  // Idade limite para pensão provisória(filhos/enteados/netos)
       "compulsoria_felixvel": true, // Permitir melhor regra ou somente compulsória aos 75 anos
+      "ctc_fonte_informacao": "SECRETARIA DE ADMINISTRAÇÃO",
+      "ctc_url_homologacao": "https://iprev.maragogi.al.gov.br",
       "uupfid": "66eda041f016cc30f4987170ff0f9d",
       "data_hora": "2018-03-30T00:00:00.000Z",
     }
