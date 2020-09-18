@@ -11,6 +11,11 @@ Collection para armazenar configurações diversas referentes aos processos de c
       "compulsoria_flexivel": true, // Permitir melhor regra ou somente compulsória aos 75 anos
       "ctc_fonte_informacao": "SECRETARIA DE ADMINISTRAÇÃO",
       "ctc_url_homologacao": "https://iprev.maragogi.al.gov.br",
+      "ctc_depto_responsavel": "DEPARTAMENTO DE RECURSOS HUMANOS",
+      "ctc_depto_nome_responsavel": "(CARIMBO E ASSINATURA)",
+      "ctc_orgao_responsavel": "SECRETARIA DE ADMINISTRAÇÃO",
+      "ctc_orgao_nome_responsavel": "(CARIMBO E ASSINATURA)",
+      "ctc_ug_nome_responsavel": "ANTONIO CONSELHEIRO",      
       "uupfid": "66eda041f016cc30f4987170ff0f9d",
       "data_hora": "2018-03-30T00:00:00.000Z",
     }
