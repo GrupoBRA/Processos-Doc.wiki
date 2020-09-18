@@ -138,13 +138,13 @@
 
 # Collections
 
- * [Beneficio](https://github.com/GrupoBRA/Processos-Doc/wiki/BeneficioModel)
- * [Documento](https://github.com/GrupoBRA/Processos-Doc/wiki/DocumentoModel)
- * [Entity](https://github.com/GrupoBRA/Processos-Doc/wiki/EntityModel)
- * [EntityParams](https://github.com/GrupoBRA/Processos-Doc/wiki/EntityParams)
- * [Fatores](https://github.com/GrupoBRA/Processos-Doc/wiki/FatoresModel) 
- * [Processo](https://github.com/GrupoBRA/Processos-Doc/wiki/ProcessoModel)
- * [Segurado Data](https://github.com/GrupoBRA/Processos-Doc/wiki/SeguradoDataModel)
- * [Template](https://github.com/GrupoBRA/Processos-Doc/wiki/TemplateModel)
- * [Prototype](https://github.com/GrupoBRA/Processos-Doc/wiki/Prototype)
+ * [EntityModel](https://github.com/GrupoBRA/Processos-Doc/wiki/EntityModel)
+ * [EntityParamsModel](https://github.com/GrupoBRA/Processos-Doc/wiki/EntityParams)
+ * [TemplateModel](https://github.com/GrupoBRA/Processos-Doc/wiki/TemplateModel)
+ * [DocumentoModel](https://github.com/GrupoBRA/Processos-Doc/wiki/DocumentoModel)
+ * [BeneficioModel](https://github.com/GrupoBRA/Processos-Doc/wiki/BeneficioModel)
+ * [FatoresModel](https://github.com/GrupoBRA/Processos-Doc/wiki/FatoresModel) 
+ * [ProcessoModel](https://github.com/GrupoBRA/Processos-Doc/wiki/ProcessoModel)
+ * [SeguradoDataModel](https://github.com/GrupoBRA/Processos-Doc/wiki/SeguradoDataModel)
  * [NextNumberModel](https://github.com/GrupoBRA/Processos-Doc/wiki/NextNumberModel)
+ * [CTCModel](https://github.com/GrupoBRA/Processos-Doc/wiki/CTCModel)
