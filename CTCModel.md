@@ -4,6 +4,8 @@ Collection para armazenar os dados das CTCs emitidas pela entidade ao conceder u
 {
   "oid": "3a95c3e244e390e7ca8ced6d3abc0b",
   "oeid": "3a95c3e244e390e7ca8ced6d3aXXXX",
+  "pf_id": "{snowflake-id}",
+  "servidor_id": "{snowflake-id}",
   "numero": "001/2020", //Automático
   "history": [
     {
