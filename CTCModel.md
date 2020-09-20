@@ -22,6 +22,7 @@ Collection para armazenar os dados das CTCs emitidas pela entidade ao conceder u
   ],
   "periodos": [
     {
+      "pf_ctc_contr_hist_id": "{snowflake-id}",
       "inicio": "YYYY-MM-DD",
       "fim": "YYYY-MM-DD"
     }
