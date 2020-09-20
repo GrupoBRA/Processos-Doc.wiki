@@ -9,8 +9,8 @@ Collection para armazenar os dados das CTCs emitidas pela entidade ao conceder u
   "numero": "001/2020", //Automático
   "history": [
     {
-      "fonte_informacao": "SECRETARIA MUNICIPAL DE ADMINISTRAÇÃO",
       "destinatario": "IPREV",
+      "fonte_informacao": "SECRETARIA MUNICIPAL DE ADMINISTRAÇÃO",
       "depto_responsavel": "DEPARTAMENTO DE RECURSOS HUMANOS",
       "depto_nome_responsavel": "(CARIMBO E ASSINATURA)",
       "orgao_responsavel": "SECRETARIA DE ADMINISTRAÇÃO",
