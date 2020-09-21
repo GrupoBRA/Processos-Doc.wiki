@@ -7,6 +7,7 @@ Collection para armazenar os dados das CTCs emitidas pela entidade ao conceder u
   "pf_id": "{snowflake-id}",
   "servidor_id": "{snowflake-id}",
   "numero": "001/2020", //Automático
+  "auth_key": "{6-byte-hex}",
   "history": [
     {
       "destinatario": "IPREV",
@@ -17,7 +18,6 @@ Collection para armazenar os dados das CTCs emitidas pela entidade ao conceder u
       "orgao_nome_responsavel": "(CARIMBO E ASSINATURA)",
       "ug_nome_responsavel": "ANTONIO CONSELHEIRO",
       "obs": "SEM VALOR LEGAL",
-      "auth_key": "BFCC8F5E9943",
       "uupfid": "66eda041f016cc30f4987170ff0f9d",
       "data_hora": "2018-03-30T00:00:00.000Z"
     }
