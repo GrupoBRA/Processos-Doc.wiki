@@ -13,3 +13,6 @@
    * ug_nome_responsavel
 5. Salvar os dados desta CTC na collection [CTCModel](https://github.com/GrupoBRA/Processos-Doc/wiki/CTCModel)
 6. Gerar a CTC em PDF conforme o [este modelo](https://github.com/GrupoBRA/ProcessosAPI/files/5243056/Mat_0005233_certidao_tempo_contribuicao_17-09-2020-23_46_17.pdf)
+
+Modelo com as variáveis anotadas: [CTC Anotada](https://github.com/GrupoBRA/ProcessosAPI/files/5258300/Mat_0005233_certidao_tempo_contribuicao_17-09-2020-23_46_17.1.pdf)
+
