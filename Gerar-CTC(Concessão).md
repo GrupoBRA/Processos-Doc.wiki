@@ -4,6 +4,7 @@
 2. Coletar o período de contribuição do servidor  deste à sua admissão no cargo atual até a data de emissão da CTC, através [deste end-point](https://github.com/GrupoBRA/Rh-Doc/wiki/Servidor#get-v1servidorservidor_id)
 3. Gerar um número para a CTC automaticamente consultando os já emitidos para esta entidade.
 4. Consultar a collection [EntityParams](https://github.com/GrupoBRA/Processos-Doc/wiki/EntityParams) para preencher os seguintes campos:
+   * orgao_destinatario 
    * fonte_informacao
    * depto_responsavel
    * depto_nome_responsavel
