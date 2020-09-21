@@ -11,6 +11,7 @@ Collection para armazenar configurações diversas referentes aos processos de c
       "compulsoria_flexivel": true, // Permitir melhor regra ou somente compulsória aos 75 anos
       "ctc_lei": "3023/2000",
       "ctc_data_lei": "2000-12-28",
+      "ctc_orgao_destinatario": "IPREV",
       "ctc_fonte_informacao": "SECRETARIA DE ADMINISTRAÇÃO",
       "ctc_url_homologacao": "https://iprev.maragogi.al.gov.br",
       "ctc_depto_responsavel": "DEPARTAMENTO DE RECURSOS HUMANOS",
