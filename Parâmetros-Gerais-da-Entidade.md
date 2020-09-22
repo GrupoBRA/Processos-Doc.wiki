@@ -30,8 +30,16 @@ Body:
 {
       "idade_limite_pensao": 21,
       "compulsoria_flexivel": false,
+      "ctc_lei": "3023/2000",
+      "ctc_data_lei": "2000-12-28",
+      "ctc_orgao_destinatario": "IPREV",
       "ctc_fonte_informacao": "SECRETARIA DE ADMINISTRAÇÃO",
       "ctc_url_homologacao": "https://iprev.maragogi.al.gov.br"
+      "ctc_depto_responsavel": "DEPARTAMENTO DE RECURSOS HUMANOS",
+      "ctc_depto_nome_responsavel": "(CARIMBO E ASSINATURA)",
+      "ctc_orgao_responsavel": "SECRETARIA DE ADMINISTRAÇÃO",
+      "ctc_orgao_nome_responsavel": "(CARIMBO E ASSINATURA)",
+      "ctc_ug_nome_responsavel": "ANTONIO CONSELHEIRO" 
 }
 ```
 
@@ -69,8 +77,16 @@ Body:
 {
       "idade_limite_pensao": 21,
       "compulsoria_flexivel": false,
+      "ctc_lei": "3023/2000",
+      "ctc_data_lei": "2000-12-28",
+      "ctc_orgao_destinatario": "IPREV",
       "ctc_fonte_informacao": "SECRETARIA DE ADMINISTRAÇÃO",
-      "ctc_url_homologacao": "https://iprev.maragogi.al.gov.br"
+      "ctc_url_homologacao": "https://iprev.maragogi.al.gov.br",
+      "ctc_depto_responsavel": "DEPARTAMENTO DE RECURSOS HUMANOS",
+      "ctc_depto_nome_responsavel": "(CARIMBO E ASSINATURA)",
+      "ctc_orgao_responsavel": "SECRETARIA DE ADMINISTRAÇÃO",
+      "ctc_orgao_nome_responsavel": "(CARIMBO E ASSINATURA)",
+      "ctc_ug_nome_responsavel": "ANTONIO CONSELHEIRO",  
 }
 ```
 
@@ -103,8 +119,16 @@ Body:
     "ProcessosAPI": {
       "idade_limite_pensao": 21,
       "compulsoria_flexivel": false,
+      "ctc_lei": "3023/2000",
+      "ctc_data_lei": "2000-12-28",
+      "ctc_orgao_destinatario": "IPREV",
       "ctc_fonte_informacao": "SECRETARIA DE ADMINISTRAÇÃO",
-      "ctc_url_homologacao": "https://iprev.maragogi.al.gov.br"
+      "ctc_url_homologacao": "https://iprev.maragogi.al.gov.br",
+      "ctc_depto_responsavel": "DEPARTAMENTO DE RECURSOS HUMANOS",
+      "ctc_depto_nome_responsavel": "(CARIMBO E ASSINATURA)",
+      "ctc_orgao_responsavel": "SECRETARIA DE ADMINISTRAÇÃO",
+      "ctc_orgao_nome_responsavel": "(CARIMBO E ASSINATURA)",
+      "ctc_ug_nome_responsavel": "ANTONIO CONSELHEIRO", 
     }
   }
 }
