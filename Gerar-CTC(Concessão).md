@@ -1,7 +1,7 @@
 # Gerar CTC para concessão de benefício
 
 1. Coletar todos os tempos averbados do servidor na SocialAPI através do end-point [exchange](https://github.com/GrupoBRA/SocialAPI-v2-Doc/wiki/Exchange).
-2. Coletar o período de contribuição do servidor  deste à sua admissão no cargo atual até a data de emissão da CTC, através [deste end-point](https://github.com/GrupoBRA/Rh-Doc/wiki/Servidor#get-v1servidorservidor_id)
+2. Coletar o período de contribuição do servidor  desde à sua admissão no cargo atual até a data de emissão da CTC, através [deste end-point](https://github.com/GrupoBRA/Rh-Doc/wiki/Servidor#get-v1servidorservidor_id)
 3. Gerar um número para a CTC automaticamente consultando os já emitidos para esta entidade.
 4. Consultar a collection [EntityParams](https://github.com/GrupoBRA/Processos-Doc/wiki/EntityParams) para preencher os seguintes campos:
    * orgao_destinatario 
