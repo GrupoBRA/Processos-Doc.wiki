@@ -129,6 +129,8 @@ Body:
       "ctc_orgao_responsavel": "SECRETARIA DE ADMINISTRAÇÃO",
       "ctc_orgao_nome_responsavel": "(CARIMBO E ASSINATURA)",
       "ctc_ug_nome_responsavel": "ANTONIO CONSELHEIRO", 
+      "uupfid": "{snow_flake}",
+      "data_hora": "2020-09-21 09:44:20"
     }
   }
 }
