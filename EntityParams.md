@@ -9,6 +9,11 @@ Collection para armazenar configurações diversas referentes aos processos de c
     {
       "idade_limite_pensao": 21,  // Idade limite para pensão provisória(filhos/enteados/netos)
       "compulsoria_flexivel": true, // Permitir melhor regra ou somente compulsória aos 75 anos
+      "ingresso_servico_flexivel": true, // Permitir considerar ingressos em períodos anteriores públicos como data de ingresso no serviço público ou não
+      "pensao_rateio_percentual": {
+        "conjuge_companheiro": 50.00,
+        "filhos": 50.00,
+      },
       "ctc_lei": "3023/2000",
       "ctc_data_lei": "2000-12-28",
       "ctc_orgao_destinatario": "IPREV",
