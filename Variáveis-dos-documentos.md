@@ -1,6 +1,6 @@
 Lista todas as variáveis disponíveis para utilização nos templates de documentos de um processo.
 
-### Dados da entidade*
+### Dados da entidade
 - ENTIDADE_SIGLA: IPREV
 - ENTIDADE_NOME_COMPLETO: Instituto de Previdencia, Aposentadoria e Pensoes dos Servidores do Municipio de Maragogi. 
 - ENTIDADE_CNPJ: 04.503.396/0001-40
@@ -22,12 +22,12 @@ Lista todas as variáveis disponíveis para utilização nos templates de docume
 - DATA_OFICIO
 - DATA_OFICIO_EXTENSO
 
-### Dados do benefício*
+### Dados do benefício
 
 - TITULO_BENEFICIO: Aposentadoria Voluntária por Idade
 - LEGALIDADE_BENEFICIO: Artigo 20° da Lei Municipal 003/2020, de 05 de Fevereiro de 2020
 - TEXTO_LEGAL_BENEFICIO: Texo completo do Artigo 20°, seus paragrafos, incisos e alíneas que se aplicarem à explicação da legalidade do benefício na forma de sua concessão.
-- PROVENTOS_BENEFICIO: Proventos Integrais ou Proventos Proporcionais de acordo com a simulação dos proventos do interessado para o benefício em concessão
+- PROVENTOS_BENEFICIO*: Proventos Integrais ou Proventos Proporcionais de acordo com a simulação dos proventos do interessado para o benefício em concessão
 
 ### Dados da localidade
 
