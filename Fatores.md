@@ -5,6 +5,7 @@
 
 - Verificar se o usuário possui permissão para acessar este recurso ou retornar status-code 401
 - Validar o input ou retornar status-code 406
+- Verificar que o valor informado em "portaria" ainda não existe na entidade ou retornar status-code 409
 - Inserir os dados na collection [fatores](https://github.com/GrupoBRA/Processos-Doc/wiki/FatoresModel)
 
 Header: 
