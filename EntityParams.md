@@ -10,7 +10,7 @@ Collection para armazenar configurações diversas referentes aos processos de c
       "idade_limite_pensao": 21,  // Idade limite para pensão provisória(filhos/enteados/netos)
       "compulsoria_flexivel": true, // Permitir melhor regra ou somente compulsória aos 75 anos
       "ingresso_servico_flexivel": true, // Permitir considerar ingressos em períodos anteriores públicos como data de ingresso no serviço público ou não
-      "pensao_rateio_percentual": {
+      "pensao_rateio_percentual": { //100 para ambos: o valor do benefício será divido em partes iguais para todos independente do parentesco
         "conjuge_companheiro": 50.00,
         "filhos": 50.00,
       },
