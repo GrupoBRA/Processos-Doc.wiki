@@ -344,7 +344,8 @@ Resposta:
             },
             {
               "tipo": "media_maiores",
-              "media": 80
+              "media": 80,
+              "proporcionalidade": 10950
             },
             {
               "tipo": "paridade"
