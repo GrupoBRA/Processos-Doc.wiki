@@ -42,6 +42,7 @@ Lista todas as variáveis disponíveis para utilização nos templates de docume
 - REMUNERACOES_ATUALIZADAS_INPC
 - RELATORIO_CTC
 - RELATORIO_VERBAS_REMUNERATORIAS
+- RELATORIO_DEMONSTRATIVO_RATEIO
 
 ### Dados pessoais do interessado
 
