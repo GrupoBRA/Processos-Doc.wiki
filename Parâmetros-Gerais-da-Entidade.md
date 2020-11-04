@@ -30,6 +30,11 @@ Body:
 {
       "idade_limite_pensao": 21,
       "compulsoria_flexivel": false,
+      "ingresso_servico_flexivel": true, 
+      "pensao_rateio_percentual": { 
+        "conjuge_companheiro": 50.00,
+        "filhos": 50.00,
+      },
       "ctc_lei": "3023/2000",
       "ctc_data_lei": "2000-12-28",
       "ctc_orgao_destinatario": "IPREV",
@@ -77,6 +82,11 @@ Body:
 {
       "idade_limite_pensao": 21,
       "compulsoria_flexivel": false,
+      "ingresso_servico_flexivel": true, 
+      "pensao_rateio_percentual": { 
+        "conjuge_companheiro": 50.00,
+        "filhos": 50.00,
+      },
       "ctc_lei": "3023/2000",
       "ctc_data_lei": "2000-12-28",
       "ctc_orgao_destinatario": "IPREV",
@@ -119,6 +129,11 @@ Body:
     "ProcessosAPI": {
       "idade_limite_pensao": 21,
       "compulsoria_flexivel": false,
+      "ingresso_servico_flexivel": true, 
+      "pensao_rateio_percentual": { 
+        "conjuge_companheiro": 50.00,
+        "filhos": 50.00,
+      },
       "ctc_lei": "3023/2000",
       "ctc_data_lei": "2000-12-28",
       "ctc_orgao_destinatario": "IPREV",
