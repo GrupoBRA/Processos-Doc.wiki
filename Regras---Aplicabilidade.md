@@ -86,6 +86,7 @@
           "IDADE",
           "TEMPO_CONTRIBUICAO"
         ],
+        "redutor_idade_art3_ec47": true,
         "valores": {
           "h": 0,
           "m": 0,
