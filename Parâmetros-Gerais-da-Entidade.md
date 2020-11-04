@@ -30,7 +30,7 @@ Body:
 {
       "idade_limite_pensao": 21,
       "compulsoria_flexivel": false,
-      "ingresso_servico_flexivel": true, 
+      "ingresso_servico_publico_flexivel": true, 
       "pensao_rateio_percentual": { 
         "conjuge_companheiro": 50.00,
         "filhos": 50.00,
@@ -82,7 +82,7 @@ Body:
 {
       "idade_limite_pensao": 21,
       "compulsoria_flexivel": false,
-      "ingresso_servico_flexivel": true, 
+      "ingresso_servico_publico_flexivel": true, 
       "pensao_rateio_percentual": { 
         "conjuge_companheiro": 50.00,
         "filhos": 50.00,
@@ -129,7 +129,7 @@ Body:
     "ProcessosAPI": {
       "idade_limite_pensao": 21,
       "compulsoria_flexivel": false,
-      "ingresso_servico_flexivel": true, 
+      "ingresso_servico_publico_flexivel": true, 
       "pensao_rateio_percentual": { 
         "conjuge_companheiro": 50.00,
         "filhos": 50.00,
