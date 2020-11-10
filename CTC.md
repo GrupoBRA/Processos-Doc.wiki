@@ -28,7 +28,7 @@ Body:
       "inicio": "YYYY-MM-DD",
       "fim": "YYYY-MM-DD",
       "tempo_dias": 10,
-      "ocorrencia": ""  // "Faltas", "Licenças", "Licença sem vencimento", "Suspensões", "Disponibilidade", "Outros"
+      "ocorrencia": ""  // F = Faltas, L = Licenças, LS = Licença sem vencimento, S = Suspensões, D = Disponibilidade, O = Outros
     }
   ],
   "periodos_especiais": [
