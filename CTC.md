@@ -5,6 +5,7 @@ Cria um novo modelo de ctc
  - Verificar se já existe um documento de ctc para o pf_id e servidor_id informado, caso exista, retornar status-code 409
  - Inserir o documento conforme o modelo [ctc_model](https://github.com/GrupoBRA/Processos-Doc/wiki/CTCModel)
  - Retornar conforme o exemplo
+ - Quando os parametros da entidade não são informados, é assumido os parametros cadastrados para a entidade
 
 Header:
 > Authorization: Bearer {JWT}
@@ -14,14 +15,14 @@ Body:
 {
   "pf_id": "{snow-flake-id}",
   "servidor_id": "{snow-flake-id}",
-  "destinatario": "IPREV",
-  "fonte_informacao": "SECRETARIA MUNICIPAL DE ADMINISTRAÇÃO",
-  "depto_responsavel": "DEPARTAMENTO DE RECURSOS HUMANOS",
-  "depto_nome_responsavel": "(CARIMBO E ASSINATURA)",
-  "orgao_responsavel": "SECRETARIA DE ADMINISTRAÇÃO",
-  "orgao_nome_responsavel": "(CARIMBO E ASSINATURA)",
-  "ug_nome_responsavel": "ANTONIO CONSELHEIRO",
-  "obs": "SEM VALOR LEGAL",
+  "destinatario": "IPREV", // ou null
+  "fonte_informacao": "SECRETARIA MUNICIPAL DE ADMINISTRAÇÃO", // ou null
+  "depto_responsavel": "DEPARTAMENTO DE RECURSOS HUMANOS", // ou null
+  "depto_nome_responsavel": "(CARIMBO E ASSINATURA)", // ou null
+  "orgao_responsavel": "SECRETARIA DE ADMINISTRAÇÃO", // ou null
+  "orgao_nome_responsavel": "(CARIMBO E ASSINATURA)", // ou null
+  "ug_nome_responsavel": "ANTONIO CONSELHEIRO", // ou null
+  "obs": "SEM VALOR LEGAL", // ou null
   "periodos_deducao": [
     {
       "inicio": "YYYY-MM-DD",
