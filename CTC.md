@@ -1,0 +1,169 @@
+### POST /v1/ctc/
+Cria um novo modelo de ctc
+
+ - Verificar se o usuário possui permissão para acessar este recurso, senão retornar status-code 401
+ - Verificar se já existe um documento de ctc para o pf_id e servidor_id informado, caso exista, retornar status-code 409
+ - Inserir o documento conforme o modelo [ctc_model](https://github.com/GrupoBRA/Processos-Doc/wiki/CTCModel)
+ - Retornar conforme o exemplo
+
+Header:
+> Authorization: Bearer {JWT}
+
+Body:
+```Javascript
+{
+  "pf_id": "{snow-flake-id}",
+  "servidor_id": "{snow-flake-id}",
+  "destinatario": "IPREV",
+  "fonte_informacao": "SECRETARIA MUNICIPAL DE ADMINISTRAÇÃO",
+  "depto_responsavel": "DEPARTAMENTO DE RECURSOS HUMANOS",
+  "depto_nome_responsavel": "(CARIMBO E ASSINATURA)",
+  "orgao_responsavel": "SECRETARIA DE ADMINISTRAÇÃO",
+  "orgao_nome_responsavel": "(CARIMBO E ASSINATURA)",
+  "ug_nome_responsavel": "ANTONIO CONSELHEIRO",
+  "obs": "SEM VALOR LEGAL",
+  "periodos_deducao": [
+    {
+      "inicio": "YYYY-MM-DD",
+      "fim": "YYYY-MM-DD",
+      "tempo_dias": 10,
+      "ocorrencia": ""
+    }
+  ],
+  "periodos_especiais": [
+    {
+      "inicio": "YYYY-MM-DD",
+      "fim": "YYYY-MM-DD",
+      "tipo": "PCD_GRAVE"
+    }
+  ]
+}
+```
+Response:
+```Javascript
+{
+	"success": true,
+	"data": {
+		"ProcessoAPI": {
+			"ctc_id": "{snow-flake-id}"
+		}
+	}
+}
+```
+Status-codes:
+> 201 | 400 | 401 | 403 | 406 | 409
+
+### PUT /v1/ctc/{ctc_id}/
+Altera o modelo de ctc informado no parametro
+
+ - Verificar se o usuário possui permissão para acessar este recurso, senão retornar status-code 401
+ - Verificar se existe um documento de ctc para o ctc_id informado, se não retornar status-code 404
+ - Alterar o documento de acordo com o payload
+Header:
+> Authorization: Bearer {JWT}
+
+Body:
+```Javascript
+{
+  "destinatario": "IPREV",
+  "fonte_informacao": "SECRETARIA MUNICIPAL DE ADMINISTRAÇÃO",
+  "depto_responsavel": "DEPARTAMENTO DE RECURSOS HUMANOS",
+  "depto_nome_responsavel": "(CARIMBO E ASSINATURA)",
+  "orgao_responsavel": "SECRETARIA DE ADMINISTRAÇÃO",
+  "orgao_nome_responsavel": "(CARIMBO E ASSINATURA)",
+  "ug_nome_responsavel": "ANTONIO CONSELHEIRO",
+  "obs": "SEM VALOR LEGAL",
+  "periodos_deducao": [
+    {
+      "inicio": "YYYY-MM-DD",
+      "fim": "YYYY-MM-DD",
+      "tempo_dias": 10,
+      "ocorrencia": ""
+    }
+  ],
+  "periodos_especiais": [
+    {
+      "inicio": "YYYY-MM-DD",
+      "fim": "YYYY-MM-DD",
+      "tipo": "PCD_GRAVE"
+    }
+  ]
+}
+```
+Status-codes:
+> 200 | 400 | 401 | 403 | 404 | 406 
+
+### GET /v1/ctc/{pf_id}/{servidor_id}/
+Retorna as informações da ctc
+
+ - Verificar se o usuário possui permissão para acessar este recurso, senão retornar status-code 401
+ - Verificar se já existe um documento de ctc para o pf_id e servidor_id informado e se o mesmo está ativo, caso não exista, retornar status-code 404
+ - Retornar conforme o exemplo
+
+Header:
+> Authorization: Bearer {JWT}
+
+Body:
+{empty}
+
+Response:
+```Javascript
+{
+  "pf_id": "{snow-flake-id}",
+  "servidor_id": "{snow-flake-id}",
+  "numero": "001/2020",
+  "auth_key": "{6-byte-hex}",
+  "destinatario": "IPREV",
+  "fonte_informacao": "SECRETARIA MUNICIPAL DE ADMINISTRAÇÃO",
+  "depto_responsavel": "DEPARTAMENTO DE RECURSOS HUMANOS",
+  "depto_nome_responsavel": "(CARIMBO E ASSINATURA)",
+  "orgao_responsavel": "SECRETARIA DE ADMINISTRAÇÃO",
+  "orgao_nome_responsavel": "(CARIMBO E ASSINATURA)",
+  "ug_nome_responsavel": "ANTONIO CONSELHEIRO",
+  "obs": "SEM VALOR LEGAL",
+  "periodos": [
+    {
+      "pf_ctc_contr_hist_id": "{snowflake-id}",
+      "inicio": "YYYY-MM-DD",
+      "fim": "YYYY-MM-DD"
+    }
+  ],
+  "periodos_deducao": [
+    {
+      "inicio": "YYYY-MM-DD",
+      "fim": "YYYY-MM-DD",
+      "tempo_dias": 10,
+      "ocorrencia": ""
+    }
+  ],
+  "periodos_especiais": [
+    {
+      "inicio": "YYYY-MM-DD",
+      "fim": "YYYY-MM-DD",
+      "tipo": "PCD_GRAVE"
+    }
+  ],
+  "uupfid": "66eda041f016cc30f4987170ff0f9d",
+  "data_hora": "2018-03-30T00:00:00.000Z"
+}
+```
+Status-codes:
+> 200 |  401 | 403 | 404
+
+### DELETE /v1/ctc/{ctc_id}/
+Desativa um registro de ctc
+
+ - Verificar se o usuário possui permissão para acessar este recurso, senão retornar status-code 401
+ - Verificar se existe um documento de ctc para o ctc_id informado, caso não exista, retornar status-code 404
+
+Header:
+> Authorization: Bearer {JWT}
+
+Body:
+{empty}
+
+Response:
+{empty}
+
+Status-codes:
+> 204 |  401 | 403 | 404
