@@ -43,12 +43,12 @@ Body:
 Response:
 ```Javascript
 {
-	"success": true,
-	"data": {
-		"ProcessoAPI": {
-			"ctc_id": "{snow-flake-id}"
-		}
-	}
+  "success": true,
+  "data": {
+    "ProcessoAPI": {
+      "ctc_id": "{snow-flake-id}"
+    }
+  }
 }
 ```
 Status-codes:
