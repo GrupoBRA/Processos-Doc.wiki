@@ -34,7 +34,15 @@ Collection para armazenar os dados das CTCs emitidas pela entidade ao conceder u
       "inicio": "YYYY-MM-DD",
       "fim": "YYYY-MM-DD",
       "tempo_dias": 10,
-      "ocorrencia": "" // F = Faltas, L = Licenças, LS = Licença sem vencimento, S = Suspensões, D = Disponibilidade, O = Outros
+      "ocorrencia": "" // Faltas, Licenças, Licença sem vencimento, Suspensões, Disponibilidade, Outros
+    }
+  ],
+  "periodos_deducao_justificativa": [
+    {
+      "inicio": "YYYY-MM-DD",
+      "fim": "YYYY-MM-DD",
+      "tempo_dias": 10,
+      "ocorrencia": ""
     }
   ],
   "periodos_especiais": [
