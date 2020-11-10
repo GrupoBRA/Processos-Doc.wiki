@@ -23,12 +23,12 @@ Body:
   "orgao_nome_responsavel": "(CARIMBO E ASSINATURA)", // ou null
   "ug_nome_responsavel": "ANTONIO CONSELHEIRO", // ou null
   "obs": "SEM VALOR LEGAL", // ou null
-  "periodos_deducao": [
+  "periodos_deducao_justificativa": [
     {
       "inicio": "YYYY-MM-DD",
       "fim": "YYYY-MM-DD",
       "tempo_dias": 10,
-      "ocorrencia": ""  // F = Faltas, L = Licenças, LS = Licença sem vencimento, S = Suspensões, D = Disponibilidade, O = Outros
+      "ocorrencia": ""
     }
   ],
   "periodos_especiais": [
