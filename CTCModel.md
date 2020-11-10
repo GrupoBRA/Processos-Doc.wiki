@@ -34,7 +34,7 @@ Collection para armazenar os dados das CTCs emitidas pela entidade ao conceder u
       "inicio": "YYYY-MM-DD",
       "fim": "YYYY-MM-DD",
       "tempo_dias": 10,
-      "ocorrencia": ""
+      "ocorrencia": "" // "Faltas", "Licenças", "Licença sem vencimento", "Suspensões", "Disponibilidade", "Outros"
     }
   ],
   "periodos_especiais": [
