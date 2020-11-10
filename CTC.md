@@ -35,7 +35,7 @@ Body:
     {
       "inicio": "YYYY-MM-DD",
       "fim": "YYYY-MM-DD",
-      "tipo": "PCD_GRAVE"
+      "tipo": "PCD_GRAVE" //PCD_GRAVE = Deficiencia Grave, PCD_MODERADA = Deficiencia Moderada, PCD_LEVE = Deficiencia Leve, PER = Periculosidade, INS = Insalubridade.
     }
   ]
 }
