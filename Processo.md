@@ -46,7 +46,8 @@ Body:
   "data_oficio": "2020-05-31", // date
   "numero_oficio": "001/2020", //String
   "data_concessao": "2020-01-31", // date
-  "incapacidade_em_atividade": false // bool - apenas para benefício de aposentadoria por incapacidade
+  "incapacidade_em_atividade": false // bool - apenas para benefício de aposentadoria por incapacidade/invalidez
+  "cid_incapacidade": "B260" // string - apenas para benefício de aposentadoria por incapacidade/invalidez
 }
 ```
 
@@ -167,6 +168,7 @@ Resposta:
       },
       "meta_beneficio_processo": {
         "incapacidade_em_atividade": false,
+        "cid_incapacidade": null,
         "uupfid": "{snowflake_id}",
         "data_hora": "2018-03-30T00:00:00.000Z"
       },
