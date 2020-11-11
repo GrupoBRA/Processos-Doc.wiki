@@ -45,7 +45,7 @@ Response:
 {
   "success": true,
   "data": {
-    "ProcessoAPI": {
+    "ProcessosAPI": {
       "ctc_id": "{snow-flake-id}"
     }
   }
