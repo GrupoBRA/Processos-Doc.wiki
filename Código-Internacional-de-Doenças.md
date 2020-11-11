@@ -1,4 +1,4 @@
-### GET /v1/CID/search/{needle}/
+### GET /v1/cid/search/{needle}/
 
 Pesquisa uma doença do Código Internacional de Doenças.
   
@@ -33,7 +33,7 @@ Resposta:
 > 200 | 403 | 404
 
 
-### PATCH /v1/CID/{cid}/integralidade/
+### PATCH /v1/cid/{cid}/integralidade/
 
 Marca uma CID como integral
 
