@@ -154,3 +154,4 @@
  * [SeguradoDataModel](https://github.com/GrupoBRA/Processos-Doc/wiki/SeguradoDataModel)
  * [NextNumberModel](https://github.com/GrupoBRA/Processos-Doc/wiki/NextNumberModel)
  * [CTCModel](https://github.com/GrupoBRA/Processos-Doc/wiki/CTCModel)
+ * [CidModel](https://github.com/GrupoBRA/Processos-Doc/wiki/CidModel)
