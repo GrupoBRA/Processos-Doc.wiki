@@ -20,7 +20,9 @@ Body:
   "tipo_processo": "aposentadoria", // string(30)
   "beneficio_id": "{snowflake_id}", // string(30) BeneficioModel
   "numero": "930/2020", // string(30) Não pode estar em uso por outro processo com status diferente de DESATIVADO
-  "data_processo": "2020-01-31" // NÃO PODE ser MAIOR que a data atual
+  "data_processo": "2020-01-31", // NÃO PODE ser MAIOR que a data atual
+  "incapacidade_em_atividade": false, // bool - apenas para benefício de aposentadoria por incapacidade/invalidez
+  "cid_incapacidade": "B260" // string - apenas para benefício de aposentadoria por incapacidade/invalidez
 }
 ```
 
@@ -46,7 +48,7 @@ Body:
   "data_oficio": "2020-05-31", // date
   "numero_oficio": "001/2020", //String
   "data_concessao": "2020-01-31", // date
-  "incapacidade_em_atividade": false // bool - apenas para benefício de aposentadoria por incapacidade/invalidez
+  "incapacidade_em_atividade": false, // bool - apenas para benefício de aposentadoria por incapacidade/invalidez
   "cid_incapacidade": "B260" // string - apenas para benefício de aposentadoria por incapacidade/invalidez
 }
 ```
