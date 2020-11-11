@@ -5,7 +5,7 @@ Cria um novo modelo de ctc
  - Verificar se já existe um documento de ctc para o pf_id e servidor_id informado, caso exista, retornar status-code 409
  - Inserir o documento conforme o modelo [ctc_model](https://github.com/GrupoBRA/Processos-Doc/wiki/CTCModel)
  - Retornar conforme o exemplo
- - Quando os parametros da entidade não são informados, é assumido os parametros cadastrados para a entidade
+ - Quando os parametros da entidade não são informados, é assumido os parametros já cadastrados para a entidade
 
 Header:
 > Authorization: Bearer {JWT}
