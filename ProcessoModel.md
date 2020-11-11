@@ -33,6 +33,7 @@ Collection a ser utilizada para armazenar todos os dados acerca de um processo e
   "meta_beneficio_processo": [
     {
       "incapacidade_em_atividade": false,
+      "cid_incapacidade": "B260",
       "uupfid": "{snowflake_id}",
       "data_hora": "2018-03-30T00:00:00.000Z"
     }
