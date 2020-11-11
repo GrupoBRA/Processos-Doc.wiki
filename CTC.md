@@ -113,6 +113,7 @@ Response:
   "success": true,
   "data": {
     "ProcessoAPI": {
+      "ctc_id": "{snow-flake-id}",
       "pf_id": "{snow-flake-id}",
       "servidor_id": "{snow-flake-id}",
       "numero": "001/2020",
