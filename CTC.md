@@ -74,7 +74,7 @@ Body:
   "orgao_nome_responsavel": "(CARIMBO E ASSINATURA)",
   "ug_nome_responsavel": "ANTONIO CONSELHEIRO",
   "obs": "SEM VALOR LEGAL",
-  "periodos_deducao": [
+  "periodos_deducao_justificativa": [
     {
       "inicio": "YYYY-MM-DD",
       "fim": "YYYY-MM-DD",
@@ -133,6 +133,14 @@ Response:
         }
       ],
       "periodos_deducao": [
+        {
+          "inicio": "YYYY-MM-DD",
+          "fim": "YYYY-MM-DD",
+          "tempo_dias": 10,
+          "ocorrencia": ""
+        }
+      ],
+      "periodos_deducao_justificativa": [
         {
           "inicio": "YYYY-MM-DD",
           "fim": "YYYY-MM-DD",
