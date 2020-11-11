@@ -11,7 +11,7 @@ Collection utilizada para armazenar as meta-informações como regras de aplicab
     {
       "nome_beneficio": "Aposentadoria por Idade",
       "texto_legal": "Constituição Federal - Art 40.",
-      "classe_beneficio": "C, T, R, P, PT", //Compulsória, Transição, Regular, Pensão Vitalícia, Pensão Temporária
+      "classe_beneficio": "C, T, R, PP, I, P, PT", //Compulsória, Transição, Regular, Professor, Invalidez/Incapacidade, Pensão Vitalícia, Pensão Temporária
       "uupfid": "66eda041f016cc30f4987170ff0f9d",
       "data_hora": "2018-03-30T00:00:00.000Z"
     }
