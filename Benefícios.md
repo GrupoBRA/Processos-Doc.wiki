@@ -346,8 +346,8 @@ Resposta:
               "tipo": "media_maiores",
               "media": 80,
               "proporcionalidade": 10950,
-              "invalidez": true,
-              "invalidez_ec_70": true,
+              "invalidez": false,
+              "invalidez_ec_70": false,
             },
             {
               "tipo": "paridade"
