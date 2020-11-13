@@ -350,6 +350,9 @@ Resposta:
             },
             {
               "tipo": "paridade"
+            },
+            {
+              "tipo": "integralidade_invalidez"
             }
           ]
         }
@@ -975,7 +978,7 @@ Status-codes:
 
 ## Regras de Cálculo - Tipos de Cálculo
 
-> Média simples das remunerações de contribuição
+> Média simples das remunerações de contribuição.
 ```Javascript
 {
   "tipo": "media",
@@ -1007,10 +1010,17 @@ Status-codes:
 }
 ````
 
-> Última remuneração de contribuição
+> Integralidade da última remuneração em caso de doenças graves e/ou doenças do trabalho e invalidez em decorrência da atividade exercida.
+```Javascript
+{
+  "tipo": "integralidade_invalidez"
+}
+
+```
+
+> Última remuneração de contribuição.
 ```Javascript
 {
   "tipo": "paridade"
 }
 ```
-
