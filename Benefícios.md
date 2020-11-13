@@ -345,7 +345,9 @@ Resposta:
             {
               "tipo": "media_maiores",
               "media": 80,
-              "proporcionalidade": 10950
+              "proporcionalidade": 10950,
+              "invalidez": true,
+              "invalidez_ec_70": true,
             },
             {
               "tipo": "paridade"
@@ -982,11 +984,14 @@ Status-codes:
 }
 ````
 
-> Média das maiores(%) remunerações de contribuição
+> Média das maiores(%) remunerações de contribuição, podendo-se aplicar proporcionalidade da média, cálculo de invalidez considerando doenças graves e/ou doenças do trabalho e invalidez em decorrência da atividade exercida(invalidez), utilizando cálculo do Art. 40 ou da da Emenda 70(invalidez_ec_70).
 ```Javascript
 {
   "tipo": "media_maiores",
-  "media": 80
+  "media": 80,
+  "proporcionalidade": 10950,
+  "invalidez": true,
+  "invalidez_ec_70": true
 }
 ````
 
