@@ -139,7 +139,8 @@
 # CTC
  * [Adicionar ctc](https://github.com/GrupoBRA/Processos-Doc/wiki/CTC#post-v1ctc)
  * [Alterar ctc](https://github.com/GrupoBRA/Processos-Doc/wiki/CTC#put-v1ctcctc_id)
- * [Listar ctc](https://github.com/GrupoBRA/Processos-Doc/wiki/CTC#get-v1ctcpf_idservidor_id)
+ * [Listar ctc](https://github.com/GrupoBRA/Processos-Doc/wiki/CTC#get-v1ctcctc_id)
+ * [Pesquisa ctc](https://github.com/GrupoBRA/Processos-Doc/wiki/CTC#get-v1ctcsearchneedleoffsetlimit)
  * [Desativar ctc](https://github.com/GrupoBRA/Processos-Doc/wiki/CTC#delete-v1ctcctc_id)
 
 # Collections
