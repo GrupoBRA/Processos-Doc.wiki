@@ -94,11 +94,11 @@ Body:
 Status-codes:
 > 200 | 400 | 401 | 403 | 404 | 406 
 
-### GET /v1/ctc/{pf_id}/{servidor_id}/
+### GET /v1/ctc/{ctc_id}/
 Retorna as informações da ctc
 
  - Verificar se o usuário possui permissão para acessar este recurso, senão retornar status-code 401
- - Verificar se já existe um documento de ctc para o pf_id e servidor_id informado e se o mesmo está ativo, caso não exista, retornar status-code 404
+ - Verificar se já existe um documento de ctc para o ctc_id informado e se o mesmo está ativo, caso não exista, retornar status-code 404
  - Retornar conforme o exemplo
 
 Header:
@@ -126,6 +126,7 @@ Response:
       "orgao_nome_responsavel": "(CARIMBO E ASSINATURA)",
       "ug_nome_responsavel": "ANTONIO CONSELHEIRO",
       "obs": "SEM VALOR LEGAL",
+      "url_pdf": "https://sa-east-1.amazonaws.com/",
       "periodos": [
         {
           "pf_ctc_contr_hist_id": "{snowflake-id}",
