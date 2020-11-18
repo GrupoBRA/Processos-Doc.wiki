@@ -170,6 +170,7 @@ Status-codes:
 Pesquisa ctc pelo pf_id ou numero da ctc
 
 > Quando needle for informado com o valor all, retornar todas as ctcs
+> Quando pesquisar pelo numero da ctc, substituir "/" por "_" exemplo: 001/2020 -> 001_2020
 
  - Verificar se o usuário possui permissão para acessar este recurso, senão retornar status-code 401
  - Verificar se já existe um documento de ctc ativo de acordo com o needle informado, caso não exista, retornar status-code 404
