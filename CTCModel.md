@@ -18,6 +18,7 @@ Collection para armazenar os dados das CTCs emitidas pela entidade ao conceder u
       "orgao_nome_responsavel": "(CARIMBO E ASSINATURA)",
       "ug_nome_responsavel": "ANTONIO CONSELHEIRO",
       "obs": "SEM VALOR LEGAL",
+      "url_pdf": "https://sa-east-1.amazonaws.com/",
       "uupfid": "66eda041f016cc30f4987170ff0f9d",
       "data_hora": "2018-03-30T00:00:00.000Z"
     }
