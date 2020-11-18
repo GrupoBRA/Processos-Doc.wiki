@@ -166,6 +166,86 @@ Response:
 Status-codes:
 > 200 |  401 | 403 | 404
 
+### GET /v1/ctc/search/{needle}/{offset}/{limit}/
+Pesquisa ctc pelo pf_id ou numero da ctc
+
+> Quando needle for informado com o valor all, retornar todas as ctcs
+
+ - Verificar se o usuário possui permissão para acessar este recurso, senão retornar status-code 401
+ - Verificar se já existe um documento de ctc ativo de acordo com o needle informado, caso não exista, retornar status-code 404
+ - Retornar conforme o exemplo
+
+Header:
+> Authorization: Bearer {JWT}
+
+Body:
+{empty}
+
+Response:
+```Javascript
+{
+  "success": true,
+  "data": {
+    "ProcessoAPI": {
+      "ctcs": [
+	    {
+	      "ctc_id": "{snow-flake-id}",
+	      "pf_id": "{snow-flake-id}",
+	      "servidor_id": "{snow-flake-id}",
+	      "numero": "001/2020",
+	      "auth_key": "{6-byte-hex}",
+	      "destinatario": "IPREV",
+	      "fonte_informacao": "SECRETARIA MUNICIPAL DE ADMINISTRAÇÃO",
+	      "depto_responsavel": "DEPARTAMENTO DE RECURSOS HUMANOS",
+	      "depto_nome_responsavel": "(CARIMBO E ASSINATURA)",
+	      "orgao_responsavel": "SECRETARIA DE ADMINISTRAÇÃO",
+	      "orgao_nome_responsavel": "(CARIMBO E ASSINATURA)",
+	      "ug_nome_responsavel": "ANTONIO CONSELHEIRO",
+	      "obs": "SEM VALOR LEGAL",
+	      "url_pdf": "https://sa-east-1.amazonaws.com/",
+	      "periodos": [
+	        {
+	          "pf_ctc_contr_hist_id": "{snowflake-id}",
+	          "inicio": "YYYY-MM-DD",
+	          "fim": "YYYY-MM-DD"
+	        }
+	      ],
+	      "periodos_deducao": [
+	        {
+	          "inicio": "YYYY-MM-DD",
+	          "fim": "YYYY-MM-DD",
+	          "tempo_dias": 10,
+	          "ocorrencia": ""
+	        }
+	      ],
+	      "periodos_deducao_justificativa": [
+	        {
+	          "inicio": "YYYY-MM-DD",
+	          "fim": "YYYY-MM-DD",
+	          "tempo_dias": 10,
+	          "ocorrencia": ""
+	        }
+	      ],
+	      "periodos_especiais": [
+	        {
+	          "inicio": "YYYY-MM-DD",
+	          "fim": "YYYY-MM-DD",
+	          "tipo": "PCD_GRAVE"
+	        }
+	      ],
+	      "uupfid": "66eda041f016cc30f4987170ff0f9d",
+	      "data_hora": "2018-03-30T00:00:00.000Z"
+	    }
+      ],
+    "total": 10,
+    "next": false
+    }
+  }
+}
+```
+Status-codes:
+> 200 |  401 | 403 | 404
+
 ### DELETE /v1/ctc/{ctc_id}/
 Desativa um registro de ctc
 
