@@ -112,7 +112,7 @@ Response:
 {
   "success": true,
   "data": {
-    "ProcessoAPI": {
+    "ProcessosAPI": {
       "ctc_id": "{snow-flake-id}",
       "pf_id": "{snow-flake-id}",
       "servidor_id": "{snow-flake-id}",
@@ -188,7 +188,7 @@ Response:
 {
   "success": true,
   "data": {
-    "ProcessoAPI": {
+    "ProcessosAPI": {
       "ctcs": [
 	    {
 	      "ctc_id": "{snow-flake-id}",
