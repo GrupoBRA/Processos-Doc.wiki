@@ -248,6 +248,73 @@ Response:
 Status-codes:
 > 200 |  401 | 403 | 404
 
+### GET /v1/ctc/validate/{auth_key}/
+Retorna os dados da ctc passando a auth_key, usado para validação externa
+
+ - Verificar se já existe um documento de ctc ativo com a auth_key informada, caso não exista, retornar status-code 404
+ - Retornar conforme o exemplo
+
+Header:
+> Authorization: Bearer {JWT} // app token
+
+Body:
+{empty}
+
+Response:
+```Javascript
+{
+  "success": true,
+  "data": {
+    "ProcessoAPI": {
+	    {
+	      "ctc_id": "{snow-flake-id}",
+	      "pf_id": "{snow-flake-id}",
+	      "servidor_id": "{snow-flake-id}",
+	      "numero": "001/2020",
+	      "auth_key": "{6-byte-hex}",
+	      "destinatario": "IPREV",
+	      "obs": "SEM VALOR LEGAL",
+	      "url_pdf": "https://sa-east-1.amazonaws.com/",
+	      "periodos": [
+	        {
+	          "pf_ctc_contr_hist_id": "{snowflake-id}",
+	          "inicio": "YYYY-MM-DD",
+	          "fim": "YYYY-MM-DD"
+	        }
+	      ],
+	      "periodos_deducao": [
+	        {
+	          "inicio": "YYYY-MM-DD",
+	          "fim": "YYYY-MM-DD",
+	          "tempo_dias": 10,
+	          "ocorrencia": ""
+	        }
+	      ],
+	      "periodos_deducao_justificativa": [
+	        {
+	          "inicio": "YYYY-MM-DD",
+	          "fim": "YYYY-MM-DD",
+	          "tempo_dias": 10,
+	          "ocorrencia": ""
+	        }
+	      ],
+	      "periodos_especiais": [
+	        {
+	          "inicio": "YYYY-MM-DD",
+	          "fim": "YYYY-MM-DD",
+	          "tipo": "PCD_GRAVE"
+	        }
+	      ],
+	      "uupfid": "66eda041f016cc30f4987170ff0f9d",
+	      "data_hora": "2018-03-30T00:00:00.000Z"
+	    }
+    }
+  }
+}
+```
+Status-codes:
+> 200 |  403 | 404
+
 ### DELETE /v1/ctc/{ctc_id}/
 Desativa um registro de ctc
 
