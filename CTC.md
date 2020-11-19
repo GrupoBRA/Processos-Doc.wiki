@@ -266,48 +266,46 @@ Response:
   "success": true,
   "data": {
     "ProcessoAPI": {
-	    {
-	      "ctc_id": "{snow-flake-id}",
-	      "pf_id": "{snow-flake-id}",
-	      "servidor_id": "{snow-flake-id}",
-	      "numero": "001/2020",
-	      "auth_key": "{6-byte-hex}",
-	      "destinatario": "IPREV",
-	      "obs": "SEM VALOR LEGAL",
-	      "url_pdf": "https://sa-east-1.amazonaws.com/",
-	      "periodos": [
-	        {
-	          "pf_ctc_contr_hist_id": "{snowflake-id}",
-	          "inicio": "YYYY-MM-DD",
-	          "fim": "YYYY-MM-DD"
-	        }
-	      ],
-	      "periodos_deducao": [
-	        {
-	          "inicio": "YYYY-MM-DD",
-	          "fim": "YYYY-MM-DD",
-	          "tempo_dias": 10,
-	          "ocorrencia": ""
-	        }
-	      ],
-	      "periodos_deducao_justificativa": [
-	        {
-	          "inicio": "YYYY-MM-DD",
-	          "fim": "YYYY-MM-DD",
-	          "tempo_dias": 10,
-	          "ocorrencia": ""
-	        }
-	      ],
-	      "periodos_especiais": [
-	        {
-	          "inicio": "YYYY-MM-DD",
-	          "fim": "YYYY-MM-DD",
-	          "tipo": "PCD_GRAVE"
-	        }
-	      ],
-	      "uupfid": "66eda041f016cc30f4987170ff0f9d",
-	      "data_hora": "2018-03-30T00:00:00.000Z"
-	    }
+      "ctc_id": "{snow-flake-id}",
+      "pf_id": "{snow-flake-id}",
+      "servidor_id": "{snow-flake-id}",
+      "numero": "001/2020",
+      "auth_key": "{6-byte-hex}",
+      "destinatario": "IPREV",
+      "obs": "SEM VALOR LEGAL",
+      "url_pdf": "https://sa-east-1.amazonaws.com/",
+      "periodos": [
+        {
+          "pf_ctc_contr_hist_id": "{snowflake-id}",
+          "inicio": "YYYY-MM-DD",
+          "fim": "YYYY-MM-DD"
+        }
+      ],
+      "periodos_deducao": [
+        {
+          "inicio": "YYYY-MM-DD",
+          "fim": "YYYY-MM-DD",
+          "tempo_dias": 10,
+          "ocorrencia": ""
+        }
+      ],
+      "periodos_deducao_justificativa": [
+        {
+          "inicio": "YYYY-MM-DD",
+          "fim": "YYYY-MM-DD",
+          "tempo_dias": 10,
+          "ocorrencia": ""
+        }
+      ],
+      "periodos_especiais": [
+        {
+          "inicio": "YYYY-MM-DD",
+          "fim": "YYYY-MM-DD",
+          "tipo": "PCD_GRAVE"
+        }
+      ],
+      "uupfid": "66eda041f016cc30f4987170ff0f9d",
+      "data_hora": "2018-03-30T00:00:00.000Z"
     }
   }
 }
