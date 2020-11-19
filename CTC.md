@@ -265,7 +265,7 @@ Response:
 {
   "success": true,
   "data": {
-    "ProcessoAPI": {
+    "ProcessosAPI": {
       "ctc_id": "{snow-flake-id}",
       "pf_id": "{snow-flake-id}",
       "servidor_id": "{snow-flake-id}",
