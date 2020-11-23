@@ -21,6 +21,8 @@ Lista todas as variáveis disponíveis para utilização nos templates de docume
 - NUMERO_OFICIO
 - DATA_OFICIO
 - DATA_OFICIO_EXTENSO
+- CID: "B260" - Número do cid
+- CID_DESCRICAO: "Orquite por caxumba [parotidite epidêmica]" - Descricao da cid
 
 ### Dados do benefício
 
