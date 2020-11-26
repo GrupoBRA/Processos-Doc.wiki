@@ -766,6 +766,240 @@ Resposta:
 
 > 200 | 401 | 403 | 404 | 405 | 406 | 409
 
+# META DADOS DA ENTIDADE
+
+
+
+### POST /v1/setting/entity/meta-data/
+
+Inserir/atualiza os meta dados da entidade
+
+1. Verificar se existe na collection "entity" um documento com as chaves "oid" e "oeid" equivalentes às presentes no token do usuário.
+
+    * _Caso não exista, retornar status code 404;_
+
+2. Atualizar o documento da entidade, conforme os campos do payload.
+
+Header:
+> Authorizarion: Bearer {JWT}
+
+Body:
+```Javascript
+{
+  "sigla": "PREV",
+  "razao": "INSTITUTO DE PREVIDÊNCIA",
+  "cnpj": "12345678900000"
+}
+```
+
+Resposta:
+
+> 201 | 400 | 404 | 406 
+
+
+### GET /v1/setting/entity/meta-data/
+
+Lista os meta dados da entidade, não retorna admins e acesso de usuários
+
+1. Verificar se existe na collection "entity" um documento com as chaves "oid" e "oeid" equivalentes às presentes no token do usuário;
+  
+    * _Não existindo, retornar status code 404;_
+
+2. Listar os dados do documento localizado no passo 1 conforme o exemplo abaixo. 
+
+Header:
+> Authorizarion: Bearer {JWT}
+ 
+Resposta:
+
+```Javascript
+{
+  "success": true,
+  "data": {
+    "ProcessosAPI": {
+      "created": {
+        "uupfid": "66eda041f016cc30f4987170ff0f9d",
+        "data_hora": "2018-03-30T00:00:00.000Z"
+      },
+      "meta":{
+        "sigla": "PREV",
+        "razao": "INSTITUTO DE PREVIDÊNCIA",
+        "cnpj": "12345678900000",
+        "uupfid": "{snow-flake-id}",
+        "data_hora": "2018-03-30T00:00:00.000Z"
+      },
+      "gestores": [
+        {
+          "id": "{snow-flake-id}",
+          "pf_id": "{snow-flake-id}",
+          "cargo": "Diretor(a) Presidente",
+          "active": true,
+          "uupfid": "66eda041f016cc30f4987170ff0f9d",
+          "data_hora": "2018-03-30T00:00:00.000Z"
+        }
+      ],
+      "logomarca": {
+        "file_id": "01aba96c158400adf71a72b5c9c705.jpg",
+        "url": "https://storage-alpha.onyxerp.com.br/01aba96c158400adf71a72b5c9c705.jpg",
+        "uupfid": "66eda041f016cc30f4987170ff0f9d",
+        "data_hora": "2018-03-30T00:00:00.000Z"
+      }
+    }
+  }
+}
+```
+> 200 | 404
+
+
+## Gestores que respondem pela Entidade
+
+### POST /v1/setting/entity/gestores/
+
+Adiciona um novo gestor responsável pela Entidade
+
+1. Verificar se existe na collection "entity" um documento com as chaves "oid" e "oeid" equivalentes às presentes no token do usuário;
+
+   * _Não existindo, retornar status code 404;_
+  
+2. Verificar no documento localizado no passo 1, se o uupfid do token do usuário está no array "admin" e com status ativo;
+
+   * _Caso contrário, retornar status code 401;_
+
+4. Inserir no array "gestores" um novo objeto com os dados informados.
+
+Header:
+> Authorizarion: Bearer {JWT}
+
+> Content-Checksum: {SHA1-Payload}
+
+Validação do body:
+
+  * Nenhum dos campos pode ser vazio;
+  * O valor para o campo pf_id deve ser do tipo string;
+  * O valor para o campo "cargo" deve conter apenas letras e/ou números;
+ 
+Caso alguma dessas condições não sejam satisfeitas, retornar status code 406;
+
+Body:
+```Javascript
+{
+  "pf_id": "{snowflake_id}",
+  "cargo": "Diretor(a) Presidente"
+}
+```
+
+Resposta:
+
+> 201 | 401 | 403 | 404 | 406 |
+
+### PUT /v1/setting/entity/gestores/{gestor_id}/
+
+Altera o nome, cargo e/ou a vigência de um gestor responsável pela Entidade
+
+1. Verificar se existe na collection "entity" um documento com as chaves "oid" e "oeid" equivalentes às presentes no token do usuário;
+
+   * _Não existindo, retornar status code 404;_
+  
+2. Verificar no documento localizado no passo 1, se o uupfid do token do usuário está no array "admin" e com status ativo;
+
+   * _Caso contrário, retornar status code 401;_
+
+3. Verificar no documento localizado no passo 1, se para o "gestor_id" informada na url existe um objeto no array "gestores";
+
+   * _Caso não exista, retornar status code 405;_
+
+3. Atualizar o objeto no array "gestores" correspondente à "gestor_id" informada na url com as informações recebidas no payload.
+
+Header:
+> Authorizarion: Bearer {JWT}
+
+> Content-Checksum: {SHA1-Payload}
+
+Validação do body:
+
+  * Todos os campos são opcionais, porém ao menos 1 deve ser informado;
+  * O valor para o campo pf_id deve ser do tipo string;
+  * O valor para o campo "cargo" deve conter apenas letras e/ou números;
+  * O valor para o campo "avtive" deve ser do tipo boolean;
+
+Caso alguma dessas condições não sejam satisfeitas, retornar status code 406;
+
+Body:
+```Javascript
+{
+  "pf_id": "{snowflake_id}",
+  "cargo": "Diretor(a) Presidente",
+  "active": false
+}
+```
+
+Resposta:
+
+> 200 | 401 | 403 | 404 | 405 | 406 |
+
+### DEL /v1/setting/entity/gestores/{gestor_id}/
+
+Remove um gestor da lista de gestores responsáveis pela Entidade
+
+1. Verificar se existe na collection "entity" um documento com as chaves "oid" e "oeid" equivalentes às presentes no token do usuário;
+
+   * _Não existindo, retornar status code 404;_
+  
+2. Verificar no documento localizado no passo 1, se o uupfid do token do usuário está no array "admin" e com status ativo;
+
+   * _Caso contrário, retornar status code 401;_
+
+3. Verificar no documento localizado no passo 1, se para o "gestor_id" informada na url existe um objeto no array "gestores";
+
+   * _Caso não exista, retornar status code 405;_
+
+4. Remover do array de gestores o array informando na url
+
+
+Resposta:
+
+> 204 | 401 | 403 | 404 | 405
+***
+
+## Logomarca da Entidade
+
+### POST /v1/setting/entity/logomarca/
+
+Adiciona uma nova logomarca para a Entidade
+
+1. Verificar se existe na collection "entity" um documento com as chaves "oid" e "oeid" equivalentes às presentes no token do usuário;
+
+   * _Não existindo, retornar status code 404;_
+
+2. Verificar no documento localizado no passo 1, se o uupfid do token do usuário está no array "admin" e com status ativo;
+
+    * _Caso contrário, retornar status code 401;_
+
+3. Inserir no array "logomarca" um novo objeto para o "file_id" informado.
+
+Header:
+> Authorizarion: Bearer {JWT}
+
+> Content-Checksum: {SHA1-Payload}
+
+Validação do body:
+
+  * Nenhum dos campos pode ser vazio;
+  * O valor para o campo "file_id" e deve ser obtido através do upload de uma imagem para o [end-point](https://github.com/GrupoBRA/StorageAPI-Doc/wiki/Manipulando-documentos#post-v2uploadref_id) na StorageAPI;
+
+Caso alguma dessas condições não sejam satisfeitas, retornar status code 406;
+
+Body:
+```Javascript
+{
+  "file_id": "01aba96c158400adf71a72b5c9c705.jpg"
+}
+```
+
+Resposta:
+
+> 201 | 401 | 403 | 404 | 406
+
 ***
 
 ## Legislação da entidade
