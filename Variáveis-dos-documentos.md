@@ -49,6 +49,7 @@ Lista todas as variáveis disponíveis para utilização nos templates de docume
 ### Dados pessoais do interessado
 
 - INTERESSADO_NOME
+- INTERESSADO_NOME_PENSIONISTAS
 - INTERESSADO_CPF
 - INTERESSADO_NOME_SOCIAL
 - INTERESSADO_NASCIMENTO
