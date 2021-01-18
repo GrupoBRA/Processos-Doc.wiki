@@ -1,7 +1,46 @@
 # Todas as regras para um servidor
 
 # POST /v1/simulador/
-(A desenvolver)
+Simula todas as regras para um determinado servidor
+
+- Verificar se o usuário possui permissão para acessar este recurs, senão retornar status-code 401
+- Executar a simulação e retornar o resultado conforme o exemplo:
+
+
+Body:
+```Javascript
+{
+  "pf_id": "{snowflake-id}",
+  "servidor_id": "{snowflake-id}",
+  "data_simulacao": "YYYY-MM-DD"
+}
+```
+
+Resposta:
+```Javascript
+{
+  "success": true,
+  "data": {
+    "ProcessosAPI": [
+      {
+        "beneficio_id": "{snowflake-id}",
+        "nome_beneficio": "Aposentadoria Compulsória",
+        "texto_legal": "",
+        "classe_beneficio": "Art. 40, § 1º, inciso II da Constituição Federal, de 05/10/1988",
+        "simulacao": {
+          "resultado": false,
+          "data_previsao": "2056-02-05",  //Null quando inelegível
+          "data_transicao": "2003-12-31",
+          "exclusiva_magisterio": false,
+          "invalidez": false,
+          "proventos": "I|P|V"  //Integrais|Proporcionais|Variáveis
+        }
+      }
+    ]
+  }
+}
+```
+> 200 | 403 | 400 | 406 
 
 # Regra específica para um servidor
 
