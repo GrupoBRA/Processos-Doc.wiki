@@ -4,6 +4,7 @@
 Simula todas as regras para um determinado servidor
 
 - Verificar se o usuário possui permissão para acessar este recurs, senão retornar status-code 401
+- A combinação pf_id + servidor_id deve ser válida e ambos devem estar vinculados a entidade do usuário ou retornar status-code 404.
 - Executar a simulação e retornar o resultado conforme o exemplo:
 
 
@@ -42,8 +43,49 @@ Resposta:
 ```
 > 200 | 403 | 400 | 406 
 
-# Regra específica para um servidor
+### POST /v1/simulador/print/
 
+Imprime os relatórios de simulação de uma determinada regra para um determinado servidor.
+
+- Verificar se o usuário possui permissão para acessar este recurs, senão retornar status-code 401
+- A combinação pf_id + servidor_id deve ser válida e ambos devem estar vinculados a entidade do usuário ou retornar status-code 404.
+- O beneficio_id informado deve ser válido e estar vinculado à entidade do usuário ou retornar status-code 405
+- O CID, quando presente deve estar presente em [CidModel]() ou retonar status-code 412.
+- Executar a simulação, gerar o relatório em arquivo temporário e retornar o resultado conforme o exemplo:
+
+
+Body:
+```Javascript
+{
+  "beneficio_id": "{snowflake-id}",
+  "doc-type": "S|P",  //Simulação de aplicabilidade ou Proventos
+  "pf_id": "{snowflake-id}",
+  "servidor_id": "{snowflake-id}",
+  "data_simulacao": "YYYY-MM-DD",
+  "cid": null
+}
+```
+
+Validação do body:
+   * O *doc-type* do tipo S não é aplicável a benefícios de classe(classe_beneficio) "I", "P" e "PT".
+   * Para os benefícios de classe(classe_beneficio) "I" o campo *cid* é obrigatório.
+Caso alguma dessas condições não sejam satisfeitas, retornar status code 406;
+
+Resposta:
+```Javascript
+{
+  "success": true,
+  "data": {
+    "ProcessosAPI": {
+      "relatorio_pdf": "{url_donwload}"
+    }
+  }
+}
+```
+> 200 | 403 | 400 | 404 | 406 
+
+
+# Regra específica para um servidor
 
 ### POST /v1/simulador/{beneficio_id}/
 
