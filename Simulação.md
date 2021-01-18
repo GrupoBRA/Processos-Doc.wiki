@@ -6,7 +6,7 @@ Simula todas as regras para um determinado servidor
 
 - Verificar se o usuário possui permissão para acessar este recurs, senão retornar status-code 401
 - A combinação pf_id + servidor_id deve ser válida e ambos devem estar vinculados a entidade do usuário ou retornar status-code 404.
-- Somente os benefícios de classe(classe_beneficio) "C, T, R, PP" devem ser  simulados de fato, os demais devem ser apenas listados com todos os campos do objeto "simulacao" com valor *false* ou *null* para exibição.
+- Somente os benefícios de classe(classe_beneficio) "C, T, R, PP" devem ser  simulados de fato, os demais devem ser apenas listados com todos um objeto vazio({}) no campo "simulacao" para exibição.
 - Ao simular, os benefícios que possuem o requerimento "exclusiva_professor" só podem ser incluídos na simulação e no retorno se o servidor for titular de cargo compatível.
 - Executar a simulação e retornar o resultado conforme o exemplo:
 
