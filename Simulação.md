@@ -53,7 +53,7 @@ Imprime os relatórios de simulação de uma determinada regra para um determina
 - Verificar se o usuário possui permissão para acessar este recurs, senão retornar status-code 401
 - A combinação pf_id + servidor_id deve ser válida e ambos devem estar vinculados a entidade do usuário ou retornar status-code 404.
 - O beneficio_id informado deve ser válido e estar vinculado à entidade do usuário ou retornar status-code 405
-- O CID, quando presente deve estar presente em [CidModel]() ou retonar status-code 412.
+- O CID, quando presente deve estar presente em [CidModel](https://github.com/GrupoBRA/Processos-Doc/wiki/CidModel) ou retonar status-code 412.
 - Executar a simulação, gerar o relatório em arquivo temporário e retornar o resultado conforme o exemplo:
 
 
