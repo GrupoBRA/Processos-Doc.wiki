@@ -1,10 +1,13 @@
 # Todas as regras para um servidor
 
+
 # POST /v1/simulador/
 Simula todas as regras para um determinado servidor
 
 - Verificar se o usuário possui permissão para acessar este recurs, senão retornar status-code 401
 - A combinação pf_id + servidor_id deve ser válida e ambos devem estar vinculados a entidade do usuário ou retornar status-code 404.
+- Somente os benefícios de classe(classe_beneficio) "C, T, R, PP" devem ser  simulados de fato, os demais devem ser apenas listados com todos os campos do objeto "simulacao" com valor *false* ou *null* para exibição.
+- Ao simular, os benefícios que possuem o requerimento "exclusiva_professor" só podem ser incluídos na simulação e no retorno se o servidor for titular de cargo compatível.
 - Executar a simulação e retornar o resultado conforme o exemplo:
 
 
@@ -26,12 +29,12 @@ Resposta:
       {
         "beneficio_id": "{snowflake-id}",
         "nome_beneficio": "Aposentadoria Compulsória",
-        "texto_legal": "",
-        "classe_beneficio": "Art. 40, § 1º, inciso II da Constituição Federal, de 05/10/1988",
+        "texto_legal": "Art. 40, § 1º, inciso II da Constituição Federal, de 05/10/1988",
+        "classe_beneficio": "C",
         "simulacao": {
           "resultado": false,
           "data_previsao": "2056-02-05",  //Null quando inelegível
-          "data_transicao": "2003-12-31",
+          "data_transicao": null,
           "exclusiva_magisterio": false,
           "invalidez": false,
           "proventos": "I|P|V"  //Integrais|Proporcionais|Variáveis
