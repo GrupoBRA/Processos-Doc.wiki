@@ -32,6 +32,7 @@ Resposta:
         "texto_legal": "Art. 40, § 1º, inciso II da Constituição Federal, de 05/10/1988",
         "classe_beneficio": "C",
         "simulacao": {
+          "elegivel": true,
           "resultado": false,
           "data_previsao": "2056-02-05",  //Null quando inelegível
           "data_transicao": null,
