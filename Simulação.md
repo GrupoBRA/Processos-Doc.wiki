@@ -36,7 +36,6 @@ Resposta:
           "data_previsao": "2056-02-05",  //Null quando inelegível
           "data_transicao": null,
           "exclusiva_magisterio": false,
-          "invalidez": false,
           "proventos": "I|P|V"  //Integrais|Proporcionais|Variáveis
         }
       }
