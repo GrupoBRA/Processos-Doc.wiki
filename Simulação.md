@@ -37,7 +37,7 @@ Resposta:
           "data_previsao": "2056-02-05",  // Null quando inelegível
           "data_transicao": null,
           "exclusiva_magisterio": false,
-          "proventos": 1100.00  // Null quando a simulação de proventos estiver indisponívei
+          "proventos": 1100.00  // Null quando a simulação de proventos estiver indisponível
         }
       }
     ]
