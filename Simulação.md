@@ -34,10 +34,10 @@ Resposta:
         "simulacao": {
           "elegivel": true,
           "resultado": false,
-          "data_previsao": "2056-02-05",  //Null quando inelegível
+          "data_previsao": "2056-02-05",  // Null quando inelegível
           "data_transicao": null,
           "exclusiva_magisterio": false,
-          "proventos": "I|P|V"  //Integrais|Proporcionais|Variáveis
+          "proventos": 1100.00  // Null quando a simulação de proventos estiver indisponívei
         }
       }
     ]
