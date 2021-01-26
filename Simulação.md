@@ -61,7 +61,7 @@ Body:
 ```Javascript
 {
   "beneficio_id": "{snowflake-id}",
-  "doc-type": "S|P",  //Simulação de aplicabilidade ou Proventos
+  "doc_type": "S|P",  //Simulação de aplicabilidade ou Proventos
   "pf_id": "{snowflake-id}",
   "servidor_id": "{snowflake-id}",
   "data_simulacao": "YYYY-MM-DD",
