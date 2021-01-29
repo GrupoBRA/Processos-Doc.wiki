@@ -70,12 +70,14 @@ Body:
   "pensionistas": [
     {
       "idade": 10,
-      "parentesco": "{hash}", // [Hashes aqui](https://github.com/GrupoBRA/SocialAPI-v2-Doc/wiki/Composi%C3%A7%C3%A3o-familiar#hashes-de-meta-dados)
+      "parentesco": "{hash}",
       "pcd": false, // Pessoa com deficiência
     {
   ]
 }
 ```
+
+[Hashes aqui](https://github.com/GrupoBRA/SocialAPI-v2-Doc/wiki/Composi%C3%A7%C3%A3o-familiar#hashes-de-meta-dados)
 
 Validação do body:
    * O *doc-type* do tipo S não é aplicável a benefícios de classe(classe_beneficio) "I", "P" e "PT".
