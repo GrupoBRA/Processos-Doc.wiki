@@ -65,6 +65,7 @@ Body:
   "pf_id": "{snowflake-id}",
   "servidor_id": "{snowflake-id}",
   "data_simulacao": "YYYY-MM-DD",
+  "tipo": "aposentadoria|pensao"
   "cid": null,
   "incapacidade_em_atividade": "",
   "pensionistas": [
