@@ -70,7 +70,7 @@ Body:
   "pensionistas": [
     {
       "idade": 10,
-      "parentesco": "{hash}", // Hashes aqui: https://github.com/GrupoBRA/SocialAPI-v2-Doc/wiki/Composi%C3%A7%C3%A3o-familiar#hashes-de-meta-dados
+      "parentesco": "{hash}", // [Hashes aqui](https://github.com/GrupoBRA/SocialAPI-v2-Doc/wiki/Composi%C3%A7%C3%A3o-familiar#hashes-de-meta-dados)
       "pcd": false, // Pessoa com deficiência
     {
   ]
