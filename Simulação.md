@@ -1,7 +1,7 @@
 # Todas as regras para um servidor
 
 
-# POST /v1/simulador/
+## POST /v1/simulador/
 Simula todas as regras para um determinado servidor
 
 - Verificar se o usuário possui permissão para acessar este recurs, senão retornar status-code 401
@@ -46,7 +46,7 @@ Resposta:
 ```
 > 200 | 403 | 400 | 406 
 
-### POST /v1/simulador/print/
+## POST /v1/simulador/print/
 
 Imprime os relatórios de simulação de uma determinada regra para um determinado servidor.
 
@@ -101,7 +101,7 @@ Resposta:
 
 # Regra específica para um servidor
 
-### POST /v1/simulador/{beneficio_id}/
+## POST /v1/simulador/{beneficio_id}/
 
 Simula a possibilidade de um servidor abrir um processo de concessão de um determinado benefício
 
