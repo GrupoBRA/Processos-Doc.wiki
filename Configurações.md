@@ -474,7 +474,16 @@ Resposta:
           "uupfid": "66eda041f016cc30f4987170ff0f9d",
           "data_hora": "2018-03-30T00:00:00.000Z"
         }
-      ]
+      ],
+      "params": {
+        "idade_limite_pensao": 21,
+        "compulsoria_flexivel": false,
+        "ingresso_servico_publico_flexivel": true, 
+        "pensao_rateio_percentual": { 
+          "conjuge_companheiro": 50.00,
+          "filhos": 50.00
+        }
+      }
     }
   }
 }
