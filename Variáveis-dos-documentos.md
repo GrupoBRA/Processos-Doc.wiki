@@ -69,6 +69,9 @@ Lista todas as variáveis disponíveis para utilização nos templates de docume
 - INTERESSADO_TITULO_ELEITOR
 - INTERESSADO_PPN
 - INTERESSADO_ENDERECO: RUA DO OITI, 531(S/N, caso não informado), CENTRO, PORTO CALVO/AL
+- PENSIONISTAS_DADOS:
+<img width="736" alt="Screen Shot 2020-10-19 at 21 04 32" src="https://user-images.githubusercontent.com/6662338/96524474-c3ffc380-124e-11eb-9c73-8df59b830230.png">
+
 
 ### Dados funcionais do interessado
 
