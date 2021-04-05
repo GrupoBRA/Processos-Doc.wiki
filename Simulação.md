@@ -89,7 +89,7 @@ Resposta:
   }
 }
 ```
-> 200 | 403 | 400 | 406 
+> 200 | 403 | 400 | 401 | 406 
 
 ## POST /v1/simulador/print/
 
@@ -193,7 +193,7 @@ Resposta:
   }
 }
 ```
-> 200 | 403 | 400 | 404 | 406 
+> 200 | 403 | 400 | 401 | 404 | 405 | 406 | 412
 
 # Regra específica para um servidor
 
