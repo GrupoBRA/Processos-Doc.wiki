@@ -91,7 +91,7 @@ Lista todas as variáveis disponíveis para utilização nos templates de docume
 - EFETIVO MAGISTÉRIO
 
 
-### Dados do requerente do Processo
+### Dados do requerente do Processo*
 
 - REQUERENTE_NOME
 - REQUERENTE_NOME_SOCIAL
