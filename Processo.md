@@ -18,6 +18,7 @@ Body:
   "pf_id": "{snowflake_id}", // string(30)
   "servidor_id": "{snowflake_id}" // string(30)
   "pensionistas": [], // Lista de pf_ids dos pensionistas requerentes
+  "requerente": "", // pf_id do requrente do processo, utilizado nos processos de pensão
   "tipo_processo": "aposentadoria", // string(30)
   "beneficio_id": "{snowflake_id}", // string(30) BeneficioModel
   "numero": "930/2020", // string(30) Não pode estar em uso por outro processo com status diferente de DESATIVADO
