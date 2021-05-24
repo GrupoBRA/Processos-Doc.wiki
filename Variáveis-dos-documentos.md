@@ -71,6 +71,9 @@ Lista todas as variáveis disponíveis para utilização nos templates de docume
 - INTERESSADO_ENDERECO: RUA DO OITI, 531(S/N, caso não informado), CEP 53040-140('Não informado', caso não exista), CENTRO, PORTO CALVO/AL
 - PENSIONISTAS_DADOS:
 <img width="736" alt="Screen Shot 2020-10-19 at 21 04 32" src="https://user-images.githubusercontent.com/6662338/96524474-c3ffc380-124e-11eb-9c73-8df59b830230.png">
+- PENSIONISTAS_NOME_CONJUGE
+- PENSIONISTAS_NOME_{N}
+
 
 
 ### Dados funcionais do interessado
@@ -86,6 +89,22 @@ Lista todas as variáveis disponíveis para utilização nos templates de docume
 - EXPOSTO AGENTES NOCIVOS
 - DATA EXPOSTO AGENTES NOCIVOS
 - EFETIVO MAGISTÉRIO
+
+
+### Dados do requerente do Processo
+
+- REQUERENTE_NOME
+- REQUERENTE_NOME_SOCIAL
+- REQUERENTE_RG
+- REQUERENTE_CPF
+- REQUERENTE_ENDERECO
+- REQUERENTE_NASCIMENTO
+- REQUERENTE_ESTADO_CIVIL
+- REQUERENTE_NATURALIDADE
+- REQUERENTE_NACIONALIDADE
+- REQUERENTE_RG
+- REQUERENTE_TITULO_ELEITOR
+- REQUERENTE_PPN
 
 
 (*) A SER IMPLEMENTADO
