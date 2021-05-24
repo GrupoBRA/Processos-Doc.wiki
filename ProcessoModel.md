@@ -11,6 +11,7 @@ Collection a ser utilizada para armazenar todos os dados acerca de um processo e
   "interessado": {
     "pf_id": "{snowflake_id}",
     "servidor_id": "{snowflake_id}",
+    "requerente": "{pf_id}",
     "pensionistas": [
        {pf_id},
        {pf_id}
