@@ -205,11 +205,11 @@ Resposta:
 > 200 | 401 | 403 | 404 | 406
 
 ### POST /v1/configuracoes/template/clone/
-Clona um ou mais de template do OID default(Grupo BRA) e insere na entidade do usuário.
+Clona um ou mais registros de template do OID default(Grupo BRA) e insere na entidade do usuário.
 
 - Verificar se o usuário possui permissão para acessar este recurso, senão retornar status-code 401
-- Verificar se a beneficio_id informada no payload existe na entidade default(Grupo BRA) ou retornar status-code 404
-- Verificar se ja existe um benefício com o mesmo título(case-sensitive) para entidade do usuário, caso exista, retornar status-code 409
+- Verificar se a template_id informada no payload existe na entidade default(Grupo BRA) ou retornar status-code 404
+- Verificar se ja existe um template com o mesmo título(case-sensitive) para entidade do usuário, caso exista, retornar status-code 409
 - Validar o input ou retornar status-code 406
 - Clonar os registros dos {template_id} informados no payload para a entidade do usuário, copiando apenas o último objeto do array "revisões".
 
@@ -226,6 +226,7 @@ Body:
 ```
 
 Resposta:
+
 (empty)
 
 Satus-codes:
