@@ -77,6 +77,43 @@ Status-codes:
 ### GET /v1/configuracoes/template/default/search/{needle}/{offset}/{limit}/
 End-point similar a [este](https://github.com/GrupoBRA/Processos-Doc/wiki/Templates#get-v1configuracoestemplatesearchneedleoffsetlimit), porém, a pesquisa deve ser feita entre os documentos do OID default "Grupo BRA", com status "ATIVO".
 
+### POST /v1/configuracoes/template/clone/
+Clona um registro de template do OID default(Grupo BRA) e insere na entidade do usuário.
+
+- Verificar se o usuário possui permissão para acessar este recurso, senão retornar status-code 401
+- Verificar se todos os template_ids informados no payload já existem na entidade default(Grupo BRA) ou retornar status-code 404, inserindo os que ainda não constarem na entidade
+- Verificar se todos os templates já existem com o mesmo título(case-sensitive) para a entidade do usuário, caso sim, retornar status-code 409, inserindo os que não conflitarem
+- Validar o input ou retornar status-code 406
+- Clonar os registros dos {beneficio_ids} informados no payload para a entidade do usuário, copiando o ultimo registro de revisão e atualizando o uupfid e data_hora
+- Retorno conforme o exemplo
+
+Header: 
+> Authorizarion: Bearer {JWT}
+
+Body: 
+```Javascript
+{
+  "template_ids": ["{snow-flake-id}", "{snow-flake-id}"]
+}
+```
+
+Resposta:
+```Javascript
+{
+  "success": true,
+  "data": {
+    "ProcessosAPI": {
+      "template_ids": {
+        "old_template_id": "new_template_id",
+        "old_template_id": "new_template_id"
+      }
+    }
+  }
+}
+```
+Satus-codes:
+> 201 | 401 | 403 | 404 | 406 | 409
+
 
 ### GET /v1/configuracoes/template/{template_id}/
 Lista os dados de um template de documento específico
