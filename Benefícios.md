@@ -118,13 +118,13 @@ Status-codes:
 End-point similar a [este](https://github.com/GrupoBRA/Processos-Doc/wiki/Benef%C3%ADcios/_edit#get-v1configuracoesbeneficiosearchneedleoffsetlimit), porém, a pesquisa deve ser feita entre os documentos do OID default "Grupo BRA", com status "ATIVO".
 
 ### POST /v1/configuracoes/beneficio/clone/
-Clona um registro de benefício do OID default(Grupo BRA) e insere na entidade do usuário.
+Clona benefícios em massa do OID default(Grupo BRA) e insere na entidade do usuário.
 
 - Verificar se o usuário possui permissão para acessar este recurso, senão retornar status-code 401
-- Verificar se a beneficio_id informada no payload existe na entidade default(Grupo BRA) ou retornar status-code 404
-- Verificar se ja existe um benefício com o mesmo título(case-sensitive) para entidade do usuário, caso exista, retornar status-code 409
--   Validar o input ou retornar status-code 406
-- Clonar o registro do {beneficio_id} informado no payload para a entidade do usuário, copiando apenas os seguintes campos:
+- Verificar se todos os beneficio_ids informados no payload existem na entidade default(Grupo BRA) ou retornar status-code 404, inserindo os que não existirem
+- Verificar na entidade do usuário se já existe beneficio com o mesmo título(case-sensitive) para todos os beneficios informados, caso exista, retornar status-code 409, inserindo os beneficios que não conflitarem
+- Validar o input ou retornar status-code 406
+- Clonar o registro dos {beneficio_ids} informado no payload para a entidade do usuário, copiando apenas os seguintes campos:
    * "tipo_beneficio"
    * "nome_beneficio"
    * "texto_legal"
@@ -139,7 +139,7 @@ Header:
 Body: 
 ```Javascript
 {
-  "beneficio_id": "{snow-flake-id}"
+  "beneficio_ids": "{snow-flake-id}"
 }
 ```
 
@@ -149,13 +149,16 @@ Resposta:
   "success": true,
   "data": {
     "ProcessosAPI": {
-	    "beneficio_id": "{snow-flake-id}"
+       "beneficio_ids":{
+          "{old_beneficio_id}": "new_beneficio_id",
+          "{old_beneficio_id}": "new_beneficio_id"
+       }
     }
   }
 }
 ```
 Satus-codes:
-> 201 | 401 | 403 | 404 | 409
+> 201 | 401 | 403 | 404 | 406 | 409
 
 ### GET /v1/configuracoes/beneficio/{beneficio_id}/
 Lista os dados de um benefício específico
