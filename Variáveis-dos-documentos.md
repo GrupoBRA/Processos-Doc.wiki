@@ -89,6 +89,9 @@ Lista todas as variáveis disponíveis para utilização nos templates de docume
 - EXPOSTO AGENTES NOCIVOS
 - DATA EXPOSTO AGENTES NOCIVOS
 - EFETIVO MAGISTÉRIO
+- INTERESSADO_CLASSE
+- INTERESSADO_NIVEL
+- INTERESSADO_REFERENCIA
 
 
 ### Dados do requerente do Processo*
