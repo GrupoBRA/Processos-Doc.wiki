@@ -139,7 +139,10 @@ Header:
 Body: 
 ```Javascript
 {
-  "beneficio_ids": "{snow-flake-id}"
+  "beneficio_ids": [
+    "{snow-flake-id}",
+    //...
+  ]
 }
 ```
 
