@@ -272,7 +272,7 @@ Satus-codes:
 ### POST /v1/configuracoes/template/imprimir/
 Imprime um template de forma avulsa, utilizado para imprimir documentos no simulador
 
-- Verificar se os template_ids informados no payload existem em qualquer entidade ou retornar status-code 404, se pelo menos um template for encontrado retornar o pdf;
+- Verificar se existe algum template concatenando "doc_" com a flag informada no payload, pesquisando na entidade do usuário do token, caso não encontrado retornar status-code 404;
 - Validar o input ou retornar status-code 406
 
 Header:
@@ -281,9 +281,7 @@ Header:
 Body:
 ```Javascript
 {
-  "template_ids": [
-    "{snow-flake-id}"
-  ]
+  "template_flag": "obrigatorios"
 }
 ```
 
