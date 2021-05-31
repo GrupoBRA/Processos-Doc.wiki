@@ -281,6 +281,8 @@ Header:
 Body:
 ```Javascript
 {
+  "pf_id": "{snow_flake}",
+  "servidor_id": "{snow_flake}",
   "template_flag": "obrigatorios"
 }
 ```
