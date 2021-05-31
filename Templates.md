@@ -268,3 +268,39 @@ Resposta:
 
 Satus-codes:
 > 201 | 401 | 403 | 404 | 409
+
+### POST /v1/configuracoes/template/imprimir/
+Imprime um template de forma avulsa, utilizado para imprimir documentos no simulador
+
+- Verificar se os template_ids informados no payload existem em qualquer entidade ou retornar status-code 404, se pelo menos um template for encontrado retornar o pdf;
+- Validar o input ou retornar status-code 406
+
+Header:
+> Authorizarion: Bearer {JWT}
+
+Body:
+```Javascript
+{
+  "template_ids": [
+    "{snow-flake-id}"
+  ]
+}
+```
+
+Resposta:
+```Javascript
+{
+  "success": true,
+  "data": {
+    "ProcessosAPI": {
+      "url_pdf": "{url}"
+    }
+  }
+}
+```
+
+(empty)
+
+Satus-codes:
+> 200 | 401 | 403 | 404 | 406
+
