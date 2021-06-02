@@ -74,8 +74,6 @@ Lista todas as variáveis disponíveis para utilização nos templates de docume
 - PENSIONISTAS_NOME_CONJUGE
 - PENSIONISTAS_NOME_{N}
 
-
-
 ### Dados funcionais do interessado
 
 - INTERESSADO_CATEGORIA
@@ -94,7 +92,7 @@ Lista todas as variáveis disponíveis para utilização nos templates de docume
 - INTERESSADO_REFERENCIA
 
 
-### Dados do requerente do Processo*
+### Dados do requerente do Processo
 
 - REQUERENTE_NOME
 - REQUERENTE_NOME_SOCIAL
@@ -108,6 +106,10 @@ Lista todas as variáveis disponíveis para utilização nos templates de docume
 - REQUERENTE_RG
 - REQUERENTE_TITULO_ELEITOR
 - REQUERENTE_PPN
+
+### Dados gerais
+
+- DATA_HOJE: 01/01/2021
 
 
 (*) A SER IMPLEMENTADO
