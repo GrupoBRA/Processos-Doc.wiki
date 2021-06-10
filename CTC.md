@@ -37,6 +37,12 @@ Body:
       "fim": "YYYY-MM-DD",
       "tipo": "PCD_GRAVE" //PCD_GRAVE = Deficiencia Grave, PCD_MODERADA = Deficiencia Moderada, PCD_LEVE = Deficiencia Leve, PER = Periculosidade, INS = Insalubridade.
     }
+  ],
+  "periodos_compreendidos": [
+    {
+      "inicio": "YYYY-MM-DD",
+      "fim": "YYYY-MM-DD" 
+    }
   ]
 }
 ```
@@ -87,6 +93,12 @@ Body:
       "inicio": "YYYY-MM-DD",
       "fim": "YYYY-MM-DD",
       "tipo": "PCD_GRAVE"
+    }
+  ],
+  "periodos_compreendidos": [
+    {
+      "inicio": "YYYY-MM-DD",
+      "fim": "YYYY-MM-DD" 
     }
   ]
 }
@@ -155,6 +167,12 @@ Response:
           "inicio": "YYYY-MM-DD",
           "fim": "YYYY-MM-DD",
           "tipo": "PCD_GRAVE"
+        }
+      ],
+      "periodos_compreendidos": [
+        {
+          "inicio": "YYYY-MM-DD",
+          "fim": "YYYY-MM-DD" 
         }
       ],
       "uupfid": "66eda041f016cc30f4987170ff0f9d",
@@ -235,6 +253,12 @@ Response:
               "tipo": "PCD_GRAVE"
             }
           ],
+          "periodos_compreendidos": [
+             {
+               "inicio": "YYYY-MM-DD",
+               "fim": "YYYY-MM-DD" 
+             }
+          ],
           "uupfid": "66eda041f016cc30f4987170ff0f9d",
           "data_hora": "2018-03-30T00:00:00.000Z"
         }
@@ -302,6 +326,12 @@ Response:
           "inicio": "YYYY-MM-DD",
           "fim": "YYYY-MM-DD",
           "tipo": "PCD_GRAVE"
+        }
+      ],
+      "periodos_compreendidos": [
+        {
+          "inicio": "YYYY-MM-DD",
+          "fim": "YYYY-MM-DD" 
         }
       ],
       "uupfid": "66eda041f016cc30f4987170ff0f9d",
