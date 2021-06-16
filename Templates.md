@@ -1,4 +1,3 @@
-
 ### POST /v1/configuracoes/template/
 Cria um novo template de documento
 
