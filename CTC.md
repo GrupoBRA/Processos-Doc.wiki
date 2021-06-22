@@ -140,6 +140,7 @@ Response:
       "orgao_nome_responsavel": "(CARIMBO E ASSINATURA)",
       "ug_nome_responsavel": "ANTONIO CONSELHEIRO",
       "obs": "SEM VALOR LEGAL",
+      "data_emiessao_ctc": "2021-01-01", // ou null
       "url_pdf": "https://sa-east-1.amazonaws.com/",
       "periodos": [
         {
