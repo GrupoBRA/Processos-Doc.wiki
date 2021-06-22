@@ -157,4 +157,4 @@
  * [CTCModel](https://github.com/GrupoBRA/Processos-Doc/wiki/CTCModel)
  * [CidModel](https://github.com/GrupoBRA/Processos-Doc/wiki/CidModel)
 
-# [Parametrição de uma nova entidade](https://github.com/GrupoBRA/Processos-Doc/wiki/Parametriza%C3%A7%C3%A3o-de-uma-entidade)
+# [Parametrização de uma nova entidade](https://github.com/GrupoBRA/Processos-Doc/wiki/Parametriza%C3%A7%C3%A3o-de-uma-entidade)
