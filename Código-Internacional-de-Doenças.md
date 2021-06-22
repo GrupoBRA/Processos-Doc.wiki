@@ -46,7 +46,11 @@ Marca uma CID como integral
 
 3. Atualizar o documento encontrado, conforme o campo do payload.
 
-4.  Se a keyword "ALL" for informada no campo "integralidade_orgaos", então o array deve ser sobreescrito no documento, caso contrário, o oid informado deve ser adicionar no final do array.
+   * Se a keyword "ALL" for informada no campo "integralidade_orgaos", então o array deve ser sobreescrito no documento, caso contrário, o oid informado deve ser adicionar no final do array.
+   * Se o array for informado vazio, isto é, remover a integralidade desta CID, o comportamento deve ser o seguinte:
+     - Se o oid do token for diferente do Órgão Default e o valor atual neste documento for 'ALL', retornar status-code 405;
+     - Se o oid do token for do Órgão Default, o array deve ser sobreescrito no documento;
+     - Senão, apenas o OID igual ao do token deve ser removido do array, se este estiver presente;
 
 
 Header:
