@@ -23,7 +23,7 @@ Body:
   "orgao_nome_responsavel": "(CARIMBO E ASSINATURA)", // ou null
   "ug_nome_responsavel": "ANTONIO CONSELHEIRO", // ou null
   "obs": "SEM VALOR LEGAL", // ou null
-  "data_emiessao_ctc": "2021-01-01", // ou null(utilizar data atual neste caso)
+  "data_emissao_ctc": "2021-01-01", // ou null(utilizar data atual neste caso)
   "numero_processo_adm": "000/2020", // ou null
   "periodos_deducao_justificativa": [
     {
@@ -82,7 +82,7 @@ Body:
   "orgao_nome_responsavel": "(CARIMBO E ASSINATURA)",
   "ug_nome_responsavel": "ANTONIO CONSELHEIRO",
   "obs": "SEM VALOR LEGAL",
-  "data_emiessao_ctc": "2021-01-01", // ou null
+  "data_emissao_ctc": "2021-01-01", // ou null
   "numero_processo_adm": "000/2020", // ou null
   "periodos_deducao_justificativa": [
     {
@@ -142,7 +142,7 @@ Response:
       "orgao_nome_responsavel": "(CARIMBO E ASSINATURA)",
       "ug_nome_responsavel": "ANTONIO CONSELHEIRO",
       "obs": "SEM VALOR LEGAL",
-      "data_emiessao_ctc": "2021-01-01", // ou null
+      "data_emissao_ctc": "2021-01-01", // ou null
       "numero_processo_adm": "000/2020",
       "url_pdf": "https://sa-east-1.amazonaws.com/",
       "periodos": [
