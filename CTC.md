@@ -23,6 +23,7 @@ Body:
   "orgao_nome_responsavel": "(CARIMBO E ASSINATURA)", // ou null
   "ug_nome_responsavel": "ANTONIO CONSELHEIRO", // ou null
   "obs": "SEM VALOR LEGAL", // ou null
+  "data_emiessao_ctc": "2021-01-01", // ou null
   "periodos_deducao_justificativa": [
     {
       "inicio": "YYYY-MM-DD",
@@ -80,6 +81,7 @@ Body:
   "orgao_nome_responsavel": "(CARIMBO E ASSINATURA)",
   "ug_nome_responsavel": "ANTONIO CONSELHEIRO",
   "obs": "SEM VALOR LEGAL",
+  "data_emiessao_ctc": "2021-01-01", // ou null
   "periodos_deducao_justificativa": [
     {
       "inicio": "YYYY-MM-DD",
