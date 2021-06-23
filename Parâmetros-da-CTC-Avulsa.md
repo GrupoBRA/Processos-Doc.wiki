@@ -63,12 +63,6 @@ Header:
 
 > Content-Checksum: {SHA1-Payload}
 
-Validação do body:
-
-  * 'ctc_orgao_destinatario' e 'ctc_fonte_informacao' sempre devem ser informados;
-
-Caso alguma dessas condições não sejam satisfeitas, retornar status code 406;
-
 Body:
 ```Javascript
 {
