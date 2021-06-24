@@ -168,4 +168,5 @@
 
 # Workflow
 
- * [Workflow](https://github.com/GrupoBRA/Processos-Doc/wiki/WorkFlow-do-processo)
+ * [Workflow(Descrição)](https://github.com/GrupoBRA/Processos-Doc/wiki/WorkFlow-do-processo)
+ * [Workflow](https://github.com/GrupoBRA/Processos-Doc/wiki/WorkFlow)
