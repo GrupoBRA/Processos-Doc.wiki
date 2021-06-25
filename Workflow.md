@@ -44,7 +44,7 @@ Resposta:
 
 ## Params
 
-### GET /v1/setting/entity/params/
+### GET /v1/setting/entity/workflow/
 
 Lista as informações de um registro de workflow da Entidade
 
