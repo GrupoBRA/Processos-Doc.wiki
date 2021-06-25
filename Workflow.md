@@ -52,7 +52,7 @@ Lista as informações de um registro de workflow da Entidade
 
    * _Caso não exista, retornar status code 404;_
 
-2. Verificar se o usuário possui permissão para acesso a este recurso.
+2. Verificar se o usuário possui permissão de leitura de processo.
 
     * _Caso não possua, retornar status code 401;_
 
