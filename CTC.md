@@ -24,7 +24,7 @@ Body:
   "ug_nome_responsavel": "ANTONIO CONSELHEIRO", // ou null
   "obs": "SEM VALOR LEGAL", // ou null
   "data_emissao_ctc": "2021-01-01", // ou null(utilizar data atual neste caso)
-  "revisao_ctc": true, // ou null
+  "versao_ctc": "R|RV", // Reemissão|Revisão ou null
   "numero_processo_adm": "000/2020", // ou null
   "periodos_deducao_justificativa": [
     {
@@ -84,7 +84,7 @@ Body:
   "ug_nome_responsavel": "ANTONIO CONSELHEIRO",
   "obs": "SEM VALOR LEGAL",
   "data_emissao_ctc": "2021-01-01", // ou null
-  "revisao_ctc": true, // ou null
+  "versao_ctc": "R|RV", // Reemissão|Revisão ou null
   "numero_processo_adm": "000/2020", // ou null
   "periodos_deducao_justificativa": [
     {
@@ -145,7 +145,7 @@ Response:
       "ug_nome_responsavel": "ANTONIO CONSELHEIRO",
       "obs": "SEM VALOR LEGAL",
       "data_emissao_ctc": "2021-01-01", // ou null
-      "revisao_ctc": true,
+      "versao_ctc": "R|RV", // Reemissão|Revisão ou null
       "numero_processo_adm": "000/2020",
       "url_pdf": "https://sa-east-1.amazonaws.com/",
       "periodos": [
