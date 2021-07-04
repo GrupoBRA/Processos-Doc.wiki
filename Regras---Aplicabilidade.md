@@ -101,6 +101,7 @@
       "pedagio": {
         "parametro": "TEMPO_CONTRIBUICAO",
         "fator": 100,
+        "bonus_pre_pedagio": true,
         "parametro_data": "$_DATA_LEI"
       }
     }
