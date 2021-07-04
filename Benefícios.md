@@ -989,7 +989,8 @@ Status-codes:
 ```Javascript
 {
   "tipo": "media",
-  "media": 60
+  "media": 60,
+  "redutor_art2_ec41": false
 }
 ````
 
