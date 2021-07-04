@@ -941,6 +941,17 @@ Status-codes:
 }
 ```
 
+> Especificações para data limite de implementação do direito de se aposentar por determinada regra. Ex: Todos os requisitos de uma determinada regra devem ter sido alcançados até 2019-11-12(EC 103/2019)
+
+```Javascript
+{
+  "data_limite": {
+    "h": null,
+    "m": null
+  }
+}
+```
+
 ## Regras de Cálculo - Requirementos
 
 > Indica que esta é a regra de cálculo padrão para o benefício
