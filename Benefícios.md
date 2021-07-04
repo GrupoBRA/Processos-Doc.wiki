@@ -1000,8 +1000,7 @@ Status-codes:
 ```Javascript
 {
   "tipo": "media",
-  "media": 60,
-  "redutor_art2_ec41": false
+  "media": 60
 }
 ````
 
@@ -1010,6 +1009,7 @@ Status-codes:
 {
   "tipo": "media_maiores",
   "media": 80,
+  "redutor_art2_ec41": false
   "proporcionalidade": 10950,
   "invalidez": true
 }
