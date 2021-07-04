@@ -156,7 +156,10 @@ Collection utilizada para armazenar as meta-informações como regras de aplicab
       "passos": [
         {
           "tipo": "media",
-          "media": 60
+          "media": 60,
+          "proporcionalidade": 0,
+          "invalidez": false,
+          "redutor_art2_ec41": false
         },
         {
           "tipo": "bonus",
