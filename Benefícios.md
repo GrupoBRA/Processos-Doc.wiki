@@ -935,6 +935,7 @@ Status-codes:
   "pedagio": {
     "parametro": null,
     "fator": 0,
+    "bonus_pre_pedagio": false,
     "parametro_data": null
   }
 }
