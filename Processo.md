@@ -45,6 +45,7 @@ Body:
 ```Javascript
 {
   "data_processo": "2020-01-31", // date
+  "data_processo_docs": "2020-01-31", // date
   "data_portaria": "2020-05-31", // date
   "numero_portaria": "001/2020", //String
   "data_oficio": "2020-05-31", // date
@@ -162,6 +163,7 @@ Resposta:
       "meta_processo": {
         "numero": "930/2020",
         "data_processo": "2020-01-01",
+        "data_processo_docs": "2020-01-01",
         "data_portaria": "2020-15-01",
         "numero_portaria": "001/2020", //String
         "data_oficio": "2020-15-01", // date
