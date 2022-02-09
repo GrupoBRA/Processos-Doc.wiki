@@ -193,6 +193,22 @@ Response:
 Status-codes:
 > 200 |  401 | 403 | 404
 
+### HEAD /v1/ctc/{ctc_id}/
+Reprocessa uma CTC de acordo com a ctc_id informada na URL
+
+ - Verificar se o usuário possui permissão para acessar este recurso, senão retornar status-code 401
+ - Verificar se existe um documento de ctc para o ctc_id informado, se não retornar status-code 404
+ - Reprocessar a CTC localizada e atualizar a url do arquivo PDF associado à esta
+Header:
+> Authorization: Bearer {JWT}
+
+Body:
+(Empty)
+
+Status-codes:
+> 200 | 400 | 401 | 403 | 404 
+
+
 ### GET /v1/ctc/search/{needle}/{offset}/{limit}/
 Pesquisa ctc pelo pf_id ou numero da ctc
 
