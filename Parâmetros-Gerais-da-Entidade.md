@@ -47,7 +47,9 @@ Body:
       "ctc_depto_nome_responsavel": "(CARIMBO E ASSINATURA)",
       "ctc_orgao_responsavel": "SECRETARIA DE ADMINISTRAÇÃO",
       "ctc_orgao_nome_responsavel": "(CARIMBO E ASSINATURA)",
-      "ctc_ug_nome_responsavel": "ANTONIO CONSELHEIRO" 
+      "ctc_ug_nome_responsavel": "ANTONIO CONSELHEIRO",
+      "instrucoes_beneficio_regras": "(large-text)",
+      "instrucoes_beneficio_calculo": "(large-text)"
 }
 ```
 
@@ -102,13 +104,16 @@ Body:
       "ctc_depto_nome_responsavel": "(CARIMBO E ASSINATURA)",
       "ctc_orgao_responsavel": "SECRETARIA DE ADMINISTRAÇÃO",
       "ctc_orgao_nome_responsavel": "(CARIMBO E ASSINATURA)",
-      "ctc_ug_nome_responsavel": "ANTONIO CONSELHEIRO",  
+      "ctc_ug_nome_responsavel": "ANTONIO CONSELHEIRO",
+      "instrucoes_beneficio_regras": "(large-text)",
+      "instrucoes_beneficio_calculo": "(large-text)"
 }
 ```
 
 Resposta:
 
 > 200 | 401 | 403 | 404 | 405 | 406 |
+
 ### GET /v1/setting/entity/params/
 
 Lista os parâmetros para a Entidade
@@ -152,7 +157,9 @@ Body:
       "ctc_depto_nome_responsavel": "(CARIMBO E ASSINATURA)",
       "ctc_orgao_responsavel": "SECRETARIA DE ADMINISTRAÇÃO",
       "ctc_orgao_nome_responsavel": "(CARIMBO E ASSINATURA)",
-      "ctc_ug_nome_responsavel": "ANTONIO CONSELHEIRO", 
+      "ctc_ug_nome_responsavel": "ANTONIO CONSELHEIRO",
+      "instrucoes_beneficio_regras": "(large-text)",
+      "instrucoes_beneficio_calculo": "(large-text)",
       "uupfid": "{snow_flake}",
       "data_hora": "2020-09-21 09:44:20"
     }
