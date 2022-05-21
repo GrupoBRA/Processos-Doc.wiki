@@ -403,6 +403,6 @@ Resposta:
 ```
 > 200 | 403 | 400 | 404 | 406 
 
-## POST /v1/simulador/print/external-access/
+## POST /v1/simulador/print/all/external-access/
 Imprime um relatório de simulação de uma ou mais regras para um determinado servidor, utilizando o token de usuário social.
-Alias [/v1/simulador/print/]()
+Alias [/v1/simulador/print/](https://github.com/GrupoBRA/Processos-Doc/wiki/Simula%C3%A7%C3%A3o#post-v1simuladorprintall)
