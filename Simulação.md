@@ -347,7 +347,7 @@ Resposta:
 
 ## Impressão das regras em massa
 
-## POST /v1/simulador/print/
+## POST /v1/simulador/print/all/
 
 Imprime um relatório de simulação de uma ou mais regras para um determinado servidor.
 
