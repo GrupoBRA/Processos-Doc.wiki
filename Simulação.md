@@ -361,16 +361,9 @@ Imprime um relatório de simulação de uma ou mais regras para um determinado s
 Body:
 ```Javascript
 {
-  "beneficio_ids": [
-    "{beneficio_id}",
-    "{beneficio_id}",
-    "{beneficio_id}"
-  ],
-  "doc_type": "S|P",  //Simulação de aplicabilidade ou Proventos
   "pf_id": "{snowflake-id}",
   "servidor_id": "{snowflake-id}",
   "data_simulacao": "YYYY-MM-DD",
-  "tipo": "aposentadoria|pensao"
   "cid": null,
   "incapacidade_em_atividade": "",
   "pensionistas": [
@@ -406,3 +399,32 @@ Resposta:
 ## POST /v1/simulador/print/all/external-access/
 Imprime um relatório de simulação de uma ou mais regras para um determinado servidor, utilizando o token de usuário social.
 Alias [/v1/simulador/print/](https://github.com/GrupoBRA/Processos-Doc/wiki/Simula%C3%A7%C3%A3o#post-v1simuladorprintall)
+
+Body:
+```Javascript
+{
+  "pf_id": "{snowflake-id}",
+  "servidor_id": "{snowflake-id}",
+  "data_simulacao": "YYYY-MM-DD"
+}
+```
+
+(*) [Hashes aqui](https://github.com/GrupoBRA/SocialAPI-v2-Doc/wiki/Composi%C3%A7%C3%A3o-familiar#hashes-de-meta-dados)
+
+Validação do body:
+   * O *doc-type* do tipo S não é aplicável a benefícios de classe(classe_beneficio) "I", "P" e "PT".
+   * Para os benefícios de classe(classe_beneficio) "I" o campo *cid* é obrigatório.
+Caso alguma dessas condições não sejam satisfeitas, retornar status code 406;
+
+Resposta:
+```Javascript
+{
+  "success": true,
+  "data": {
+    "ProcessosAPI": {
+      "relatorio_pdf": "{url_donwload}"
+    }
+  }
+}
+```
+> 200 | 403 | 400 | 404 | 406 
