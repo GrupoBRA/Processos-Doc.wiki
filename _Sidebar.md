@@ -134,7 +134,7 @@
 
 ### Simulação
 
- * [Simula Regras para um servidor](https://github.com/GrupoBRA/Processos-Doc/wiki/Simul%C3%A7%C3%A3o#regra-espec%C3%ADfica-para-um-servidor)
+ * [Simula Regras para um servidor](https://github.com/GrupoBRA/Processos-Doc/wiki/Simula%C3%A7%C3%A3o)
 
 # CTC
  * [Adicionar ctc](https://github.com/GrupoBRA/Processos-Doc/wiki/CTC#post-v1ctc)
