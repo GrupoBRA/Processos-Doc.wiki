@@ -56,6 +56,8 @@ Para dar suporte à esta funcionalidade, serão criadas as seguintes collections
 | cpf                  | String       | NOT NULL    |
 | email                | String       | NOT NULL    |
 | telefone             | String       | NULL        |
+| codigo_acesso        | String       | NULL        |
+| codigo_assinatura    | String       | NULL        |
 | pf_id                | String       | NULL        |
 
 (**) `Object` com os seguintes campos:
@@ -116,12 +118,12 @@ Para dar suporte à esta funcionalidade, serão criadas as seguintes collections
 
 ### Novos
 #### POST /v1/assinatura/
-Recebe os dados do documento/arquivo(objeto) a ser assinado e os dados dos signatários
+Recebe os dados do documento/arquivo (objeto) a ser assinado, os dados dos signatários e inicia um processo de coleta de assinaturas para este objeto.
 
-1. Verifica se o objeto já está bloqueado para alterações(já assinado), caso esteja retorna status 409.
+1. Verifica se o objeto está bloqueado para alterações (já assinado), caso esteja, retorna status 409.
 2. Cria o `document` na _collection_ `assinatura` com os dados dos signatários e objeto.
 3. Envia um email para cada signatário com as instruções para visualização e assinatura do documento.
-4. Retorna a resposta de sucesso para no seguinte formato abaixo.
+4. Retorna a resposta de sucesso no seguinte formato abaixo.
 
 Request:
 ```JSON
@@ -161,5 +163,113 @@ Response:
 Status-codes:
 > 201 | 403 | 409
 
+#### POST /v1/assinatura/{documento_arquivo_id}/
+Endpoint para listar os dados do objeto a ser ou já assinado para os signatários que o acessarem através do link enviado via email
+
+1. Verifica se o `pf_id` informado está listado como signatário do objeto, caso não esteja, retorna status 406.
+2. Verifica se o `código_acesso` informado pertence ao `pf_id` informado como signatário do objeto, caso contrário, retorna status 403.
+3. Lista os dados conforme o exemplo abaixo.
+
+Request:
+```JSON
+{
+    "pf_id": "1234567890123456789",
+    "codigo_acesso": "901304"
+}
+```
+
+Response:
+```json
+{
+  "tipo": "documento | arquivo",
+  "status": "aberto | selado",  // Aguardando assinaturas pendentes | todos assinaram
+  "signatarios": [
+    {
+      "pf_id": "1234567890123456789",
+      "nome_completo": "Francisco Ciência de Assis França",
+      "cpf": "12345678901",
+      "email": "signatario@example.com",
+      "telefone": "11987654321",
+      "status": "notificado"
+    }
+  ]
+}
+```
+Status-code:
+> 201 | 403 | 404 | 406
+
+#### PATCH /v1/assinatura/{documento_arquivo_id}/codigo/
+Endpoint para um signatário solicitar o código OTP para registro de sua assinatura no objeto.
+
+1. Verifica se o objeto está bloqueado para alterações (já assinado), caso esteja, retorna status 409.
+2. Verifica se o `pf_id` informado está listado como signatário do objeto, caso não esteja, retorna status 406.
+3. Verifica se o `código_acesso` informado pertence ao `pf_id` informado como signatário do objeto, caso contrário, retorna status 403.
+4. Lista os dados conforme o exemplo abaixo.
+
+Request:
+```JSON
+{
+    "pf_id": "1234567890123456789",
+    "codigo_acesso": "901304"
+}
+```
+
+Response:
+(empty)
+
+Status-code:
+> 200 | 403 | 404 | 406
+
+#### PATCH /v1/assinatura/{documento_arquivo_id}/assina/
+Endpoint para um signatário informar o código OTP enviado via email/SMS e confirmar a sua assinatura no objeto.
+
+1. Verifica se o objeto está bloqueado para alterações (já assinado), caso esteja, retorna status 409.
+2. Verifica se o `pf_id` informado está listado como signatário do objeto, caso não esteja, retorna status 406.
+3. Verifica se o `código_acesso` informado pertence ao `pf_id` informado como signatário do objeto, caso contrário, retorna status 403.
+4. Lista os dados conforme o exemplo abaixo.
+
+Request:
+```JSON
+{
+    "pf_id": "1234567890123456789",
+    "codigo_acesso": "901304"
+}
+```
+
+Response:
+(empty)
+
+Status-code:
+> 200 | 403 | 404 | 406
+
+#### GET /v1/assinatura/{documento_arquivo_id}/verifica/
+Lista os dados de um objeto já assinado para verificação de autenticidade.
+
+1. Cria o `document` na _collection_ `assinatura` com os dados dos signatários e objeto.
+3. Envia um email para cada signatário com as instruções para visualização e assinatura do documento.
+4. Retorna a resposta de sucesso no seguinte formato abaixo.
+
+Response:
+```JSON
+{
+  "status": true,
+  "documento_arquivo_id": "1701234567890123456",
+  "tipo": "documento | arquivo",
+  "signatarios": [
+    {
+      "pf_id": "1234567890123456789",
+      "nome_completo": "Francisco Ciência de Assis França",
+      "cpf": "12345678901",
+      "email": "signatario@example.com",
+      "telefone": "11987654321",
+      "status": "notificado"
+    }
+  ]
+}
+```
+Status-codes:
+> 201 | 403 | 409
+
 ### Alterações
-- Alteração no endpoint [GET /v1/processo/{processo_id}/](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#get-v1processoprocesso_id) para incluir informações de assinaturas nos items dos arrays `documentos` e `arquivos`, cruzando suas ids com a FK na collection `assinaturas`.
+- Alteração nos endpoints [GET /v1/processo/{processo_id}/](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#get-v1processoprocesso_id) e [GET /v1/documento/{documento_id}/ ](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#get-v1documentodocumento_id) para incluir informações de assinaturas nos itens dos arrays `documentos` e `arquivos`, cruzando suas ids com a FK na collection `assinaturas`.
+- Alteração no endpoint [POST /v1/documento/{documento_id}/revisao/](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#post-v1documentodocumento_idrevisao), [POST /v1/documento/{documento_id}/reconstruir-auto/](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#post-v1documentodocumento_idreconstruir-auto) e [PATCH /v1/processo/{processo_id}/arquivo/{file_id}/renomear/](https://github.com/GrupoBRA/Processos-Doc/wiki/Processo#patch-v1processoprocesso_idarquivofile_idrenomear) para bloquear alterações em um documento já assinado.
