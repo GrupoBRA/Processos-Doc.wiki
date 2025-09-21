@@ -10,24 +10,24 @@ O fluxo para criação de assinaturas digitais se dará da seguinte maneira:
 1. Solicitante: Ao selecionar um documento para assinatura, o usuário será apresentado com um modal para informar os dados de identificação e contato do(s) signatário(es).
    * Permite buscar outros cadastros do OnyxERP® por CPF.
    * Exibe campos para cadastrar um usuário externo: Nome, CPF, Email.
-2. Sistema: Envia informações para o email informado de cada um dos signatários com um link para confirmação dos dados e assinatura no documento.
-3. Signatário: Ao clicar no link recebido via email, ele será direcionado à uma página específica para conferência do documento e confirmação da assinatura.
-   * Caso o signatário seja usuário do OnyxERP®, ele deverá se autenticar pra ver/assinar o documento.
-   * Caso o signatário não seja usuário do OnyxERP®, ele deverá cadastrar uma senha de usuário signatário e confirmar os demais dados fornecidos pelo Solicitante: nome, data de nascimento, CPF e telefone(opcional).
+2. Sistema: Envia informações para o email informado de cada um dos signatários com um link para confirmação dos dados e assinatura no documento. *A partir deste momento o documento NÃO PODERÁ mais sofrer alterações*
+3. Signatário: Ao clicar no link recebido via email, ele será direcionado a uma página específica para conferência do documento e confirmação da assinatura.
+   * Caso o signatário seja usuário do OnyxERP®, ele deverá se autenticar para ver/assinar o documento.
+   * Caso o signatário não seja usuário do OnyxERP®, ele deverá cadastrar uma senha de usuário signatário e confirmar os demais dados fornecidos pelo Solicitante: nome, data de nascimento, CPF e telefone (opcional).
 4. Signatário: Ao clicar em "assinar", serão exibidos os dados de contato para confirmação e em seguida uma tela para informação do código OTP.
    * O signatário poderá escolher o método para envio do código OTP: email ou SMS.
 5. Sistema: Envia um código de verificação OTP para o signatário via email/SMS.
-6. Signatário: Informa o código OTP recebido via email/SMS e em seguida é apresentado com uma tela do documento já assinado por ele e as demais assinaturas já realizadas, caso existam e o LOG de atualizações das assinaturas do documento*.
-7. Sistema: Após a conclusão de todos os signatários, o arquivo é selado para novas alterações, somente a versão assinada do arquivo passa a ser disponibilizada no sistema e os arquivos com as evidências de assinaturas é criado e anexado ao PDF.
+6. Signatário: Informa o código OTP recebido via email/SMS e em seguida é apresentado com uma tela do documento já assinado por ele e as demais assinaturas já realizadas, caso existam, e o LOG de atualizações das assinaturas do documento*.
+7. Sistema: Após a conclusão de todos os signatários, o arquivo é selado para novas alterações, somente a versão assinada do arquivo passa a ser disponibilizada no sistema e os arquivos com as evidências de assinaturas são criados e anexados ao PDF.
 
-(*) O documento com as assinaturas só sera exibido quando todos os signatários completarem o processo de assinatura, afim de se garantir a integridade do arquivo assinado.
+(*) O documento com as assinaturas só será exibido quando todos os signatários completarem o processo de assinatura, a fim de se garantir a integridade do arquivo assinado.
 
 ### Verificação do documento
-1. Usuário: Acessa uma SPA(single-page-application) com a identidade visual da Processos, mas sem acesso aos demais recursos.
-2. Usuário: Faz o upload do PDF supostamente assinado pelo Assinador Digital da Processos para verificação.
-3. Sistema: extraí o arquivo de evidências do PDF e executa o procedimento de validação do arquivo contra as evidências.
+1. Usuário: Acessa uma SPA (`single-page-application`) com a identidade visual da app Processos, mas sem acesso aos demais recursos.
+2. Usuário: Faz o upload do PDF supostamente assinado pelo Assinador Digital para verificação.
+3. Sistema: extrai o arquivo de evidências do PDF e executa o procedimento de validação do arquivo contra as evidências.
    * Se o arquivo for válido: O sistema exibe uma página com as informações da assinatura do arquivo e seus signatários, checksum e data/hora de assinatura.
-   * Senão, o sistema exibe uma mensagem informando que o arquivo não foi assinado pela Processos, foi adulterado ou encontra-se corrompido.
+   * Senão, o sistema exibe uma mensagem informando que o arquivo não foi assinado pela app Processos, foi adulterado ou encontra-se corrompido.
 
 # Infra
 ## Banco de Dados
@@ -183,6 +183,7 @@ Response:
 {
   "tipo": "documento | arquivo",
   "status": "aberto | selado",  // Aguardando assinaturas pendentes | todos assinaram
+  "url_arquivo_pdf": "https://...",
   "signatarios": [
     {
       "pf_id": "1234567890123456789",
