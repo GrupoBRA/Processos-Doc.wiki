@@ -211,7 +211,8 @@ Request:
 ```JSON
 {
     "pf_id": "1234567890123456789",
-    "codigo_acesso": "901304"
+    "codigo_acesso": "901304",
+    "telefone": "81988887777"
 }
 ```
 
