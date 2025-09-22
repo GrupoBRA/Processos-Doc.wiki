@@ -234,7 +234,7 @@ Request:
 ```JSON
 {
     "pf_id": "1234567890123456789",
-    "codigo_acesso": "901304"
+    "token_assinatura": "901304"
 }
 ```
 
