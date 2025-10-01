@@ -163,7 +163,16 @@ Response:
 Status-codes:
 > 201 | 403 | 409
 
-#### POST /v1/assinatura/{documento_arquivo_id}/
+#### GET /v1/assinatura/{documento_arquivo_id}/
+Endpoint para listar os dados do objeto a ser ou já assinado para usuários autenticados
+
+1. Verifica se existe um registro de assinatura para o `documento_arquivo_id` especificado ou retorna status 404
+2. Lista os dados conforme o exemplo no próximo endpoint.
+
+Status-codes:
+> 200 | 403 | 404
+
+#### POST /v1/external-access/assinatura/{documento_arquivo_id}/
 Endpoint para listar os dados do objeto a ser ou já assinado para os signatários que o acessarem através do link enviado via email
 
 1. Verifica se o `pf_id` informado está listado como signatário do objeto, caso não esteja, retorna status 406.
@@ -199,7 +208,7 @@ Response:
 Status-code:
 > 201 | 403 | 404 | 406
 
-#### PATCH /v1/assinatura/{documento_arquivo_id}/codigo/
+#### PATCH /v1/external-access/assinatura/{documento_arquivo_id}/codigo/
 Endpoint para um signatário solicitar o código OTP para registro de sua assinatura no objeto.
 
 1. Verifica se o objeto está bloqueado para alterações (já assinado), caso esteja, retorna status 409.
@@ -222,7 +231,7 @@ Response:
 Status-code:
 > 200 | 403 | 404 | 406
 
-#### PATCH /v1/assinatura/{documento_arquivo_id}/assina/
+#### PATCH /v1/external-access/assinatura/{documento_arquivo_id}/assina/
 Endpoint para um signatário informar o código OTP enviado via email/SMS e confirmar a sua assinatura no objeto.
 
 1. Verifica se o objeto está bloqueado para alterações (já assinado), caso esteja, retorna status 409.
@@ -244,7 +253,7 @@ Response:
 Status-code:
 > 200 | 403 | 404 | 406
 
-#### GET /v1/assinatura/{documento_arquivo_id}/verifica/
+#### GET /v1/external-access/assinatura/{documento_arquivo_id}/verifica/
 Lista os dados de um objeto já assinado para verificação de autenticidade.
 
 1. Cria o `document` na _collection_ `assinatura` com os dados dos signatários e objeto.
